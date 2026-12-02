@@ -1,0 +1,72 @@
+[
+  {
+    "t0": 0.5,
+    "t1": 5.71,
+    "text": "PIP: Margo! 2 mins to Physics! My brain is at zero Kelvin!"
+  },
+  {
+    "t0": 5.75,
+    "t1": 8.238235294117647,
+    "text": "MARGO: Relax, Pip. Eat your notes."
+  },
+  {
+    "t0": 9.4,
+    "t1": 14.260000000000002,
+    "text": "PIP: Why is the bottom hole blasting us?! Depth makes pressure jump — p = hρg!"
+  },
+  {
+    "t0": 14.3,
+    "t1": 19.01,
+    "text": "MARGO: Same force, tiny area hurts more (p = F/A)! Use metres & Pascals."
+  },
+  {
+    "t0": 19.05,
+    "t1": 23.36,
+    "text": "MARGO: Gas arm higher? P_gas = P_atm − hρg (plus if pushed lower)."
+  },
+  {
+    "t0": 23.4,
+    "t1": 26.78,
+    "text": "PIP: Barometer: subtract P_trapped before solving h!"
+  },
+  {
+    "t0": 27.4,
+    "t1": 32.86,
+    "text": "PIP: Fastest surface particles escape → avg E_k drops! Evaporation cools!"
+  },
+  {
+    "t0": 32.9,
+    "t1": 40.375,
+    "text": "MARGO: 100 °C plateau: const E_k! Heat raises E_p to break forces."
+  },
+  {
+    "t0": 42.5,
+    "t1": 46.21,
+    "text": "MARGO: Boyle's (const T): smaller V → more hits! P₁V₁ = P₂V₂"
+  },
+  {
+    "t0": 46.25,
+    "t1": 49.51,
+    "text": "MARGO: Charles's (const P): heat expands V → V₁/T₁ = V₂/T₂"
+  },
+  {
+    "t0": 49.55,
+    "t1": 53.51,
+    "text": "MARGO: Pressure Law (const V): harder hits → P₁/T₁ = P₂/T₂"
+  },
+  {
+    "t0": 53.55,
+    "t1": 56.33,
+    "text": "PIP: AND USE KELVIN! ADD 273! T(K) = °C + 273!"
+  },
+  {
+    "t0": 59.5,
+    "t1": 61.98,
+    "text": "PIP: Done! Two seconds left. Did I ace Unit 5?"
+  },
+  {
+    "t0": 63.7,
+    "t1": 68.227,
+    "text": "MARGO: You used Celsius instead of Kelvin, Pip. Off by 1,000 cm³."
+  }
+]

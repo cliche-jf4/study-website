@@ -1,0 +1,31 @@
+1
+00:00:01,300 --> 00:00:05,000
+Shape changes require opposing forces on an object
+
+2
+00:00:05,300 --> 00:00:10,100
+Bend, pull, or squeeze — only elastic shapes bounce back
+
+3
+00:00:11,100 --> 00:00:16,000
+Each equal weight stretches the spring by an equal step
+
+4
+00:00:16,300 --> 00:00:22,900
+A straight ray from zero marks stiffer springs by slope
+
+5
+00:00:25,000 --> 00:00:30,200
+Exceed the limit and permanent distortion stays behind
+
+6
+00:00:31,100 --> 00:00:34,800
+Rubber unloads along a curved loop rather than a line
+
+7
+00:00:36,400 --> 00:00:41,800
+Elastic deformation recovers; plastic deformation remains
+
+8
+00:00:42,100 --> 00:00:45,600
+Read eye-level against a pointer for repeatable data

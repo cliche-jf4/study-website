@@ -1,0 +1,42 @@
+[
+  {
+    "t0": 1.3,
+    "t1": 5.0,
+    "text": "Shape changes require opposing forces on an object"
+  },
+  {
+    "t0": 5.3,
+    "t1": 10.1,
+    "text": "Bend, pull, or squeeze \u2014 only elastic shapes bounce back"
+  },
+  {
+    "t0": 11.1,
+    "t1": 16.0,
+    "text": "Each equal weight stretches the spring by an equal step"
+  },
+  {
+    "t0": 16.3,
+    "t1": 22.9,
+    "text": "A straight ray from zero marks stiffer springs by slope"
+  },
+  {
+    "t0": 25.0,
+    "t1": 30.2,
+    "text": "Exceed the limit and permanent distortion stays behind"
+  },
+  {
+    "t0": 31.1,
+    "t1": 34.8,
+    "text": "Rubber unloads along a curved loop rather than a line"
+  },
+  {
+    "t0": 36.4,
+    "t1": 41.8,
+    "text": "Elastic deformation recovers; plastic deformation remains"
+  },
+  {
+    "t0": 42.1,
+    "t1": 45.6,
+    "text": "Read eye-level against a pointer for repeatable data"
+  }
+]

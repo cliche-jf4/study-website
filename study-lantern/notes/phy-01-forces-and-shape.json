@@ -1,0 +1,135 @@
+{
+  "slug": "phy-01-forces-and-shape",
+  "subject": "physics",
+  "title": "The Limit of Stretch",
+  "subtitle": "Unit 01 — Forces and Shape",
+  "sourcePdf": "subjects/physics/notes/PDF Forces and Shape.pdf",
+  "dur": 46.0,
+  "fps": 30,
+  "ladder": {
+    "sky": "#101933",
+    "far": "#6f88bd",
+    "midFar": "#4b669e",
+    "mid": "#334873",
+    "near": "#1d2a49",
+    "front": "#0a0f1d",
+    "lightCol": "#ffc266",
+    "accent": "#d9483b",
+    "secondaryAccent": "#5eead4"
+  },
+  "shots": [
+    {
+      "id": "S1",
+      "sceneType": "phy_slit_forces",
+      "t0": 0.0,
+      "t1": 10.5,
+      "framing": "box",
+      "transition": { "type": "cut", "dur": 0 },
+      "description": "Horizontal paper slit opens onto box lamp showing bend, stretch & compress (>1 force)."
+    },
+    {
+      "id": "S2",
+      "sceneType": "phy_hookes_linear",
+      "t0": 10.5,
+      "t1": 23.5,
+      "framing": "full",
+      "transition": { "type": "iris", "dur": 0.7 },
+      "description": "Full-bleed articulated spring + mm scale & linear Hooke's Law gradient ray trace."
+    },
+    {
+      "id": "S3",
+      "sceneType": "phy_elastic_turn",
+      "t0": 23.5,
+      "t1": 35.0,
+      "framing": "full",
+      "transition": { "type": "dissolve", "dur": 0.45 },
+      "description": "Silence beat -> overload crosses elastic limit -> permanent gap -> curtain wipe to rubber hysteresis loop."
+    },
+    {
+      "id": "S4",
+      "sceneType": "phy_keepsake_compare",
+      "t0": 35.0,
+      "t1": 46.0,
+      "framing": "box",
+      "transition": { "type": "dissolve", "dur": 0.65 },
+      "description": "Pull out to keepsake wooden lightbox contrasting recovered elastic vs permanently stretched coils."
+    }
+  ],
+  "narration": [
+    {
+      "id": "p1_01",
+      "t0": 1.3,
+      "t1": 5.0,
+      "speed": 1.04,
+      "say": "Changing a resting shape takes two opposing forces.",
+      "sub": "Shape changes require opposing forces on an object"
+    },
+    {
+      "id": "p1_02",
+      "t0": 5.3,
+      "t1": 10.1,
+      "speed": 1.04,
+      "say": "Beams bend, bands pull apart, and squeezed cans deform.",
+      "sub": "Bend, pull, or squeeze — only elastic shapes bounce back"
+    },
+    {
+      "id": "p1_03",
+      "t0": 11.1,
+      "t1": 16.0,
+      "speed": 1.04,
+      "say": "Each weight extends the spring evenly beside a pointed scale.",
+      "sub": "Each equal weight stretches the spring by an equal step"
+    },
+    {
+      "id": "p1_04",
+      "t0": 16.3,
+      "t1": 22.9,
+      "speed": 1.04,
+      "say": "Force grows linearly from zero, and stiffer springs trace a steeper line.",
+      "sub": "A straight ray from zero marks stiffer springs by slope"
+    },
+    {
+      "id": "p1_05",
+      "t0": 25.0,
+      "t1": 30.2,
+      "speed": 1.04,
+      "say": "Cross the elastic limit and permanent extension stays behind.",
+      "sub": "Exceed the limit and permanent distortion stays behind"
+    },
+    {
+      "id": "p1_06",
+      "t0": 31.1,
+      "t1": 34.8,
+      "speed": 1.04,
+      "say": "Rubber bands unload along a wide curving loop.",
+      "sub": "Rubber unloads along a curved loop rather than a line"
+    },
+    {
+      "id": "p1_07",
+      "t0": 36.4,
+      "t1": 41.8,
+      "speed": 1.04,
+      "say": "Elastic coils return to zero while overloaded coils stay stretched.",
+      "sub": "Elastic deformation recovers; plastic deformation remains"
+    },
+    {
+      "id": "p1_08",
+      "t0": 42.1,
+      "t1": 45.6,
+      "speed": 1.04,
+      "say": "Read against a pointer at eye level for accuracy.",
+      "sub": "Read eye-level against a pointer for repeatable data"
+    }
+  ],
+  "soundEvents": [
+    { "t": 0.25, "type": "shutter_open", "gain": 0.65 },
+    { "t": 11.5, "type": "weight_drop", "gain": 0.6 },
+    { "t": 13.8, "type": "weight_drop", "gain": 0.6 },
+    { "t": 16.2, "type": "weight_drop", "gain": 0.6 },
+    { "t": 23.5, "type": "silence_in", "dur": 1.3 },
+    { "t": 25.0, "type": "overload_thud", "gain": 0.75 },
+    { "t": 30.8, "type": "curtain_wipe", "gain": 0.55 },
+    { "t": 35.0, "type": "silence_in", "dur": 0.9 },
+    { "t": 45.2, "type": "switch_click", "gain": 0.5 }
+  ]
+}

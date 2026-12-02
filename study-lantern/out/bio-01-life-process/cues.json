@@ -1,0 +1,47 @@
+[
+  {
+    "t0": 1.1,
+    "t1": 4.7,
+    "text": "Living organisms work inside microscopic chambers"
+  },
+  {
+    "t0": 4.9,
+    "t1": 8.8,
+    "text": "Microscopes find image scale over real length"
+  },
+  {
+    "t0": 9.3,
+    "t1": 13.7,
+    "text": "Mitochondria turn glucose into cellular energy"
+  },
+  {
+    "t0": 14.0,
+    "t1": 18.0,
+    "text": "Chlorophyll traps sunlight beside cell sap"
+  },
+  {
+    "t0": 18.3,
+    "t1": 22.7,
+    "text": "Genetic threads direct proteins and cell division"
+  },
+  {
+    "t0": 24.6,
+    "t1": 29.2,
+    "text": "Water drifts down gradient; carriers pump uphill"
+  },
+  {
+    "t0": 29.5,
+    "t1": 34.7,
+    "text": "Catalysts fit at neutral pH until high heat warps them"
+  },
+  {
+    "t0": 36.8,
+    "t1": 42.0,
+    "text": "Specialized cells build tissues, organs, and systems"
+  },
+  {
+    "t0": 42.3,
+    "t1": 47.0,
+    "text": "Every reaction works together in balanced light"
+  }
+]

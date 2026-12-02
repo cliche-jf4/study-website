@@ -1,0 +1,58 @@
+[
+  {
+    "id": "p1_01",
+    "text": "Changing a resting shape takes two opposing forces.",
+    "voice": "bm_lewis",
+    "speed": 1.04,
+    "lang": "en-gb"
+  },
+  {
+    "id": "p1_02",
+    "text": "Beams bend, bands pull apart, and squeezed cans deform.",
+    "voice": "bm_lewis",
+    "speed": 1.04,
+    "lang": "en-gb"
+  },
+  {
+    "id": "p1_03",
+    "text": "Each weight extends the spring evenly beside a pointed scale.",
+    "voice": "bm_lewis",
+    "speed": 1.04,
+    "lang": "en-gb"
+  },
+  {
+    "id": "p1_04",
+    "text": "Force grows linearly from zero, and stiffer springs trace a steeper line.",
+    "voice": "bm_lewis",
+    "speed": 1.04,
+    "lang": "en-gb"
+  },
+  {
+    "id": "p1_05",
+    "text": "Cross the elastic limit and permanent extension stays behind.",
+    "voice": "bm_lewis",
+    "speed": 1.04,
+    "lang": "en-gb"
+  },
+  {
+    "id": "p1_06",
+    "text": "Rubber bands unload along a wide curving loop.",
+    "voice": "bm_lewis",
+    "speed": 1.04,
+    "lang": "en-gb"
+  },
+  {
+    "id": "p1_07",
+    "text": "Elastic coils return to zero while overloaded coils stay stretched.",
+    "voice": "bm_lewis",
+    "speed": 1.04,
+    "lang": "en-gb"
+  },
+  {
+    "id": "p1_08",
+    "text": "Read against a pointer at eye level for accuracy.",
+    "voice": "bm_lewis",
+    "speed": 1.04,
+    "lang": "en-gb"
+  }
+]

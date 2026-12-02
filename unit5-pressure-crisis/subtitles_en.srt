@@ -1,0 +1,55 @@
+1
+00:00:00,500 --> 00:00:05,710
+PIP: Margo! 2 mins to Physics! My brain is at zero Kelvin!
+
+2
+00:00:05,750 --> 00:00:08,238
+MARGO: Relax, Pip. Eat your notes.
+
+3
+00:00:09,400 --> 00:00:14,260
+PIP: Why is the bottom hole blasting us?! Depth makes pressure jump — p = hρg!
+
+4
+00:00:14,300 --> 00:00:19,010
+MARGO: Same force, tiny area hurts more (p = F/A)! Use metres & Pascals.
+
+5
+00:00:19,050 --> 00:00:23,360
+MARGO: Gas arm higher? P_gas = P_atm − hρg (plus if pushed lower).
+
+6
+00:00:23,400 --> 00:00:26,780
+PIP: Barometer: subtract P_trapped before solving h!
+
+7
+00:00:27,400 --> 00:00:32,860
+PIP: Fastest surface particles escape → avg E_k drops! Evaporation cools!
+
+8
+00:00:32,900 --> 00:00:40,375
+MARGO: 100 °C plateau: const E_k! Heat raises E_p to break forces.
+
+9
+00:00:42,500 --> 00:00:46,210
+MARGO: Boyle's (const T): smaller V → more hits! P₁V₁ = P₂V₂
+
+10
+00:00:46,250 --> 00:00:49,510
+MARGO: Charles's (const P): heat expands V → V₁/T₁ = V₂/T₂
+
+11
+00:00:49,550 --> 00:00:53,510
+MARGO: Pressure Law (const V): harder hits → P₁/T₁ = P₂/T₂
+
+12
+00:00:53,550 --> 00:00:56,330
+PIP: AND USE KELVIN! ADD 273! T(K) = °C + 273!
+
+13
+00:00:59,500 --> 00:01:01,980
+PIP: Done! Two seconds left. Did I ace Unit 5?
+
+14
+00:01:03,700 --> 00:01:08,227
+MARGO: You used Celsius instead of Kelvin, Pip. Off by 1,000 cm³.

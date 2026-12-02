@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>StudyHub — Paper-cut Lightbox</title>
+  <link rel="stylesheet" href="/core/fonts/fonts.css" />
+  <style>
+    html, body {
+      margin: 0;
+      width: 1920px;
+      height: 1080px;
+      background: #000;
+      overflow: hidden;
+    }
+    #c {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1920px;
+      height: 1080px;
+      display: block;
+    }
+    #sub {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 64px;
+      text-align: center;
+      opacity: 0;
+      pointer-events: none;
+    }
+    #sub.box-frame {
+      bottom: 48px;
+    }
+    #sub .band {
+      display: inline-block;
+      padding: 8px 34px 10px;
+      border-radius: 12px;
+      background: rgba(5, 10, 18, 0.56);
+      box-shadow: 0 0 28px 14px rgba(5, 10, 18, 0.44);
+    }
+    #sub.box-frame .band {
+      background: rgba(4, 6, 12, 0.35);
+      box-shadow: none;
+    }
+    #sub .en {
+      font-family: 'IM Fell English', Georgia, serif;
+      font-weight: 400;
+      font-size: 38px;
+      letter-spacing: 0.015em;
+      line-height: 1.28;
+      white-space: nowrap;
+      color: #f4ecdc;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 3px 14px rgba(0, 0, 0, 0.75);
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/node_modules/three/build/three.module.js",
+        "three/addons/": "/node_modules/three/examples/jsm/",
+        "lemo-lib": "/core/lib.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <div id="sub"><div class="band"><div class="en"></div></div></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

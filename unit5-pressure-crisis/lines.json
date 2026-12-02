@@ -1,0 +1,127 @@
+[
+  {
+    "id": "p1",
+    "who": "PIP",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "text": "Margo! Two minutes to Physics! Solids, liquids, gas laws — my brain is at zero Kelvin!",
+    "sub": "Margo! 2 mins to Physics! My brain is at zero Kelvin!",
+    "asr": "Margot 2 minutes to physics solids liquids gas laws my brain is at 0 Kelvin"
+  },
+  {
+    "id": "m1",
+    "who": "MARGO",
+    "voice": "bf_emma",
+    "speed": 0.90,
+    "text": "Relax, Pip. Eat your notes.",
+    "sub": "Relax, Pip. Eat your notes."
+  },
+  {
+    "id": "p2",
+    "who": "PIP",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "text": "Why is the bottom hole blasting us? Depth makes pressure jump — P equals h row g!",
+    "sub": "Why is the bottom hole blasting us?! Depth makes pressure jump — p = hρg!",
+    "asr": "Why is the bottom hole blasting us depth makes pressure jump P equals H rho G"
+  },
+  {
+    "id": "m2",
+    "who": "MARGO",
+    "voice": "bf_emma",
+    "speed": 0.92,
+    "text": "Same force, smaller area hurts more. Always use metres and Pascals.",
+    "sub": "Same force, tiny area hurts more (p = F/A)! Use metres & Pascals.",
+    "asr": "Same force smaller area hurts more always use meters and Pascals"
+  },
+  {
+    "id": "m3",
+    "who": "MARGO",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "text": "Gas arm higher? Subtract h row g from atmospheric pressure.",
+    "sub": "Gas arm higher? P_gas = P_atm − hρg (plus if pushed lower).",
+    "asr": "Gas arm higher subtract H rho G from atmospheric pressure"
+  },
+  {
+    "id": "p3",
+    "who": "PIP",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "text": "On a barometer, subtract trapped gas first!",
+    "sub": "Barometer: subtract P_trapped before solving h!",
+    "asr": "On a barometer subtract trapped gas first"
+  },
+  {
+    "id": "p4",
+    "who": "PIP",
+    "voice": "am_puck",
+    "speed": 1.14,
+    "text": "Fastest surface particles escape, average kinetic energy drops — that is cooling by evaporation!",
+    "sub": "Fastest surface particles escape → avg E_k drops! Evaporation cools!",
+    "asr": "Fastest surface particles escape average kinetic energy drops that is cooling by evaporation"
+  },
+  {
+    "id": "m4",
+    "who": "MARGO",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "text": "And at one hundred Celsius it stays flat. Constant kinetic energy — heat raises potential energy to break forces.",
+    "sub": "100 °C plateau: const E_k! Heat raises E_p to break forces.",
+    "asr": "And at 100 Celsius it stays flat constant kinetic energy heat raises potential energy to break forces"
+  },
+  {
+    "id": "m5",
+    "who": "MARGO",
+    "voice": "bf_emma",
+    "speed": 1.02,
+    "text": "Constant T: squeeze volume, hit walls more — P one V one!",
+    "sub": "Boyle's (const T): smaller V → more hits! P₁V₁ = P₂V₂",
+    "asr": "Constant T squeeze volume hit walls more P1 V1"
+  },
+  {
+    "id": "m6",
+    "who": "MARGO",
+    "voice": "bf_emma",
+    "speed": 1.05,
+    "text": "Constant pressure: heat expands gas — V over T!",
+    "sub": "Charles's (const P): heat expands V → V₁/T₁ = V₂/T₂",
+    "asr": "Constant pressure heat expands gas V over T"
+  },
+  {
+    "id": "m7",
+    "who": "MARGO",
+    "voice": "bf_emma",
+    "speed": 1.05,
+    "text": "Constant volume: rigid flask spikes pressure — P over T!",
+    "sub": "Pressure Law (const V): harder hits → P₁/T₁ = P₂/T₂",
+    "asr": "Constant volume rigid flask spikes pressure P over T"
+  },
+  {
+    "id": "p5",
+    "who": "PIP",
+    "voice": "am_puck",
+    "speed": 1.08,
+    "text": "And use Kelvin! Always add two hundred seventy three!",
+    "sub": "AND USE KELVIN! ADD 273! T(K) = °C + 273!",
+    "asr": "And use Kelvin always add 273"
+  },
+  {
+    "id": "p6",
+    "who": "PIP",
+    "voice": "am_puck",
+    "speed": 1.10,
+    "text": "Done! Two seconds left. Did I ace Unit Five?",
+    "sub": "Done! Two seconds left. Did I ace Unit 5?",
+    "asr": "Done two seconds left did I ace Unit five"
+  },
+  {
+    "id": "m8",
+    "who": "MARGO",
+    "voice": "bf_emma",
+    "speed": 0.88,
+    "text": "You used Celsius instead of Kelvin, Pip. You are off by a thousand.",
+    "sub": "You used Celsius instead of Kelvin, Pip. Off by 1,000 cm³.",
+    "asr": "You used Celsius instead of Kelvin Pip you are off by a thousand"
+  }
+]

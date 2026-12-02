@@ -1,0 +1,65 @@
+[
+  {
+    "id": "b1_01",
+    "text": "Every organism runs inside tiny chambers called cells.",
+    "voice": "bf_emma",
+    "speed": 1.06,
+    "lang": "en-gb"
+  },
+  {
+    "id": "b1_02",
+    "text": "A microscope finds magnification from image size over real length.",
+    "voice": "bf_emma",
+    "speed": 1.06,
+    "lang": "en-gb"
+  },
+  {
+    "id": "b1_03",
+    "text": "Inside a cell wall, mitochondria release cellular energy.",
+    "voice": "bf_emma",
+    "speed": 1.06,
+    "lang": "en-gb"
+  },
+  {
+    "id": "b1_04",
+    "text": "Green chlorophyll stacks trap sunlight beside a central sap vacuole.",
+    "voice": "bf_emma",
+    "speed": 1.06,
+    "lang": "en-gb"
+  },
+  {
+    "id": "b1_05",
+    "text": "At the center, genetic threads direct proteins and cell division.",
+    "voice": "bf_emma",
+    "speed": 1.05,
+    "lang": "en-gb"
+  },
+  {
+    "id": "b1_06",
+    "text": "Water drifts down gradient, yet protein pumps spend fuel uphill.",
+    "voice": "bf_emma",
+    "speed": 1.04,
+    "lang": "en-gb"
+  },
+  {
+    "id": "b1_07",
+    "text": "Enzymes match one substrate until high heat warps their shape.",
+    "voice": "bf_emma",
+    "speed": 1.04,
+    "lang": "en-gb"
+  },
+  {
+    "id": "b1_08",
+    "text": "Cells specialize into tissues, organs, and systems keeping life steady.",
+    "voice": "bf_emma",
+    "speed": 1.02,
+    "lang": "en-gb"
+  },
+  {
+    "id": "b1_09",
+    "text": "Every reaction fits together like cut paper lit from within.",
+    "voice": "bf_emma",
+    "speed": 1.02,
+    "lang": "en-gb"
+  }
+]

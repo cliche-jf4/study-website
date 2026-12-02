@@ -1,0 +1,9 @@
+Unit 5: Pressure Crisis — asset sources & licenses
+
+Music        Original score synthesized in code (music/score.py, numpy/scipy). No samples.
+Sound FX     Synthesized in code (mix.py + core/audio/sfx.py). No samples.
+Voices       Kokoro TTS v1.0 (kokoro-onnx), Apache-2.0 — voices bf_emma (Prof. Margo), am_puck (Pip).
+Fonts        Baloo 2 (Ek Type), Bungee (David Jonathan Ross), VT323 (Peter Hull) — Google Fonts, SIL Open Font License 1.1.
+Artwork      All characters, creatures, props, and backgrounds drawn procedurally in code (toon.js / chars.js / worlds.js).
+Style        Inspired by adult-swim-era sci-fi sitcom cartoons. Original cast, hardware, and story.
+Source Notes Based on user-provided summary igcse-edexcel-physics-unit-5-summary.md.

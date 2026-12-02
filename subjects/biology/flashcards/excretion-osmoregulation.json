@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "topic": "Excretion & Egestion",
+    "front": "Excretion",
+    "back": "Removal of metabolic waste product and toxic substances from the body through the excretory organ.",
+    "hint": "Think about removing metabolic wastes versus undigested food."
+  },
+  {
+    "id": 2,
+    "topic": "Excretion & Egestion",
+    "front": "Difference between excretion and egestion",
+    "back": "Excretion is the removal of metabolic waste products (like urine and sweat), whereas egestion is the removal of undigested waste products (faeces) through the anus.",
+    "hint": "One deals with metabolic waste, the other with undigested food."
+  },
+  {
+    "id": 3,
+    "topic": "Excretory Organs",
+    "front": "Excretory organs of the human body",
+    "back": "Kidney, Skin, Lungs, and Liver.",
+    "hint": "There are four main organs listed in the notes."
+  },
+  {
+    "id": 4,
+    "topic": "Urine Composition",
+    "front": "Composition of urine",
+    "back": "Water, urea, uric acid, creatinine, and ions (such as sodium chloride, phosphate, potassium, sulfate, and ammonia).",
+    "hint": "Includes water, nitrogenous wastes, and various ions."
+  },
+  {
+    "id": 5,
+    "topic": "Urine Composition",
+    "front": "Nitrogenous waste products of the kidney",
+    "back": "Urea, ammonia, and uric acid.",
+    "hint": "Three main nitrogen-containing waste products."
+  },
+  {
+    "id": 6,
+    "topic": "Metabolic Byproducts",
+    "front": "Origin of urea in the body",
+    "back": "Formed by the breakdown of nucleic acids and deamination of protein.",
+    "hint": "Associated with protein breakdown and nucleic acids."
+  },
+  {
+    "id": 7,
+    "topic": "Metabolic Byproducts",
+    "front": "Origin of creatinine in the body",
+    "back": "Formed by muscles.",
+    "hint": "Produced by muscle tissue metabolism."
+  },
+  {
+    "id": 8,
+    "topic": "Excretory Organs",
+    "front": "Waste product removed by the skin",
+    "back": "Sweat, which consists of a small amount of water, urea, uric acid, and ions.",
+    "hint": "Secreted through pores to cool the body."
+  },
+  {
+    "id": 9,
+    "topic": "Excretory Organs",
+    "front": "Waste product removed by the lungs",
+    "back": "Expired air consisting of carbon dioxide and water.",
+    "hint": "Gaseous waste from respiration."
+  },
+  {
+    "id": 10,
+    "topic": "Excretory Organs",
+    "front": "Waste product removed by the liver",
+    "back": "Bile, which consists of bile pigments and is excreted through the faeces.",
+    "hint": "Helps in digestion and produces pigments found in faeces."
+  },
+  {
+    "id": 11,
+    "topic": "Urine Formation",
+    "front": "Two main processes involved in urine formation",
+    "back": "1) Ultrafiltration of small molecules from the blood, and 2) Selective reabsorption of useful materials.",
+    "hint": "Filtering under pressure followed by taking back useful substances."
+  },
+  {
+    "id": 12,
+    "topic": "Urine Formation",
+    "front": "Ultrafiltration",
+    "back": "A high-pressure filtration through a semipermeable membrane in which colloidal particles are retained while small-sized solutes and solvent are forced to move across the membrane by hydrostatic pressure.",
+    "hint": "Occurs in the Bowman's capsule due to high blood pressure."
+  },
+  {
+    "id": 13,
+    "topic": "Nephron Structure",
+    "front": "Reason why the afferent arteriole is wider than the efferent arteriole",
+    "back": "To maintain the high hydrostatic blood pressure in the glomerulus required for ultrafiltration.",
+    "hint": "Inflow is wider than outflow to create backpressure."
+  },
+  {
+    "id": 14,
+    "topic": "Urine Formation",
+    "front": "Selective reabsorption",
+    "back": "The absorption of some of the glomerular filtrate back into the blood as the filtrate flows through the nephrons of the kidney.",
+    "hint": "Reclaiming useful items like glucose and water."
+  },
+  {
+    "id": 15,
+    "topic": "Urine Formation",
+    "front": "Reabsorption of glucose and amino acids",
+    "back": "100% reabsorbed from the proximal convoluted tubule by active transport.",
+    "hint": "Completely taken back into the blood because they are essential."
+  },
+  {
+    "id": 16,
+    "topic": "Osmoregulation",
+    "front": "Osmoregulation",
+    "back": "To regulate the constant water level in the cell to keep fluid and electrolyte balance and to maintain the osmotic pressure in the cell.",
+    "hint": "Balancing water and salt concentrations in the body."
+  },
+  {
+    "id": 17,
+    "topic": "Osmoregulation",
+    "front": "Hormone responsible for water balance in the kidney",
+    "back": "Anti-Diuretic Hormone (ADH).",
+    "hint": "Released by the pituitary gland when blood is concentrated."
+  },
+  {
+    "id": 18,
+    "topic": "Osmoregulation",
+    "front": "Kidney response when drinking a less amount of water",
+    "back": "Hypothalamus stimulates the pituitary gland to release ADH, which increases the permeability of the collecting duct to reabsorb more water, forming concentrated urine.",
+    "hint": "Conserves water and produces concentrated urine."
+  },
+  {
+    "id": 19,
+    "topic": "Osmoregulation",
+    "front": "Kidney response when drinking a large amount of water",
+    "back": "Hypothalamus stimulates the pituitary gland to stop ADH production, decreasing the permeability of the collecting duct so less water is reabsorbed, forming diluted urine.",
+    "hint": "Flushes out excess water by producing diluted urine."
+  },
+  {
+    "id": 20,
+    "topic": "Homeostasis",
+    "front": "Homeostasis",
+    "back": "The maintenance of a constant internal environment.",
+    "hint": "Keeping internal conditions stable despite external changes."
+  },
+  {
+    "id": 21,
+    "topic": "Homeostasis",
+    "front": "Negative feedback",
+    "back": "A regulatory mechanism in which a stimulus causes an opposite output in order to maintain an ideal level of whatever is being regulated.",
+    "hint": "Reverses a change to bring conditions back to normal."
+  },
+  {
+    "id": 22,
+    "topic": "Thermoregulation",
+    "front": "Three layers of the skin",
+    "back": "Epidermis, dermis, and hypodermis.",
+    "hint": "Outer, middle, and inner layers of the integumentary system."
+  },
+  {
+    "id": 23,
+    "topic": "Thermoregulation",
+    "front": "Mechanism of cooling by sweat glands",
+    "back": "Sweat is secreted onto the skin, and its evaporation draws latent heat of vaporization from the body, which cools the body down.",
+    "hint": "It is the heat lost during evaporation that cools you, not the sweat itself."
+  },
+  {
+    "id": 24,
+    "topic": "Thermoregulation",
+    "front": "Skin response on a hot day",
+    "back": "Vasodilation of blood vessels sends more blood to the skin, hair erector muscles relax so hair lies flat (reducing insulation), and sweat glands produce sweat for evaporative cooling.",
+    "hint": "Promotes heat loss through blood flow, flat hair, and sweat."
+  },
+  {
+    "id": 25,
+    "topic": "Thermoregulation",
+    "front": "Skin response on a cold day",
+    "back": "Vasoconstriction reduces blood flow to the skin, hair erector muscles contract to pull hairs upright (trapping an insulating layer of air), and sweat production stops.",
+    "hint": "Conserves heat through restricted blood flow, upright hairs, and no sweat."
+  }
+]

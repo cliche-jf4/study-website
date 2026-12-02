@@ -1,0 +1,35 @@
+1
+00:00:01,100 --> 00:00:04,700
+Living organisms work inside microscopic chambers
+
+2
+00:00:04,900 --> 00:00:08,800
+Microscopes find image scale over real length
+
+3
+00:00:09,300 --> 00:00:13,700
+Mitochondria turn glucose into cellular energy
+
+4
+00:00:14,000 --> 00:00:18,000
+Chlorophyll traps sunlight beside cell sap
+
+5
+00:00:18,300 --> 00:00:22,700
+Genetic threads direct proteins and cell division
+
+6
+00:00:24,600 --> 00:00:29,200
+Water drifts down gradient; carriers pump uphill
+
+7
+00:00:29,500 --> 00:00:34,700
+Catalysts fit at neutral pH until high heat warps them
+
+8
+00:00:36,800 --> 00:00:42,000
+Specialized cells build tissues, organs, and systems
+
+9
+00:00:42,300 --> 00:00:47,000
+Every reaction works together in balanced light

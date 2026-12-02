@@ -1,0 +1,20 @@
+StudyHub Paper-cut Lightbox Series — Third-Party Credits & Licences
+
+1. Typography
+   - "IM Fell English" (OFL-1.1), bundled in Lemo-Opuscar `core/fonts/`.
+
+2. Voice Synthesis & Alignment
+   - Kokoro-ONNX (`kokoro-v1.0.onnx` / `voices-v1.0.bin`), Apache-2.0 License
+     Voices used: `bf_emma` (Biology), `bm_lewis` (Physics).
+   - faster-whisper (`base.en`), MIT License — speech verification & word timestamps.
+
+3. Rendering & Tooling
+   - Three.js (`three`), MIT License — WebGL2 shadow-box & post-processing pipeline.
+   - FFmpeg 9.1 (Gyan build), LGPL/GPL — H.264/AAC encoding & EBU R128 two-pass loudnorm (-14 LUFS).
+
+4. Music & Foley
+   - Original synthesized acoustic paper-and-light scores (felt piano, celesta,
+     music box, Karplus-Strong plucked harp, bamboo flute, studio woodblock) and
+     procedural paper/light foley generated cleanly in Python (`tools/mix_note.py`)
+     at 48 kHz using `core/audio/sfx.py` primitives. No external sample recordings
+     or copyrighted music tracks used.
