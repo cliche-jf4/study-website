@@ -1,0 +1,30 @@
+# PDF EM Spectrum_completed.pdf  (2 pages)
+
+===== PAGE 1 =====
+[11|-|#000000] Question 1
+[IMG assets/quiz-img/None 450x384 @y=58]
+[9|-|#0d268c] 1(a)(i) Transverse waves; they travel at 3 x 10^8 m/s in a vacuum (no medium needed).
+[11|-|#000000] Question 2
+[11|-|#000000] The chart lists some electromagnetic waves
+[IMG assets/quiz-img/None 395x233 @y=519]
+[9|-|#0d268c] microwaves
+[9|-|#0d268c] gamma rays
+[9|-|#0d268c] X-rays
+
+===== PAGE 2 =====
+[11|-|#000000] Question 3
+[IMG assets/quiz-img/None 460x140 @y=58]
+[8|-|#0d268c] 3(i) Radio waves travel long distances and diffract around obstacles.
+[IMG assets/quiz-img/None 467x216 @y=207]
+[8|-|#0d268c] cooking / mobile phones
+[8|-|#0d268c] tissue heating / cataracts
+[8|-|#0d268c] sterilising / fluorescence
+[8|-|#0d268c] skin cancer / eye damage
+[11|-|#000000] Question 4
+[IMG assets/quiz-img/None 344x98 @y=455]
+[IMG assets/quiz-img/None 392x192 @y=562]
+[8|-|#0d268c] Light waves
+[8|-|#0d268c] Gamma rays
+[8|-|#0d268c] Microwaves
+[8|-|#0d268c] Gamma rays
+[8|-|#0d268c] Radio waves

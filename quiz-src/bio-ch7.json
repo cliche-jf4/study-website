@@ -1,0 +1,395 @@
+{
+  "id": "bio-ch7",
+  "subject": "biology",
+  "title": "Chapter 7 · Chemical Coordination",
+  "files": [
+    "subjects/biology/blank-worksheets/chapter-7-chemical-coordination-practice-paper-and-ms.pdf",
+    "subjects/biology/solved-worksheets/chapter-7-chemical-coordination-answer-key.pdf"
+  ],
+  "source": "subjects/biology/solved-worksheets/chapter-7-chemical-coordination-answer-key.pdf",
+  "groups": [
+    {
+      "id": "1",
+      "title": "Question 1",
+      "declaredMarks": 1,
+      "parts": [
+        {
+          "id": "1",
+          "ref": "1",
+          "prompt": "Which of the following statement(s) is/are true?\nI. Insulin converts glucose to glycogen\nII. Insulin causes blood glucose levels to fall\nIII. Glucose is stored as glucagon in the liver\nIV. Glycogen can be broken down to release glucose into the blood",
+          "marks": 1,
+          "type": "mcq",
+          "options": [
+            { "key": "A", "text": "I only" },
+            { "key": "B", "text": "II and IV" },
+            { "key": "C", "text": "III and IV" },
+            { "key": "D", "text": "I and II" }
+          ],
+          "answer": { "key": "B" },
+          "scheme": "Correct Option: B (II and IV) [1 mark]\nExplanation:\n• Statement II is TRUE: Insulin secreted by the pancreas causes liver and muscle cells to absorb glucose, causing blood glucose levels to fall.\n• Statement IV is TRUE: Glycogen stored in the liver is broken down into glucose by glucagon/adrenaline to increase blood glucose.\n• Statement I is FALSE: Insulin stimulates cells to convert glucose to glycogen, but insulin itself is a hormone, not an enzyme.\n• Statement III is FALSE: Glucose is stored as glycogen (not glucagon; glucagon is the hormone)."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Question 2",
+      "declaredMarks": 1,
+      "parts": [
+        {
+          "id": "2",
+          "ref": "2",
+          "prompt": "Which hormone controls the development of the male secondary sexual characteristics?",
+          "marks": 1,
+          "type": "mcq",
+          "options": [
+            { "key": "A", "text": "Testosterone" },
+            { "key": "B", "text": "Oestrogen" },
+            { "key": "C", "text": "Progesterone" },
+            { "key": "D", "text": "Follicle Stimulating Hormone (FSH)" }
+          ],
+          "answer": { "key": "A" },
+          "scheme": "Correct Answer: Testosterone [1 mark]\nTestosterone is produced in the testes and stimulates secondary sexual characteristics in males (e.g. voice breaking, body hair growth, muscle development)."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Question 3",
+      "declaredMarks": 1,
+      "parts": [
+        {
+          "id": "3",
+          "ref": "3",
+          "prompt": "Which of the following will NOT happen when the hormone adrenaline is released?",
+          "marks": 1,
+          "type": "mcq",
+          "options": [
+            { "key": "A", "text": "An increase in heart rate" },
+            { "key": "B", "text": "An increase in blood flow to the gut" },
+            { "key": "C", "text": "Dilation of the pupils" },
+            { "key": "D", "text": "An increase in breathing rate" }
+          ],
+          "answer": { "key": "B" },
+          "scheme": "Correct Answer: An increase in blood flow to the gut [1 mark]\nReason: During a 'fight or flight' response, adrenaline constricts blood vessels supplying the digestive tract (gut) to divert oxygenated blood to skeletal muscles and organs required for rapid action."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Question 4",
+      "declaredMarks": 1,
+      "parts": [
+        {
+          "id": "4",
+          "ref": "4",
+          "prompt": "Which of the following is a symptom of Type 1 diabetes?",
+          "marks": 1,
+          "type": "mcq",
+          "options": [
+            { "key": "A", "text": "High insulin in the blood" },
+            { "key": "B", "text": "Low glucose level in the blood" },
+            { "key": "C", "text": "Glucose present in the urine" },
+            { "key": "D", "text": "Insulin present in the urine" }
+          ],
+          "answer": { "key": "C" },
+          "scheme": "Correct Answer: Glucose present in the urine [1 mark]\nReason: In Type 1 diabetes, blood glucose concentration rises so high that the kidneys cannot reabsorb all the glucose filtered from the blood, causing glucose to overflow into the urine."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Question 5",
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "5a",
+          "ref": "(a)",
+          "prompt": "Define the key biological terms relating to chemical coordination:",
+          "marks": 4,
+          "type": "table",
+          "table": {
+            "headers": ["Term", "Definition"],
+            "rows": [
+              [
+                "Hormones",
+                {
+                  "input": true,
+                  "label": "Hormones",
+                  "marks": 1,
+                  "answer": [
+                    "chemical messenger in blood",
+                    "chemical substance carried in blood",
+                    "chemical messengers carried in blood",
+                    "chemical messenger in bloodstream"
+                  ]
+                }
+              ],
+              [
+                "Secreted",
+                {
+                  "input": true,
+                  "label": "Secreted",
+                  "marks": 1,
+                  "answer": [
+                    "passes outside cell",
+                    "passes out of cell",
+                    "chemical passes outside cell",
+                    "released from cell"
+                  ]
+                }
+              ],
+              [
+                "Glands",
+                {
+                  "input": true,
+                  "label": "Glands",
+                  "marks": 1,
+                  "answer": [
+                    "organs secrete chemicals",
+                    "organ secreting chemicals",
+                    "secrete chemicals",
+                    "produce and secrete chemicals"
+                  ]
+                }
+              ],
+              [
+                "Endocrine glands",
+                {
+                  "input": true,
+                  "label": "Endocrine glands",
+                  "marks": 1,
+                  "answer": [
+                    "secrete hormones into blood",
+                    "secrete products into blood",
+                    "secrete directly into blood",
+                    "release hormones into blood"
+                  ]
+                }
+              ]
+            ]
+          },
+          "scheme": "• Hormones: Chemical messenger substances, carried in the blood. [1 mark]\n• Secreted: Refers to the process where a cell makes a chemical that passes to the outside of the cell. [1 mark]\n• Glands: Organs that secrete chemicals. [1 mark]\n• Endocrine glands: Glands that secrete their products (hormones) directly into the blood. [1 mark]"
+        },
+        {
+          "id": "5b",
+          "ref": "(b)",
+          "prompt": "Identify the hormones A to D in the table below based on their primary function:",
+          "marks": 4,
+          "type": "table",
+          "table": {
+            "headers": ["Hormone", "One function of this hormone"],
+            "rows": [
+              [
+                {
+                  "input": true,
+                  "label": "A",
+                  "marks": 1,
+                  "answer": ["insulin"]
+                },
+                "Stimulates the liver to convert glucose to glycogen"
+              ],
+              [
+                {
+                  "input": true,
+                  "label": "B",
+                  "marks": 1,
+                  "answer": ["adrenaline", "epinephrine"]
+                },
+                "Controls the 'fight or flight' responses"
+              ],
+              [
+                {
+                  "input": true,
+                  "label": "C",
+                  "marks": 1,
+                  "answer": ["testosterone"]
+                },
+                "Controls the breaking of the voice at puberty in boys"
+              ],
+              [
+                {
+                  "input": true,
+                  "label": "D",
+                  "marks": 1,
+                  "answer": ["progesterone"]
+                },
+                "Completes the development of the uterus lining during the menstrual cycle"
+              ]
+            ]
+          },
+          "scheme": "• A = Insulin (Stimulates liver to store glucose as glycogen) [1 mark]\n• B = Adrenaline (Triggers fight or flight response) [1 mark]\n• C = Testosterone (Controls male puberty and voice breaking) [1 mark]\n• D = Progesterone (Maintains/completes uterus lining development) [1 mark]"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Question 6",
+      "context": "The graph shows the changes in blood glucose in a healthy woman over a 12-hour period.",
+      "figures": ["assets/quiz-img/bio-ch7-p2-i0.png"],
+      "declaredMarks": 11,
+      "parts": [
+        {
+          "id": "6a",
+          "ref": "(a)",
+          "prompt": "Explain why there was a rise in blood glucose at X.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Glucose absorbed after a meal",
+                "marks": 1,
+                "alts": [
+                  "absorbed after meal",
+                  "absorbed from food",
+                  "following a meal",
+                  "eaten a meal",
+                  "had lunch",
+                  "digestion of carbohydrates"
+                ]
+              }
+            ]
+          },
+          "scheme": "Glucose has been absorbed into the blood following a meal (e.g. lunch). [1 mark]"
+        },
+        {
+          "id": "6b",
+          "ref": "(b)",
+          "prompt": "How does the body bring about a decrease in blood glucose at Y? Your answer should include the words insulin, liver and pancreas.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Pancreas detects high blood glucose",
+                "marks": 1,
+                "alts": [
+                  "pancreas detects high glucose",
+                  "detected by pancreas",
+                  "pancreas senses rise"
+                ]
+              },
+              {
+                "label": "Pancreas secretes insulin into blood",
+                "marks": 1,
+                "alts": [
+                  "pancreas secretes insulin",
+                  "pancreas releases insulin",
+                  "insulin secreted into blood"
+                ]
+              },
+              {
+                "label": "Liver converts glucose to glycogen",
+                "marks": 1,
+                "alts": [
+                  "liver converts glucose to glycogen",
+                  "glucose to glycogen in liver",
+                  "liver absorbs glucose as glycogen",
+                  "uptake into liver forming glycogen"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. The high concentration of glucose in the blood is detected by the pancreas. [1 mark]\n2. The pancreas secretes the hormone insulin into the blood. [1 mark]\n3. Insulin stimulates the uptake of blood glucose into the liver, where it is converted into an insoluble storage carbohydrate called glycogen. [1 mark]"
+        },
+        {
+          "id": "6c-i",
+          "ref": "(c)(i)",
+          "prompt": "Diabetes is a disease where the body cannot control the concentration of glucose in the blood.\nWhy is this dangerous?",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Weakness, weight loss, coma, death",
+                "marks": 1,
+                "alts": [
+                  "weakness and weight loss",
+                  "coma and death",
+                  "leads to coma",
+                  "causes death",
+                  "extreme weakness",
+                  "loss of weight"
+                ]
+              }
+            ]
+          },
+          "scheme": "Untreated diabetes leads to extreme weakness and loss of weight, and eventually coma and death. [1 mark]"
+        },
+        {
+          "id": "6c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Describe two ways a person with diabetes can monitor their blood glucose level.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Coloured test strips for urine glucose",
+                "marks": 1,
+                "alts": [
+                  "test strips urine",
+                  "coloured test strips",
+                  "urine test strip",
+                  "glucose in urine"
+                ]
+              },
+              {
+                "label": "Electronic blood glucose sensor / meter",
+                "marks": 2,
+                "alts": [
+                  "blood glucose sensor",
+                  "blood glucose meter",
+                  "electronic glucose sensor",
+                  "electronic glucose meter",
+                  "glucometer",
+                  "direct measurement blood glucose"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Using coloured test strips to detect the presence of glucose in urine. [1 mark]\n2. Direct measurement of blood glucose concentration using an electronic blood glucose sensor / meter. [2 marks]"
+        },
+        {
+          "id": "6c-iii",
+          "ref": "(c)(iii)",
+          "prompt": "Explain two ways that a person with diabetes can help to control their blood glucose level.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Reduce carbohydrate / sugar intake in diet",
+                "marks": 1,
+                "alts": [
+                  "reduce carbohydrate intake",
+                  "reduce sugar intake",
+                  "less carbohydrates",
+                  "less sugar in diet",
+                  "control diet carbohydrates",
+                  "avoid sugary foods"
+                ]
+              },
+              {
+                "label": "Regular injections of insulin",
+                "marks": 2,
+                "alts": [
+                  "injections of insulin",
+                  "inject insulin",
+                  "insulin injections",
+                  "administer insulin"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Reducing the intake of carbohydrates/sugars in the daily diet. [1 mark]\n2. Administering regular injections of insulin. [2 marks]"
+        }
+      ]
+    }
+  ]
+}

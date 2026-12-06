@@ -1,0 +1,62 @@
+# PDF Mains_completed.pdf  (3 pages)
+
+===== PAGE 1 =====
+[14|-|#ff1418] MAINS WORKSHEET
+[11|-|#000000] 1. The diagram shows the lighting circuit in an office.
+[IMG assets/quiz-img/None 236x115 @y=58]
+[IMG assets/quiz-img/None 487x34 @y=182]
+[9|-|#0d268c] 1(a)(i) Each lamp gets the full 230 V (normal brightness); if one fails the others still work.
+[IMG assets/quiz-img/None 491x31 @y=263]
+[9|-|#0d268c] 1(a)(ii) The fuse breaks the circuit if the current becomes too large, preventing overheating/fire.
+[IMG assets/quiz-img/None 492x36 @y=324]
+[9|-|#0d268c] 1(a)(iii) A fuse has a thin wire with a low melting point; a large current heats it (I^2R) until it melts
+[9|-|#0d268c] and breaks the circuit.
+[IMG assets/quiz-img/None 490x54 @y=405]
+[9|-|#0d268c] 1(a)(iv) A circuit breaker can be reset rather than replaced, and it trips quickly/more sensitively.
+[11|-|#000000] 2. A hairdryer connected to the mains supply takes a current of 5.5 A.
+[IMG assets/quiz-img/None 431x121 @y=534]
+[9|-|#0d268c] 2(i) C, 7 A (the next rating above the normal 5.5 A).
+[11|-|#000000] (ii) Explain your answer                                                                                                                      (1)
+[9|-|#0d268c] 2(ii) The fuse must be rated just above normal current so it does not blow normally, but below a
+[9|-|#0d268c] dangerous current.
+
+===== PAGE 2 =====
+[11|-|#000000] (iii) The hairdryer has a plastic case so there is no need for an earth wire connection in the plug.
+[11|-|#000000] Explain why the hairdryer is still safe to use.
+[11|B|#a6a6a6] (2)
+[9|-|#0d268c] 2(iii) The plastic case is an insulator and there are no exposed metal parts to become live
+[9|-|#0d268c] (double insulation), so there is no conducting path through the user to earth.
+[IMG assets/quiz-img/None 407x83 @y=163]
+[11|-|#000000] 3.
+[IMG assets/quiz-img/None 497x472 @y=250]
+[9|-|#0d268c] 1 Water near appliances/wet hands can conduct electricity, giving a shock.
+[9|-|#0d268c] 2 Overloaded sockets/damaged cables overheat and can cause a fire.
+[9|-|#0d268c] 3 Hot elements (kettle, toaster, iron) can burn skin or ignite nearby material.
+
+===== PAGE 3 =====
+[11|-|#000000] 4. The photograph shows a hair dryer plugged into the mains supply. The hair dryer contains a fuse.
+[IMG assets/quiz-img/None 136x128 @y=58]
+[12|-|#242021] (a) State which wire in the hair dryer should be in series with the fuse.
+[12|B|#a8a9ad] (1)
+[10|-|#0d268c] (a) the live wire
+[12|-|#242021] (b) The fuse is an electrical safety feature used in mains-operated domestic
+[12|-|#242021] appliances. State two other electrical safety features that can be used in mains-
+[12|-|#242021] operated domestic appliances.
+[12|B|#a8a9ad] (2)
+[10|-|#0d268c] (b) Double insulation; a circuit breaker (or RCD / earthing).
+[12|-|#242021] (c) The hair dryer has a current of 9.6 A. The mains supply voltage is 230V.
+[12|-|#242021] (i) State the formula linking power, current and voltage.
+[12|B|#a8a9ad] (1)
+[10|-|#0d268c] (c)(i) P = V x I
+[12|-|#242021] (ii) Calculate the power of the hair dryer. Give the unit.
+[12|B|#a8a9ad] (3)
+[10|-|#0d268c] (c)(ii) P = 230 x 9.6 = 2208 W (about 2.2 kW)
+[12|-|#242021] (iii) The hair dryer contains a coil of wire which is used to heat air passing through the hair dryer.
+[12|-|#242021] Explain why the coil of wire heats up when there is a current in it.
+[12|B|#a8a9ad] (3)
+[10|-|#0d268c] (c)(iii) The coil has resistance; electrons collide with ions and transfer energy to it,
+[10|-|#0d268c] heating the coil (electrical energy -> thermal energy).
+[12|-|#242021] (d) Explain how a fuse protects a domestic appliance.
+[12|B|#a8a9ad] (3)
+[10|-|#0d268c] (d) If the current is too high the fuse wire heats and melts, breaking the circuit and
+[10|-|#0d268c] stopping the flow before the appliance overheats.

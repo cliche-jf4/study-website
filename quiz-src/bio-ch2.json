@@ -1,0 +1,823 @@
+{
+  "id": "bio-ch2",
+  "subject": "biology",
+  "title": "Chapter 2 · Organisms & Classification",
+  "files": [
+    "subjects/biology/blank-worksheets/chapter-2-organisms-and-classification-practice-paper.pdf",
+    "subjects/biology/solved-worksheets/chapter-2-organisms-and-classification-answer-key.pdf"
+  ],
+  "source": "subjects/biology/solved-worksheets/chapter-2-organisms-and-classification-answer-key.pdf",
+  "groups": [
+    {
+      "id": "1",
+      "title": "Question 1",
+      "context": "The following organisms can be classified into major groups:\nAmoeba   Lactobacillus   bean   Mucor   mosquito",
+      "declaredMarks": 10,
+      "parts": [
+        {
+          "id": "1a-i",
+          "ref": "(a)(i)",
+          "prompt": "From the list above give the name of a bacterium.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "(i) Bacterium: Lactobacillus [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Lactobacillus", "alts": ["Lactobacillus", "lactobacilli"] }
+            ]
+          }
+        },
+        {
+          "id": "1a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "From the list above give the name of a fungus.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "(ii) Fungus: Mucor [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Mucor", "alts": ["Mucor"] }
+            ]
+          }
+        },
+        {
+          "id": "1a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "From the list above give the name of a flowering plant.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "(iii) Flowering plant: bean [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "bean", "alts": ["bean"] }
+            ]
+          }
+        },
+        {
+          "id": "1a-iv",
+          "ref": "(a)(iv)",
+          "prompt": "From the list above give the name of an animal.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "(iv) Animal: mosquito [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "mosquito", "alts": ["mosquito"] }
+            ]
+          }
+        },
+        {
+          "id": "1b-i",
+          "ref": "(b)(i)",
+          "prompt": "Viruses are not included in most classification systems. Give three ways in which viruses differ from other living organisms.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "1. They only reproduce inside living cells / host cells. [1 mark]\n2. They have a protein coat / capsid instead of cellular structures. [1 mark]\n3. They contain only DNA or only RNA (one type of nucleic acid) and lack cytoplasm, organelles, and cell membrane. [1 mark]\n(Other valid points: Do not move, respire, excrete, grow, feed, or show sensitivity/homeostasis)",
+          "answer": {
+            "mode": "anyN",
+            "n": 3,
+            "points": [
+              { "label": "only reproduce inside living/host cells", "alts": ["reproduce inside living", "reproduce inside host", "need host cell", "cannot reproduce alone"] },
+              { "label": "protein coat / capsid", "alts": ["protein coat", "capsid"] },
+              { "label": "only DNA or only RNA", "alts": ["only DNA", "only RNA", "one type nucleic acid"] },
+              { "label": "not cellular / no cytoplasm or organelles", "alts": ["no cytoplasm", "no organelles", "not cellular", "lack cellular structure", "no cell membrane", "no mitochondria"] },
+              { "label": "smaller", "alts": ["smaller", "very small"] },
+              { "label": "do not move", "alts": ["do not move", "no movement", "cannot move"] },
+              { "label": "do not respire", "alts": ["do not respire", "no respiration", "cannot respire"] },
+              { "label": "do not excrete", "alts": ["do not excrete", "no excretion", "do not produce waste"] },
+              { "label": "do not grow", "alts": ["do not grow", "no growth", "cannot grow"] },
+              { "label": "do not feed / no nutrition", "alts": ["do not feed", "no nutrition", "do not take in food"] },
+              { "label": "no sensitivity / homeostasis", "alts": ["no sensitivity", "do not sense", "do not respond", "no homeostasis", "do not control internal"] }
+            ]
+          }
+        },
+        {
+          "id": "1b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Give one example of a disease caused by a virus, name the organism it infects, and describe its effect on the organism.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "• Disease: Tobacco Mosaic Virus (TMV) / Influenza / AIDS (HIV) / COVID-19 [1 mark]\n• Organism infected: Tobacco plants (for TMV) / Humans (for Influenza or HIV) [1 mark]\n• Effect: Discoloration/mottling of leaves preventing photosynthesis (TMV) / Destroys white blood cells & weakens immune system (HIV) / Fever & respiratory tract damage (Influenza) [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "viral disease", "alts": ["tobacco mosaic", "TMV", "influenza", "flu", "AIDS", "HIV", "COVID", "measles", "ebola", "rabies", "polio", "cold"] },
+              { "label": "organism infected", "alts": ["tobacco plant", "tobacco", "tomato", "human", "humans", "people", "person", "bird", "pig", "animal"] },
+              { "label": "effect on organism", "alts": ["discoloration leaves", "mottling leaves", "prevent photosynthesis", "destroys white blood cells", "weakens immune system", "immune system", "fever", "respiratory", "cough", "rash", "death", "cell death"] }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Question 2",
+      "context": "Yeast is a single-celled fungus. In a diagram of a yeast cell:\n• A: Cytoplasm\n• B: Glycogen granule / vacuole\n• C: Nucleus\n• D: Cell wall (chitin)\n• E: Cell membrane\n• F: Vacuole",
+      "declaredMarks": 4,
+      "parts": [
+        {
+          "id": "2a",
+          "ref": "(a)",
+          "prompt": "Complete the table by giving the letter of the part that carries out the function.",
+          "marks": 2,
+          "type": "table",
+          "scheme": "controls the movement of molecules into the cell: E (Cell membrane)\ncontains DNA that controls the cell: C (Nucleus)",
+          "table": {
+            "headers": ["Function", "Letter of part"],
+            "rows": [
+              [
+                "controls the movement of molecules into the cell",
+                { "input": true, "label": "E", "answer": ["E", "E (Cell membrane)", "cell membrane"] }
+              ],
+              [
+                "contains DNA that controls the cell",
+                { "input": true, "label": "C", "answer": ["C", "C (Nucleus)", "nucleus"] }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "2b",
+          "ref": "(b)",
+          "prompt": "Put a tick in the boxes next to the statements that are correct for yeast.",
+          "marks": 2,
+          "type": "multi",
+          "scheme": "1. can be used in the production of beer ✓\n2. cell wall is made of chitin ✓",
+          "options": [
+            { "key": "A", "text": "can be used in the production of beer" },
+            { "key": "B", "text": "contains chloroplasts" },
+            { "key": "C", "text": "cell wall is made of chitin" },
+            { "key": "D", "text": "can only reproduce inside living cells" },
+            { "key": "E", "text": "contains plasmids" }
+          ],
+          "answer": { "keys": ["A", "C"] }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Question 3",
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "3a",
+          "ref": "(a)",
+          "prompt": "Complete the table to show the characteristic features of the three groups of organisms. Type tick/yes if the group has the characteristic and cross/no (x) if it does not.",
+          "marks": 4,
+          "type": "table",
+          "scheme": "bacteria: Can carry out photosynthesis = ✓ (some) [given], Have a cell wall = ✓, Can be pathogenic = ✓\nfungi: Can carry out photosynthesis = ✗, Have a cell wall = ✓, Can be pathogenic = ✓\nviruses: Can carry out photosynthesis = ✗, Have a cell wall = ✗, Can be pathogenic = ✓",
+          "table": {
+            "headers": ["Group", "Can carry out photosynthesis", "Have a cell wall", "Can be pathogenic"],
+            "rows": [
+              [
+                "bacteria",
+                "✓ (some)",
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] }
+              ],
+              [
+                "fungi",
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] }
+              ],
+              [
+                "viruses",
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] },
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "3b",
+          "ref": "(b)",
+          "prompt": "Complete the table showing characteristics shared by most animals.",
+          "marks": 4,
+          "type": "table",
+          "scheme": "they move — some animals can fly / walk / swim\nthey control their internal conditions — blood glucose / body temperature / osmoregulation\nthey reproduce — increase of the population of foxes\nthey grow — cells divide / increase in mass or height",
+          "table": {
+            "headers": ["Characteristic", "Example"],
+            "rows": [
+              ["they require nutrition", "eating food"],
+              ["they respire", "releasing energy from carbohydrate"],
+              [
+                { "input": true, "label": "they move", "answer": ["they move", "move", "movement"] },
+                "some animals can fly / walk / swim"
+              ],
+              [
+                "they control their internal conditions",
+                { "input": true, "label": "blood glucose / body temperature / osmoregulation", "answer": ["blood glucose", "body temperature", "temperature", "osmoregulation", "sweating", "blood pressure", "water content", "homeostasis"] }
+              ],
+              [
+                { "input": true, "label": "they reproduce", "answer": ["they reproduce", "reproduce", "reproduction"] },
+                "increase of the population of foxes"
+              ],
+              [
+                "they grow",
+                { "input": true, "label": "cells divide / increase in mass or height", "answer": ["cells divide", "increase mass", "increase height", "increase size", "get bigger", "cell division"] }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Question 4",
+      "declaredMarks": 4,
+      "parts": [
+        {
+          "id": "4",
+          "ref": "4",
+          "prompt": "Complete the table by typing tick/yes if the organisms in the group have the feature and cross/no (x) if they do not.",
+          "marks": 4,
+          "type": "table",
+          "scheme": "have a protein coat: Bacteria ✗ (given), Fungus ✗ (given), Virus ✓ (given)\nall are pathogens: Bacteria ✗, Fungus ✗, Virus ✓\ncell walls made of chitin: Bacteria ✗, Fungus ✓, Virus ✗\ncontain DNA in a nucleus: Bacteria ✗, Fungus ✓, Virus ✗\nrespire: Bacteria ✓, Fungus ✓, Virus ✗",
+          "table": {
+            "headers": ["Feature of organism", "Bacteria", "Fungus", "Virus"],
+            "rows": [
+              ["have a protein coat", "✗ (given)", "✗ (given)", "✓ (given)"],
+              [
+                "all are pathogens",
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] },
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] }
+              ],
+              [
+                "cell walls made of chitin",
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] }
+              ],
+              [
+                "contain DNA in a nucleus",
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] }
+              ],
+              [
+                "respire",
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Question 5",
+      "declaredMarks": 3,
+      "parts": [
+        {
+          "id": "5",
+          "ref": "5",
+          "prompt": "In each box, type tick/yes if the structure is present or cross/no (x) if absent.",
+          "marks": 3,
+          "type": "table",
+          "scheme": "cell wall: Bacteria ✓, Fungi ✓, Viruses ✗\nnucleus: Bacteria ✗, Fungi ✓, Viruses ✗\nchloroplast: Bacteria ✓ (some given), Fungi ✗, Viruses ✗",
+          "table": {
+            "headers": ["Structure", "Bacteria", "Fungi", "Viruses"],
+            "rows": [
+              [
+                "cell wall",
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] }
+              ],
+              [
+                "nucleus",
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] }
+              ],
+              [
+                "chloroplast",
+                "✓ (some given)",
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] },
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Question 7",
+      "context": "Descriptions to match:\n• production of new organisms\n• respond to the surroundings (given for sensitivity)\n• taking in of food\n• increase in number of cells / mass\n• release of energy in cells\n• removal of metabolic waste",
+      "declaredMarks": 4,
+      "parts": [
+        {
+          "id": "7",
+          "ref": "7",
+          "prompt": "Match each characteristic of living organisms to its correct description.",
+          "marks": 4,
+          "type": "table",
+          "scheme": "sensitivity: respond to the surroundings (given)\nrespiration: release of energy in cells\nexcretion: removal of metabolic waste\nreproduction: production of new organisms\ngrowth: increase in number of cells / mass\nnutrition: taking in of food",
+          "table": {
+            "headers": ["Characteristic", "Matched Description"],
+            "rows": [
+              ["sensitivity", "respond to the surroundings (given)"],
+              [
+                "respiration",
+                { "input": true, "label": "release of energy in cells", "answer": ["release energy cells", "release of energy", "energy in cells"] }
+              ],
+              [
+                "excretion",
+                { "input": true, "label": "removal of metabolic waste", "answer": ["removal metabolic waste", "metabolic waste", "remove waste"] }
+              ],
+              [
+                "reproduction",
+                { "input": true, "label": "production of new organisms", "answer": ["production new organisms", "new organisms", "produce offspring"] }
+              ],
+              [
+                "growth",
+                { "input": true, "label": "increase in number of cells / mass", "answer": ["increase number cells", "increase mass", "number of cells"] }
+              ],
+              [
+                "nutrition",
+                { "input": true, "label": "taking in of food", "answer": ["taking in food", "taking food", "eating food"] }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Question 8",
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "8a",
+          "ref": "(a)",
+          "prompt": "Complete the table to give an example for each group.",
+          "marks": 4,
+          "type": "table",
+          "scheme": "animals: human / dog / mosquito / fly\nfungi: Mucor / yeast / mushroom\nbacteria: Lactobacillus / Pneumococcus / Salmonella\nprotoctists: Amoeba / Chlorella / Plasmodium",
+          "table": {
+            "headers": ["Group", "Example"],
+            "rows": [
+              [
+                "animals",
+                { "input": true, "label": "human / dog / mosquito / fly", "answer": ["human", "dog", "mosquito", "fly", "cat", "bird", "mammal", "fish", "lion", "mouse", "fox", "rabbit"] }
+              ],
+              [
+                "fungi",
+                { "input": true, "label": "Mucor / yeast / mushroom", "answer": ["Mucor", "yeast", "mushroom", "toadstool", "mould", "mold", "penicillium"] }
+              ],
+              [
+                "bacteria",
+                { "input": true, "label": "Lactobacillus / Pneumococcus / Salmonella", "answer": ["Lactobacillus", "Pneumococcus", "Salmonella", "E. coli", "ecoli", "streptococcus", "staphylococcus"] }
+              ],
+              [
+                "protoctists",
+                { "input": true, "label": "Amoeba / Chlorella / Plasmodium", "answer": ["Amoeba", "Chlorella", "Plasmodium", "seaweed", "algae", "paramecium", "euglena"], "reject": ["malaria"] }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "8b",
+          "ref": "(b)",
+          "prompt": "Complete the table to show if the feature is present in all, some, or none of each group.",
+          "marks": 3,
+          "type": "table",
+          "scheme": "fungi: Are multicellular = some, Cells have nucleus = all (given), Cells contain chloroplasts = none, Cells have cell walls = all (given)\nbacteria: Are multicellular = none, Cells have nucleus = none, Cells contain chloroplasts = some (given), Cells have cell walls = all (given)\nprotoctists: Are multicellular = none (given), Cells have nucleus = all, Cells contain chloroplasts = some (given), Cells have cell walls = some",
+          "table": {
+            "headers": ["Group", "Are multicellular", "Cells have nucleus", "Cells contain chloroplasts", "Cells have cell walls"],
+            "rows": [
+              [
+                "fungi",
+                { "input": true, "label": "some", "answer": ["some"] },
+                "all (given)",
+                { "input": true, "label": "none", "answer": ["none"] },
+                "all (given)"
+              ],
+              [
+                "bacteria",
+                { "input": true, "label": "none", "answer": ["none"] },
+                { "input": true, "label": "none", "answer": ["none"] },
+                "some (given)",
+                "all (given)"
+              ],
+              [
+                "protoctists",
+                "none (given)",
+                { "input": true, "label": "all", "answer": ["all"] },
+                "some (given)",
+                { "input": true, "label": "some", "answer": ["some"] }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "8c",
+          "ref": "(c)",
+          "prompt": "Bacteria and viruses can act as pathogens. Give an example of a disease caused by a virus.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Influenza / Common cold / AIDS (HIV) / Measles / COVID-19 / Tobacco Mosaic Virus [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "viral disease", "alts": ["influenza", "flu", "common cold", "cold", "AIDS", "HIV", "measles", "COVID", "tobacco mosaic", "TMV", "ebola", "herpes", "swine flu", "bird flu"] }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Question 9",
+      "declaredMarks": 4,
+      "parts": [
+        {
+          "id": "9a",
+          "ref": "(a)",
+          "prompt": "Suggest two reasons why most biologists do not classify viruses as living organisms.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. They cannot reproduce without a host cell. [1 mark]\n2. They do not carry out metabolic processes (no respiration, excretion, nutrition, growth, or movement). [1 mark]",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              { "label": "cannot reproduce without host cell", "alts": ["cannot reproduce without host", "reproduce in host cell", "only reproduce inside living", "need host cell"] },
+              { "label": "do not respire", "alts": ["do not respire", "no respiration", "cannot respire"] },
+              { "label": "do not excrete", "alts": ["do not excrete", "no excretion"] },
+              { "label": "do not feed / no nutrition", "alts": ["do not feed", "no nutrition", "do not need nutrition"] },
+              { "label": "do not grow", "alts": ["do not grow", "no growth"] },
+              { "label": "do not move", "alts": ["do not move", "no movement"] },
+              { "label": "do not sense / control internal conditions", "alts": ["do not sense", "no sensitivity", "do not control internal", "no homeostasis"] },
+              { "label": "not cellular / no metabolic processes", "alts": ["not cellular", "no metabolic processes", "no metabolism"] }
+            ]
+          }
+        },
+        {
+          "id": "9b",
+          "ref": "(b)",
+          "prompt": "Name one example of a virus.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Tobacco Mosaic Virus (TMV) / Influenza virus / HIV / Swine flu [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "virus example", "alts": ["tobacco mosaic", "TMV", "influenza", "HIV", "swine flu", "bird flu", "ebola", "herpes", "coronavirus", "COVID", "bacteriophage", "adenovirus", "measles"] }
+            ]
+          }
+        },
+        {
+          "id": "9c",
+          "ref": "(c)",
+          "prompt": "Give one structural difference between a bacterium and a virus.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "A bacterium has a cell wall/cell membrane/cytoplasm/plasmids/ribosomes, whereas a virus consists only of a protein coat (capsid) surrounding nucleic acid and lacks cellular organelles. [1 mark]",
+          "answer": {
+            "mode": "anyN",
+            "n": 1,
+            "points": [
+              { "label": "bacterium has cell wall / membrane / cytoplasm / plasmids / ribosomes", "alts": ["cell wall", "cell membrane", "cytoplasm", "plasmids", "ribosomes", "nucleoid", "flagellum"] },
+              { "label": "virus has protein coat / capsid", "alts": ["protein coat", "capsid", "envelope"] },
+              { "label": "virus lacks organelles / bacterium is larger", "alts": ["lacks organelles", "no organelles", "bacteria bigger", "viruses smaller"] }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Question 10",
+      "declaredMarks": 3,
+      "parts": [
+        {
+          "id": "10",
+          "ref": "10",
+          "prompt": "Complete the diagram by drawing and labeling the parts found inside the cell wall of a bacterium.",
+          "marks": 3,
+          "type": "draw",
+          "scheme": "• Cell membrane: Inner lining directly inside the cell wall. [1 mark]\n• Cytoplasm: Fluid filling the cell interior. [1 mark]\n• Genetic Material: Circular chromosome / nucleoid DNA strand and small circular plasmids. [1 mark]\n(Note: Reject nucleus or membrane-bound organelles)",
+          "answer": {
+            "points": [
+              { "label": "Cell membrane (inner lining inside cell wall)", "alts": ["cell membrane"], "marks": 1 },
+              { "label": "Cytoplasm (fluid filling cell interior)", "alts": ["cytoplasm"], "marks": 1 },
+              { "label": "Genetic material: circular chromosome / nucleoid DNA and plasmids (no nucleus)", "alts": ["nucleoid", "circular DNA", "plasmid"], "marks": 1 }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Question 11",
+      "context": "Lichens consist of a fungus and an algae living together.",
+      "declaredMarks": 6,
+      "parts": [
+        {
+          "id": "11a",
+          "ref": "(a)",
+          "prompt": "The fungus grows hyphae that help it feed by saprotrophic nutrition. Explain what is meant by the term saprotrophic nutrition.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "1. Feeding on dead or decaying organic material. [1 mark]\n2. Secretion of extracellular digestive enzymes onto the food outside the organism. [1 mark]\n3. Digestion occurs externally, followed by absorption of soluble digested products. [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "feeds on dead/decaying organic material", "alts": ["dead organic", "decaying organic", "dead material", "rotting", "decomposing", "dead matter"] },
+              { "label": "secretes extracellular digestive enzymes", "alts": ["extracellular enzymes", "secretes enzymes", "digestive enzymes", "release enzymes"] },
+              { "label": "digests externally and absorbs soluble products", "alts": ["digestion externally", "digests outside", "absorbs soluble", "absorption digested", "absorbs products"] }
+            ]
+          }
+        },
+        {
+          "id": "11b-i",
+          "ref": "(b)(i)",
+          "prompt": "In a fungal hypha diagram with parts labeled A to D (A = cell wall, B = cytoplasm, C = glycogen granule, D = cell wall chitin): Which letter labels the part made from chitin?",
+          "marks": 1,
+          "type": "short",
+          "scheme": "(i) Chitin cell wall: D [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "D", "alts": ["D"] }
+            ]
+          }
+        },
+        {
+          "id": "11b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Which letter labels the part made from glycogen?",
+          "marks": 1,
+          "type": "short",
+          "scheme": "(ii) Glycogen storage: B or C [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "B or C", "alts": ["B", "C", "B or C"] }
+            ]
+          }
+        },
+        {
+          "id": "11c",
+          "ref": "(c)",
+          "prompt": "Algae are green organisms that carry out photosynthesis. Name the molecule that makes algae look green.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Chlorophyll [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Chlorophyll", "alts": ["chlorophyll"] }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Question 12",
+      "declaredMarks": 5,
+      "parts": [
+        {
+          "id": "12a",
+          "ref": "(a)",
+          "prompt": "Explain why viruses are not classified as living.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "Viruses cannot reproduce without a host cell, do not respire, do not excrete, do not feed, do not grow, and lack a cellular structure (no cytoplasm or organelles). [3 marks]",
+          "answer": {
+            "mode": "anyN",
+            "n": 3,
+            "points": [
+              { "label": "cannot reproduce without host cell", "alts": ["cannot reproduce without host", "reproduce in host cell", "need host cell", "only reproduce inside living"] },
+              { "label": "do not respire", "alts": ["do not respire", "no respiration"] },
+              { "label": "do not excrete", "alts": ["do not excrete", "no excretion"] },
+              { "label": "do not feed / no nutrition", "alts": ["do not feed", "no nutrition"] },
+              { "label": "do not grow", "alts": ["do not grow", "no growth"] },
+              { "label": "do not move / no sensitivity", "alts": ["do not move", "no sensitivity", "do not respond"] },
+              { "label": "lack cellular structure / no cytoplasm or organelles", "alts": ["lack cellular structure", "no cytoplasm", "no organelles", "not cellular"] }
+            ]
+          }
+        },
+        {
+          "id": "12b",
+          "ref": "(b)",
+          "prompt": "Prions are simple proteins that cause fatal diseases. Suggest two ways in which prions differ from viruses.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Prions contain no genetic material (neither DNA nor RNA). [1 mark]\n2. Prions are simple proteins that are not recognized as foreign by the immune system (smaller than viruses and lack a protein coat/capsid). [1 mark]",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              { "label": "no genetic material (DNA or RNA)", "alts": ["no genetic material", "no DNA", "no RNA", "neither DNA nor RNA"] },
+              { "label": "not recognized by immune system", "alts": ["not recognized immune", "not recognised immune", "immune system"] },
+              { "label": "smaller than viruses", "alts": ["smaller", "smaller than viruses"] },
+              { "label": "lack protein coat / capsid (simple protein)", "alts": ["lack protein coat", "no capsid", "simple protein", "viruses have protein coat"] }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Question 13",
+      "declaredMarks": 6,
+      "parts": [
+        {
+          "id": "13a",
+          "ref": "(a)",
+          "prompt": "Complete the table using tick/yes if the feature is present and cross/no (x) if absent.",
+          "marks": 4,
+          "type": "table",
+          "scheme": "bacteria: Cell wall ✓, Plasmid ✓, Cytoplasm ✓ (given), Nucleus ✗\nfungi: Cell wall ✓, Plasmid ✗, Cytoplasm ✓, Nucleus ✓ (given)\nprotoctists: Cell wall ✗ (given), Plasmid ✗ (given), Cytoplasm ✓, Nucleus ✓",
+          "table": {
+            "headers": ["Group", "Cell wall", "Plasmid", "Cytoplasm", "Nucleus"],
+            "rows": [
+              [
+                "bacteria",
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                "✓ (given)",
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] }
+              ],
+              [
+                "fungi",
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "cross", "answer": ["cross", "no", "n", "x", "false"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                "✓ (given)"
+              ],
+              [
+                "protoctists",
+                "✗ (given)",
+                "✗ (given)",
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] },
+                { "input": true, "label": "tick", "answer": ["tick", "yes", "y", "true"] }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "13b-i",
+          "ref": "(b)(i)",
+          "prompt": "Name another type of pathogen.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "(i) Pathogen type: Virus / Prion [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Virus or Prion", "alts": ["virus", "viruses", "prion", "prions", "nematode", "helminth", "worm"] }
+            ]
+          }
+        },
+        {
+          "id": "13b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Give an example of a disease caused by a protoctist.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "(ii) Protoctist disease: Malaria (caused by Plasmodium) / Dysentery / Sleeping sickness [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "protoctist disease", "alts": ["malaria", "dysentery", "sleeping sickness", "giardiasis", "toxoplasmosis", "amoebiasis"] }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Question 14",
+      "declaredMarks": 5,
+      "parts": [
+        {
+          "id": "14a",
+          "ref": "(a)",
+          "prompt": "Complete the table to show the level of organisation of each example (Organelle, Organ, or System).",
+          "marks": 3,
+          "type": "table",
+          "scheme": "nucleus: Organelle (given)\ncirculation: System\nchloroplast: Organelle\nleaf: Organ\nbulb: Organ",
+          "table": {
+            "headers": ["Example", "Level of organisation"],
+            "rows": [
+              ["nucleus", "Organelle (given)"],
+              [
+                "circulation",
+                { "input": true, "label": "System", "answer": ["system", "organ system"] }
+              ],
+              [
+                "chloroplast",
+                { "input": true, "label": "Organelle", "answer": ["organelle"] }
+              ],
+              [
+                "leaf",
+                { "input": true, "label": "Organ", "answer": ["organ"] }
+              ],
+              [
+                "bulb",
+                { "input": true, "label": "Organ", "answer": ["organ"] }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "14b",
+          "ref": "(b)",
+          "prompt": "Place the following human structures in order of size from the smallest to the largest: liver, red blood cell, eye, white blood cell, kidney.",
+          "marks": 2,
+          "type": "table",
+          "scheme": "1. Red blood cell (Smallest)\n2. White blood cell\n3. Eye\n4. Kidney\n5. Liver (Largest)",
+          "table": {
+            "headers": ["Order", "Structure Name"],
+            "rows": [
+              [
+                "1 (Smallest)",
+                { "input": true, "label": "Red blood cell", "answer": ["red blood cell", "RBC", "erythrocyte"] }
+              ],
+              [
+                "2",
+                { "input": true, "label": "White blood cell", "answer": ["white blood cell", "WBC", "leukocyte"] }
+              ],
+              [
+                "3",
+                { "input": true, "label": "Eye", "answer": ["eye"] }
+              ],
+              [
+                "4",
+                { "input": true, "label": "Kidney", "answer": ["kidney"] }
+              ],
+              [
+                "5 (Largest)",
+                { "input": true, "label": "Liver", "answer": ["liver"] }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Question 15",
+      "context": "Write down the difference between the following terms:",
+      "declaredMarks": 10,
+      "parts": [
+        {
+          "id": "15a",
+          "ref": "(a)",
+          "prompt": "Prokaryotic and Eukaryotic cell.",
+          "marks": 5,
+          "type": "short",
+          "scheme": "• Cell Size: Prokaryotic small (< 5 µm); Eukaryotic larger (10–100 µm)\n• Nucleus: Prokaryotic no distinct nucleus (DNA free in cytoplasm); Eukaryotic membrane-bound nucleus containing linear DNA\n• Organelles: Prokaryotic no membrane-bound organelles (e.g. no mitochondria); Eukaryotic membrane-bound organelles present (mitochondria, ER, etc.)\n• DNA Structure: Prokaryotic circular DNA chromosome + plasmids; Eukaryotic linear chromosomes bound to histone proteins\n• Ribosomes: Prokaryotic smaller 70S ribosomes; Eukaryotic larger 80S ribosomes\n• Cell Wall: Prokaryotic peptidoglycan (murein); Eukaryotic cellulose (plants) or chitin (fungi)\n• Cell Division: Prokaryotic binary fission; Eukaryotic mitosis and meiosis",
+          "answer": {
+            "mode": "anyN",
+            "n": 5,
+            "points": [
+              { "label": "Cell size (<5 µm vs 10–100 µm)", "alts": ["smaller", "5 um", "10 100 um", "cell size", "larger"] },
+              { "label": "Nucleus (no nucleus vs membrane-bound nucleus)", "alts": ["no nucleus", "no distinct nucleus", "membrane bound nucleus", "true nucleus"] },
+              { "label": "Organelles (no membrane-bound organelles vs present)", "alts": ["no membrane bound organelles", "no organelles", "mitochondria", "organelles present"] },
+              { "label": "DNA structure (circular + plasmids vs linear + histones)", "alts": ["circular DNA", "plasmids", "linear DNA", "linear chromosomes", "histone"] },
+              { "label": "Ribosomes (70S vs 80S)", "alts": ["70S", "80S", "ribosomes"] },
+              { "label": "Cell wall (peptidoglycan vs cellulose/chitin)", "alts": ["peptidoglycan", "murein", "cellulose", "chitin"] },
+              { "label": "Cell division (binary fission vs mitosis/meiosis)", "alts": ["binary fission", "mitosis", "meiosis"] }
+            ]
+          }
+        },
+        {
+          "id": "15b",
+          "ref": "(b)",
+          "prompt": "Bacteria and Fungi.",
+          "marks": 5,
+          "type": "short",
+          "scheme": "• Cell Type: Bacteria prokaryotic; Fungi eukaryotic\n• Organization: Bacteria unicellular (microscopic); Fungi mostly multicellular hyphae/mycelium (except yeast)\n• Nucleus & Organelles: Bacteria absent (no mitochondria or ER); Fungi present (membrane-bound nucleus, mitochondria, ER)\n• Cell Wall: Bacteria peptidoglycan; Fungi chitin\n• Sterols in Membrane: Bacteria cholesterol / absent; Fungi ergosterol / sterols present\n• Replication & Spores: Bacteria binary fission (endospores for survival); Fungi budding / spores for reproduction / mitosis\n• Ribosomes: Bacteria 70S ribosomes; Fungi 80S ribosomes",
+          "answer": {
+            "mode": "anyN",
+            "n": 5,
+            "points": [
+              { "label": "Cell type (prokaryotic vs eukaryotic)", "alts": ["prokaryotic", "eukaryotic"] },
+              { "label": "Organization (unicellular vs mostly multicellular/hyphae)", "alts": ["unicellular", "multicellular", "hyphae", "mycelium"] },
+              { "label": "Nucleus & organelles (absent vs present)", "alts": ["no nucleus", "nucleus present", "no mitochondria", "mitochondria", "organelles"] },
+              { "label": "Cell wall (peptidoglycan vs chitin)", "alts": ["peptidoglycan", "chitin"] },
+              { "label": "Sterols in membrane (absent/cholesterol vs ergosterol/sterols)", "alts": ["ergosterol", "sterols", "cholesterol"] },
+              { "label": "Replication & spores (binary fission/endospores vs budding/mitosis/spores)", "alts": ["binary fission", "budding", "mitosis", "endospores", "spores reproduction"] },
+              { "label": "Ribosomes (70S vs 80S)", "alts": ["70S", "80S", "ribosomes"] }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

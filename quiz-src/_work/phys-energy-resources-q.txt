@@ -1,0 +1,26 @@
+# PDF Energy Resources.pdf  (3 pages)
+
+===== PAGE 1 =====
+[12|-|#ff1418] ENERGY RESOURCE WORKSHEET
+[11|-|#000000] 1. The diagram shows a type of power station used to generate electricity
+[IMG assets/quiz-img/phys-energy-resources-q-p1-i0.jpeg 472x309 @y=81]
+[IMG assets/quiz-img/phys-energy-resources-q-p1-i1.png 461x43 @y=399]
+[IMG assets/quiz-img/phys-energy-resources-q-p1-i2.jpeg 496x76 @y=452]
+[11|-|#000000] 2. An experimental solar updraft tower was built in Spain
+[IMG assets/quiz-img/phys-energy-resources-q-p1-i3.png 440x106 @y=559]
+
+===== PAGE 2 =====
+[IMG assets/quiz-img/phys-energy-resources-q-p2-i0.jpeg 383x230 @y=36]
+[IMG assets/quiz-img/phys-energy-resources-q-p2-i1.png 461x36 @y=275]
+[IMG assets/quiz-img/phys-energy-resources-q-p2-i2.jpeg 476x88 @y=320]
+[IMG assets/quiz-img/phys-energy-resources-q-p2-i3.png 461x125 @y=417]
+[IMG assets/quiz-img/phys-energy-resources-q-p2-i4.png 464x44 @y=551]
+[IMG assets/quiz-img/phys-energy-resources-q-p2-i5.png 461x59 @y=611]
+[IMG assets/quiz-img/phys-energy-resources-q-p2-i6.png 442x50 @y=678]
+
+===== PAGE 3 =====
+[11|-|#000000] 3. Some energy resources are renewable and others are non-renewable
+[IMG assets/quiz-img/phys-energy-resources-q-p3-i0.png 454x44 @y=58]
+[IMG assets/quiz-img/phys-energy-resources-q-p3-i1.png 463x37 @y=103]
+[IMG assets/quiz-img/phys-energy-resources-q-p3-i2.jpeg 471x274 @y=149]
+[IMG assets/quiz-img/phys-energy-resources-q-p3-i3.png 439x79 @y=432]

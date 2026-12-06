@@ -1,0 +1,2222 @@
+{
+  "id": "bio-ch4",
+  "subject": "biology",
+  "title": "Chapter 4 · Digestion & Food",
+  "files": [
+    "subjects/biology/blank-worksheets/chapter-4-digestion-practice-paper-and-ms.pdf",
+    "subjects/biology/blank-worksheets/chapter-4-food-practice-paper-and-ms.pdf",
+    "subjects/biology/solved-worksheets/chapter-4-digestion-and-food-answer-key.pdf"
+  ],
+  "source": "subjects/biology/solved-worksheets/chapter-4-digestion-and-food-answer-key.pdf",
+  "groups": [
+    {
+      "id": "A1",
+      "title": "Section A · Question 1: Popcorn Energy Content Investigation",
+      "context": "A student investigates how the time taken to transfer burning food affects the calculation of its energy content.\nBurning popcorn under a beaker of water yields the following results:\n• Sample 1: Quick Transfer = 7255 J per g | Slow Transfer = 4000 J per g\n• Sample 2: Quick Transfer = 8400 J per g | Slow Transfer = 5040 J per g",
+      "declaredMarks": 10,
+      "parts": [
+        {
+          "id": "A1a-i",
+          "ref": "(a)(i)",
+          "prompt": "Give the dependent variable in this investigation.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Energy content / temperature rise",
+                "alts": [
+                  "energy content",
+                  "energy content j per g",
+                  "temperature rise",
+                  "temp rise",
+                  "temperature change"
+                ]
+              }
+            ]
+          },
+          "scheme": "Energy content (in J per g) / Temperature rise (°C). [1 mark]"
+        },
+        {
+          "id": "A1a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Explain how the student could improve the reliability of his results.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              {
+                "label": "Repeat experiment multiple times",
+                "alts": [
+                  "repeat experiment",
+                  "repeat multiple times",
+                  "repeats",
+                  "repeat each sample"
+                ]
+              },
+              {
+                "label": "Calculate a mean/average",
+                "alts": [
+                  "calculate mean",
+                  "calculate average",
+                  "find mean",
+                  "find average"
+                ]
+              },
+              {
+                "label": "Identify/discard anomalies",
+                "alts": [
+                  "identify anomalies",
+                  "discard anomalies",
+                  "remove anomalies",
+                  "ignore anomalies",
+                  "anomalous results"
+                ]
+              }
+            ]
+          },
+          "scheme": "Repeat the experiment multiple times for each sample, calculate a mean/average, and identify/discard anomalies. [2 marks]"
+        },
+        {
+          "id": "A1a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Explain why the time taken to transfer the burning popcorn affects the energy content calculated.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Heat lost to surrounding air",
+                "alts": [
+                  "heat lost to air",
+                  "energy lost to air",
+                  "heat lost to surroundings",
+                  "energy lost to surroundings",
+                  "heat loss during transfer"
+                ]
+              },
+              {
+                "label": "Slower transfer gives lower calculated energy",
+                "alts": [
+                  "slower transfer greater heat loss",
+                  "slower transfer more heat lost",
+                  "lower calculated energy",
+                  "lower energy value",
+                  "less heat transferred"
+                ]
+              }
+            ]
+          },
+          "scheme": "Heat/energy is lost to the surrounding air during transfer; slower transfer leads to greater heat loss, yielding a lower calculated energy value. [2 marks]"
+        },
+        {
+          "id": "A1a-iv",
+          "ref": "(a)(iv)",
+          "prompt": "Give two ways that the student could modify the apparatus to improve accuracy.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              {
+                "label": "Copper calorimeter / insulate or shield beaker",
+                "alts": [
+                  "copper calorimeter",
+                  "insulate beaker",
+                  "shield beaker",
+                  "draught shield",
+                  "draft shield",
+                  "lagging"
+                ]
+              },
+              {
+                "label": "Supply pure oxygen gas",
+                "alts": [
+                  "pure oxygen",
+                  "supply oxygen",
+                  "oxygen gas",
+                  "complete combustion"
+                ]
+              },
+              {
+                "label": "Use a lid / foil cover",
+                "alts": [
+                  "use a lid",
+                  "lid on beaker",
+                  "foil cover",
+                  "cover beaker"
+                ]
+              }
+            ]
+          },
+          "scheme": "Use a copper calorimeter or shield/insulate the beaker; supply pure oxygen gas for complete combustion; use a lid/foil cover. [2 marks]"
+        },
+        {
+          "id": "A1b",
+          "ref": "(b)",
+          "prompt": "State the formula used to calculate the energy content of food (in J/g) from burning a food sample under water.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Mass of water (g) × 4.2",
+                "alts": [
+                  "mass of water",
+                  "water mass",
+                  "4.2"
+                ]
+              },
+              {
+                "label": "Temperature rise (°C)",
+                "alts": [
+                  "temperature rise",
+                  "temp rise",
+                  "temperature increase",
+                  "change in temperature",
+                  "delta t"
+                ]
+              },
+              {
+                "label": "Divided by mass of food (g)",
+                "alts": [
+                  "mass of food",
+                  "mass of popcorn",
+                  "food mass",
+                  "popcorn mass"
+                ]
+              }
+            ]
+          },
+          "scheme": "Formula: (mass of water in g × temperature rise in °C × 4.2) ÷ mass of popcorn/food in g. [3 marks]"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "Section A · Question 2: Enzyme Types, Sites of Production & pH Optimum",
+      "declaredMarks": 7,
+      "parts": [
+        {
+          "id": "A2a",
+          "ref": "(a)",
+          "prompt": "Complete the table giving information about different digestive enzymes.",
+          "marks": 4,
+          "type": "table",
+          "table": {
+            "headers": ["Type of Enzyme", "Example", "Site of Production", "Optimum pH"],
+            "rows": [
+              [
+                "amylase",
+                "salivary amylase",
+                {
+                  "input": true,
+                  "label": "Site of salivary amylase",
+                  "answer": ["salivary glands", "salivary gland", "mouth"]
+                },
+                "7.0"
+              ],
+              [
+                {
+                  "input": true,
+                  "label": "Type of pepsin",
+                  "answer": ["protease", "peptidase"]
+                },
+                "pepsin",
+                {
+                  "input": true,
+                  "label": "Site of pepsin",
+                  "answer": ["stomach", "gastric glands"]
+                },
+                "1.5"
+              ],
+              [
+                "lipase",
+                "pancreatic lipase",
+                "pancreas",
+                {
+                  "input": true,
+                  "label": "Optimum pH of pancreatic lipase",
+                  "answer": ["7.0 to 9.0", "7 to 9", "7-9", "7.0-9.0", "8", "8.0", "alkaline", "7.5", "8.5"]
+                }
+              ]
+            ]
+          },
+          "scheme": "Salivary glands [1], Protease/Peptidase [1], Stomach [1], pH 7.0–9.0 / alkaline [1]. [4 marks]"
+        },
+        {
+          "id": "A2b",
+          "ref": "(b)",
+          "prompt": "Explain why salivary amylase and pepsin have different optimum pH values.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Salivary amylase works in neutral mouth (pH 7.0)",
+                "alts": [
+                  "mouth neutral",
+                  "mouth ph 7",
+                  "salivary amylase neutral",
+                  "works in mouth"
+                ]
+              },
+              {
+                "label": "Pepsin works in acidic stomach (pH 1.5 / HCl)",
+                "alts": [
+                  "stomach acidic",
+                  "stomach ph 1.5",
+                  "stomach ph 2",
+                  "hydrochloric acid",
+                  "hcl",
+                  "pepsin acidic",
+                  "works in stomach"
+                ]
+              },
+              {
+                "label": "Unsuitable pH denatures enzyme / changes active site",
+                "alts": [
+                  "denature",
+                  "denatures",
+                  "denatured",
+                  "active site changes",
+                  "active site shape changes",
+                  "substrate cannot bind"
+                ]
+              }
+            ]
+          },
+          "scheme": "Salivary amylase works in the mouth which is neutral (pH 7.0), whereas pepsin works in the stomach which is acidic (pH 1.5 due to HCl). Enzymes denature at unsuitable pH as their active site shape changes, preventing substrate binding. [3 marks]"
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "title": "Section A · Question 3: Rabbit Alimentary Canal & Digestive Adaptation",
+      "context": "The diagram shows parts of the alimentary canal of a rabbit (teeth, oesophagus, stomach, pancreas, small intestine, large intestine, rectum).",
+      "declaredMarks": 11,
+      "parts": [
+        {
+          "id": "A3a",
+          "ref": "(a)",
+          "prompt": "Match the descriptions to the correct parts from the diagram.",
+          "marks": 3,
+          "type": "table",
+          "table": {
+            "headers": ["Description", "Part from Diagram"],
+            "rows": [
+              ["used to chew food", "teeth"],
+              [
+                "has most villi for absorption",
+                {
+                  "input": true,
+                  "label": "has most villi",
+                  "answer": ["small intestine", "ileum"]
+                }
+              ],
+              [
+                "produces hydrochloric acid",
+                {
+                  "input": true,
+                  "label": "produces HCl",
+                  "answer": ["stomach"]
+                }
+              ],
+              [
+                "stores faeces",
+                {
+                  "input": true,
+                  "label": "stores faeces",
+                  "answer": ["rectum"]
+                }
+              ]
+            ]
+          },
+          "scheme": "Small intestine [1], Stomach [1], Rectum [1]. [3 marks]"
+        },
+        {
+          "id": "A3b",
+          "ref": "(b)",
+          "prompt": "Explain how the liver helps digestion in the alimentary canal.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Produces bile",
+                "alts": [
+                  "produces bile",
+                  "makes bile",
+                  "secretes bile",
+                  "bile"
+                ]
+              },
+              {
+                "label": "Emulsifies lipids / increases surface area for lipase",
+                "alts": [
+                  "emulsifies lipids",
+                  "emulsifies fat",
+                  "emulsifies fats",
+                  "emulsification",
+                  "small droplets",
+                  "increases surface area"
+                ]
+              },
+              {
+                "label": "Alkaline / neutralises stomach acid",
+                "alts": [
+                  "neutralises stomach acid",
+                  "neutralizes stomach acid",
+                  "neutralises acid",
+                  "neutralizes acid",
+                  "alkaline",
+                  "optimum ph"
+                ]
+              }
+            ]
+          },
+          "scheme": "Produces bile; bile emulsifies lipids (breaks large fat droplets into small droplets to increase surface area for lipase); bile is alkaline and neutralises stomach acid to create optimum pH for pancreatic enzymes. [3 marks]"
+        },
+        {
+          "id": "A3c-i",
+          "ref": "(c)(i)",
+          "prompt": "Give two structural differences between bacterial cells and plant cells.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              {
+                "label": "Plasmids / no nucleus / circular DNA",
+                "alts": [
+                  "plasmids",
+                  "no nucleus",
+                  "circular dna",
+                  "no nuclear membrane"
+                ]
+              },
+              {
+                "label": "Murein/peptidoglycan cell wall (not cellulose)",
+                "alts": [
+                  "murein",
+                  "peptidoglycan",
+                  "not cellulose",
+                  "different cell wall"
+                ]
+              },
+              {
+                "label": "Lack chloroplasts / mitochondria",
+                "alts": [
+                  "no chloroplasts",
+                  "lack chloroplasts",
+                  "no mitochondria",
+                  "lack mitochondria",
+                  "no membrane-bound organelles"
+                ]
+              }
+            ]
+          },
+          "scheme": "Bacteria have plasmids (no nucleus/circular DNA), murein/peptidoglycan cell wall (not cellulose), and lack chloroplasts/mitochondria. [2 marks]"
+        },
+        {
+          "id": "A3c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Describe a test to show that rabbit faeces contain glucose.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Add Benedict's solution",
+                "alts": [
+                  "benedict",
+                  "benedicts",
+                  "benedict's solution",
+                  "benedict's reagent"
+                ]
+              },
+              {
+                "label": "Heat in water bath (70–80°C)",
+                "alts": [
+                  "heat",
+                  "water bath",
+                  "boil",
+                  "warm",
+                  "70",
+                  "80"
+                ]
+              },
+              {
+                "label": "Colour changes blue to green/yellow/orange/brick-red",
+                "alts": [
+                  "brick red",
+                  "brick-red",
+                  "orange",
+                  "yellow",
+                  "green",
+                  "blue to red"
+                ]
+              }
+            ]
+          },
+          "scheme": "Add Benedict's solution to the sample; heat in a water bath at 70–80°C for 3–5 mins; color changes from blue to green/yellow/orange/brick-red. [3 marks]"
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "title": "Section A · Question 4: Role of Enzymes & Temperature Effects",
+      "declaredMarks": 11,
+      "parts": [
+        {
+          "id": "A4a",
+          "ref": "(a)",
+          "prompt": "Describe the role of enzymes in cells.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Biological catalysts",
+                "alts": [
+                  "biological catalyst",
+                  "biological catalysts",
+                  "catalyst",
+                  "catalysts"
+                ]
+              },
+              {
+                "label": "Speed up reactions without being used up / lower activation energy",
+                "alts": [
+                  "speed up reactions",
+                  "increase rate of reaction",
+                  "faster reactions",
+                  "not used up",
+                  "lower activation energy"
+                ]
+              }
+            ]
+          },
+          "scheme": "Biological catalysts that speed up the rate of chemical/metabolic reactions without being used up by lowering activation energy. [2 marks]"
+        },
+        {
+          "id": "A4b",
+          "ref": "(b)",
+          "prompt": "Complete the table of enzymes, production site, and function.",
+          "marks": 5,
+          "type": "table",
+          "table": {
+            "headers": ["Enzyme", "Where Produced", "Function"],
+            "rows": [
+              [
+                "amylase",
+                "salivary gland",
+                {
+                  "input": true,
+                  "label": "Amylase function",
+                  "answer": [
+                    "breaks down starch into maltose",
+                    "starch to maltose",
+                    "digests starch to maltose",
+                    "starch into maltose"
+                  ]
+                }
+              ],
+              [
+                "protease",
+                {
+                  "input": true,
+                  "label": "Protease site",
+                  "answer": ["stomach", "pancreas", "stomach / pancreas", "small intestine"]
+                },
+                {
+                  "input": true,
+                  "label": "Protease function",
+                  "answer": [
+                    "breaks down protein into amino acids",
+                    "protein to amino acids",
+                    "protein into peptides",
+                    "digests protein",
+                    "proteins to amino acids"
+                  ]
+                }
+              ],
+              [
+                {
+                  "input": true,
+                  "label": "Enzyme cutting DNA",
+                  "answer": ["restriction", "restriction enzyme", "restriction endonuclease"]
+                },
+                "bacteria",
+                "cutting DNA at certain points"
+              ],
+              [
+                "ligase",
+                "cell nucleus",
+                {
+                  "input": true,
+                  "label": "Ligase function",
+                  "answer": [
+                    "joining dna",
+                    "joins dna",
+                    "joining genes",
+                    "joins genes",
+                    "join dna together"
+                  ]
+                }
+              ]
+            ]
+          },
+          "scheme": "Amylase function: breaks starch to maltose [1]; Protease site: stomach/pancreas [1]; Protease function: breaks protein to amino acids [1]; Restriction enzyme [1]; Ligase function: joins DNA/genes [1]. [5 marks]"
+        },
+        {
+          "id": "A4c",
+          "ref": "(c)",
+          "prompt": "Explain how changes in temperature affect the activity of an enzyme.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Low temp: low kinetic energy, fewer collisions",
+                "alts": [
+                  "low kinetic energy",
+                  "fewer collisions",
+                  "less kinetic energy",
+                  "slow collisions"
+                ]
+              },
+              {
+                "label": "Increasing temp increases kinetic energy & collisions up to optimum",
+                "alts": [
+                  "more kinetic energy",
+                  "more collisions",
+                  "collision frequency increases",
+                  "increases up to optimum",
+                  "optimum temperature"
+                ]
+              },
+              {
+                "label": "Above optimum: bonds break, active site changes shape (denatures)",
+                "alts": [
+                  "bonds break",
+                  "denatures",
+                  "denatured",
+                  "denaturation",
+                  "active site changes shape",
+                  "active site distorted"
+                ]
+              },
+              {
+                "label": "Substrate no longer fits",
+                "alts": [
+                  "substrate no longer fits",
+                  "substrate cannot bind",
+                  "not complementary",
+                  "no enzyme-substrate complex"
+                ]
+              }
+            ]
+          },
+          "scheme": "Low temperatures reduce kinetic energy, causing fewer enzyme-substrate collisions. Increasing temperature increases kinetic energy and collision frequency up to optimum. Above optimum temp, thermal energy breaks bonds in enzyme structure, changing active site shape (denaturation) so substrate no longer fits. [4 marks]"
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "title": "Section A · Question 5: Lipid Digestion & Villus Structure",
+      "declaredMarks": 13,
+      "parts": [
+        {
+          "id": "A5a-i",
+          "ref": "(a)(i)",
+          "prompt": "Three solutions (bile alone, bile + lipase, and boiled lipase) are added separately to an oil/water mixture. State what happens to the oil droplets in each mixture.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Bile alone: small droplets",
+                "alts": [
+                  "small droplets",
+                  "smaller droplets",
+                  "emulsifies",
+                  "emulsified"
+                ]
+              },
+              {
+                "label": "Bile + lipase: clears droplets completely / no droplets",
+                "alts": [
+                  "clears droplets",
+                  "no droplets",
+                  "droplets disappear",
+                  "clear solution",
+                  "completely clear"
+                ]
+              },
+              {
+                "label": "Boiled lipase: large droplets",
+                "alts": [
+                  "large droplets",
+                  "remains large droplets",
+                  "unchanged",
+                  "no digestion"
+                ]
+              }
+            ]
+          },
+          "scheme": "Bile alone produces small droplets (A) [1]; bile + lipase clears droplets completely (C) [1]; boiled lipase leaves large droplets (B) [1]. [3 marks]"
+        },
+        {
+          "id": "A5a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Explain why no droplets are seen after bile and lipase solution is added.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Bile emulsifies oil into small droplets",
+                "alts": [
+                  "bile emulsifies",
+                  "emulsifies oil",
+                  "emulsification",
+                  "small droplets"
+                ]
+              },
+              {
+                "label": "Increases surface area",
+                "alts": [
+                  "increases surface area",
+                  "larger surface area",
+                  "more surface area"
+                ]
+              },
+              {
+                "label": "Lipase digests lipids into fatty acids and glycerol",
+                "alts": [
+                  "lipase digests lipids",
+                  "lipase breaks down",
+                  "fatty acids and glycerol",
+                  "fatty acids",
+                  "glycerol"
+                ]
+              },
+              {
+                "label": "Products dissolve in water (soluble)",
+                "alts": [
+                  "soluble",
+                  "dissolve in water",
+                  "dissolve"
+                ]
+              }
+            ]
+          },
+          "scheme": "Bile emulsifies oil into small droplets, increasing surface area. Active lipase digests lipids into soluble fatty acids and glycerol, which dissolve in water so no insoluble oil droplets remain. [4 marks]"
+        },
+        {
+          "id": "A5b-i",
+          "ref": "(b)(i)",
+          "prompt": "Name the structure in the small intestine adapted for absorption.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Villus / villi",
+                "alts": ["villus", "villi"]
+              }
+            ]
+          },
+          "scheme": "Villus (villi). [1 mark]"
+        },
+        {
+          "id": "A5b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Explain how this structure is adapted to absorb glucose.",
+          "marks": 5,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Microvilli provide huge surface area",
+                "alts": [
+                  "microvilli",
+                  "large surface area",
+                  "huge surface area"
+                ]
+              },
+              {
+                "label": "Wall one cell thick for short diffusion distance",
+                "alts": [
+                  "one cell thick",
+                  "thin wall",
+                  "short diffusion distance",
+                  "short diffusion pathway"
+                ]
+              },
+              {
+                "label": "Dense capillary network maintains steep concentration gradient",
+                "alts": [
+                  "capillaries",
+                  "capillary network",
+                  "blood supply",
+                  "concentration gradient",
+                  "steep gradient"
+                ]
+              },
+              {
+                "label": "Many mitochondria produce ATP",
+                "alts": [
+                  "mitochondria",
+                  "produce atp",
+                  "release energy",
+                  "respiration"
+                ]
+              },
+              {
+                "label": "Active transport of glucose",
+                "alts": ["active transport"]
+              }
+            ]
+          },
+          "scheme": "1) Microvilli provide a huge surface area; 2) Wall is one cell thick for short diffusion distance; 3) Dense network of blood capillaries maintains a steep concentration gradient; 4) Epithelial cells contain many mitochondria to produce ATP for active transport of glucose. [5 marks]"
+        }
+      ]
+    },
+    {
+      "id": "A6",
+      "title": "Section A · Question 6: Rat Organ Systems & Excretory Processes",
+      "declaredMarks": 11,
+      "parts": [
+        {
+          "id": "A6a-i",
+          "ref": "(a)(i)",
+          "prompt": "Define the term organ.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Group of different tissues working together",
+                "alts": [
+                  "group of different tissues",
+                  "different tissues working together",
+                  "tissues working together"
+                ]
+              }
+            ]
+          },
+          "scheme": "An organ is a group of different tissues working together to perform a specific function. [1 mark]"
+        },
+        {
+          "id": "A6a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Name the organ that is part of the circulatory system.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Heart",
+                "alts": ["heart"]
+              }
+            ]
+          },
+          "scheme": "Heart. [1 mark]"
+        },
+        {
+          "id": "A6a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Name 3 other organ systems in a mammal.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 3,
+            "points": [
+              {
+                "label": "Nervous system",
+                "alts": ["nervous", "nervous system"]
+              },
+              {
+                "label": "Digestive system",
+                "alts": ["digestive", "digestive system"]
+              },
+              {
+                "label": "Respiratory system",
+                "alts": ["respiratory", "respiratory system", "breathing"]
+              },
+              {
+                "label": "Urinary / excretory system",
+                "alts": ["urinary", "excretory", "urinary system", "excretory system"]
+              }
+            ]
+          },
+          "scheme": "Any 3 of: Nervous, Digestive, Respiratory, Urinary. [3 marks]"
+        },
+        {
+          "id": "A6a-iv",
+          "ref": "(a)(iv)",
+          "prompt": "Name an organ system not among those listed above (nervous, digestive, respiratory, urinary, circulatory).",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 1,
+            "points": [
+              {
+                "label": "Skeletal system",
+                "alts": ["skeletal", "skeletal system"]
+              },
+              {
+                "label": "Reproductive system",
+                "alts": ["reproductive", "reproductive system"]
+              },
+              {
+                "label": "Endocrine / muscular / immune system",
+                "alts": ["endocrine", "muscular", "immune", "hormonal"]
+              }
+            ]
+          },
+          "scheme": "Skeletal / Reproductive. [1 mark]"
+        },
+        {
+          "id": "A6b",
+          "ref": "(b)",
+          "prompt": "Match the process to the correct organ.",
+          "marks": 5,
+          "type": "table",
+          "table": {
+            "headers": ["Process", "Organ"],
+            "rows": [
+              [
+                "ultrafiltration",
+                {
+                  "input": true,
+                  "label": "ultrafiltration",
+                  "answer": ["kidney", "kidneys"]
+                }
+              ],
+              [
+                "ventilation",
+                {
+                  "input": true,
+                  "label": "ventilation",
+                  "answer": ["lung", "lungs"]
+                }
+              ],
+              [
+                "insulin secretion",
+                {
+                  "input": true,
+                  "label": "insulin secretion",
+                  "answer": ["pancreas"]
+                }
+              ],
+              [
+                "hydrochloric acid secretion",
+                {
+                  "input": true,
+                  "label": "HCl secretion",
+                  "answer": ["stomach"]
+                }
+              ],
+              [
+                "bile production",
+                {
+                  "input": true,
+                  "label": "bile production",
+                  "answer": ["liver"]
+                }
+              ]
+            ]
+          },
+          "scheme": "Kidney [1], Lung [1], Pancreas [1], Stomach [1], Liver [1]. [5 marks]"
+        }
+      ]
+    },
+    {
+      "id": "A7",
+      "title": "Section A · Question 7 & 10: Bomb Calorimeter & Glucose Energy Calculation",
+      "declaredMarks": 6,
+      "parts": [
+        {
+          "id": "A7a-i",
+          "ref": "(a)(i)",
+          "prompt": "Suggest why oxygen gas is passed into the calorimeter.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Ensures complete combustion",
+                "alts": [
+                  "complete combustion",
+                  "burn completely",
+                  "all food burns",
+                  "all energy released"
+                ]
+              }
+            ]
+          },
+          "scheme": "Ensures complete combustion of food sample so all energy is released. [1 mark]"
+        },
+        {
+          "id": "A7a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Suggest why the waste gas pipe is coiled.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Increases surface area",
+                "alts": [
+                  "increases surface area",
+                  "larger surface area",
+                  "more surface area"
+                ]
+              },
+              {
+                "label": "More time for heat transfer to water",
+                "alts": [
+                  "more time",
+                  "longer time",
+                  "heat transfer to water",
+                  "transfers heat"
+                ]
+              }
+            ]
+          },
+          "scheme": "Increases surface area and time for heat transfer from hot waste gases to the water. [2 marks]"
+        },
+        {
+          "id": "A7a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Suggest why stirring the water improves the data collected.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Distributes heat evenly for accurate reading",
+                "alts": [
+                  "heat evenly distributed",
+                  "even temperature",
+                  "uniform temperature",
+                  "accurate temperature reading",
+                  "distribute heat evenly"
+                ]
+              }
+            ]
+          },
+          "scheme": "Ensures heat is evenly distributed throughout the water for accurate temperature readings. [1 mark]"
+        },
+        {
+          "id": "A7b-i",
+          "ref": "(b)(i)",
+          "prompt": "Use the graph to calculate the temperature increase for 1g of glucose (200 g water).",
+          "marks": 1,
+          "type": "numeric",
+          "figures": ["assets/quiz-img/bio-ch4-p4-i0.png"],
+          "answer": {
+            "value": 7.8,
+            "tol": 0.2,
+            "units": ["°C", "C"]
+          },
+          "scheme": "Temperature rise ΔT = 23.8°C - 16.0°C = 7.8°C (allow 7.6–7.8°C). [1 mark]"
+        },
+        {
+          "id": "A7b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Calculate the energy content of 1g of glucose using: Energy = (200 × ΔT × 4.2) / 1 g.",
+          "marks": 1,
+          "type": "numeric",
+          "answer": {
+            "value": 6552,
+            "tol": 170,
+            "alts": [6384],
+            "units": ["J/g", "J per g", "J"]
+          },
+          "scheme": "Energy content = (200 g × 7.8°C × 4.2) / 1 g = 6552 J per g (or 6384 J/g for ΔT = 7.6°C). [1 mark]"
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "title": "Section A · Question 11: Human Digestive Anatomy & Health Issues",
+      "context": "Anatomy diagram showing human digestive system (A: salivary gland, B: stomach, C: colon, D: rectum, E: anus, F: small intestine, G: pancreas, H: liver, I: oesophagus, J: mouth).",
+      "declaredMarks": 13,
+      "parts": [
+        {
+          "id": "A11a-i",
+          "ref": "(a)(i)",
+          "prompt": "Where is amylase made?",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "A and G (salivary gland, pancreas)",
+                "alts": ["A and G", "A, G", "A G", "salivary gland and pancreas"]
+              }
+            ]
+          },
+          "scheme": "A, G (salivary gland, pancreas). [1 mark]"
+        },
+        {
+          "id": "A11a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Where are faeces stored?",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "D (rectum)",
+                "alts": ["D", "rectum"]
+              }
+            ]
+          },
+          "scheme": "D (rectum). [1 mark]"
+        },
+        {
+          "id": "A11a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Where is protein digested?",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "B and F (stomach, small intestine)",
+                "alts": ["B and F", "B, F", "B F", "stomach and small intestine"]
+              }
+            ]
+          },
+          "scheme": "B, F (stomach, small intestine). [1 mark]"
+        },
+        {
+          "id": "A11b",
+          "ref": "(b)",
+          "prompt": "Describe and explain how the structure of the small intestine is adapted for absorbing digested food.",
+          "marks": 5,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Extremely long length for extended absorption time",
+                "alts": [
+                  "long length",
+                  "very long",
+                  "extremely long",
+                  "more time for absorption",
+                  "extended time"
+                ]
+              },
+              {
+                "label": "Folded wall with villi & microvilli for large surface area",
+                "alts": [
+                  "villi",
+                  "microvilli",
+                  "folded",
+                  "large surface area",
+                  "massive surface area"
+                ]
+              },
+              {
+                "label": "Thin wall (one cell thick) for rapid diffusion",
+                "alts": [
+                  "one cell thick",
+                  "thin wall",
+                  "short diffusion distance",
+                  "rapid diffusion"
+                ]
+              },
+              {
+                "label": "Rich capillary network maintains concentration gradient",
+                "alts": [
+                  "capillary network",
+                  "capillaries",
+                  "blood supply",
+                  "concentration gradient"
+                ]
+              },
+              {
+                "label": "Lacteals absorb fatty acids and glycerol",
+                "alts": [
+                  "lacteal",
+                  "lacteals",
+                  "fatty acids and glycerol",
+                  "lymph"
+                ]
+              }
+            ]
+          },
+          "scheme": "1) Extremely long length provides extended time for absorption; 2) Folded inner wall with villi and microvilli creates massive surface area; 3) Thin wall (one cell thick) for rapid diffusion; 4) Rich capillary network maintains high concentration gradient for soluble nutrients; 5) Lacteals absorb fatty acids and glycerol into lymph. [5 marks]"
+        },
+        {
+          "id": "A11c-i",
+          "ref": "(c)(i)",
+          "prompt": "Give the consequences of a diet lacking fresh fruit and fibre.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Constipation / bowel cancer (lack of fibre)",
+                "alts": [
+                  "constipation",
+                  "bowel cancer",
+                  "slow peristalsis"
+                ]
+              },
+              {
+                "label": "Scurvy (lack of Vitamin C)",
+                "alts": [
+                  "scurvy",
+                  "bleeding gums",
+                  "lack of vitamin c",
+                  "vitamin c deficiency"
+                ]
+              }
+            ]
+          },
+          "scheme": "Lack of fibre causes constipation / bowel cancer due to slow peristalsis; lack of Vitamin C causes scurvy. [2 marks]"
+        },
+        {
+          "id": "A11c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Give the consequences of a diet containing too much fat.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 3,
+            "points": [
+              {
+                "label": "Obesity / weight gain",
+                "alts": ["obesity", "weight gain", "overweight"]
+              },
+              {
+                "label": "Elevated blood cholesterol",
+                "alts": ["high cholesterol", "blood cholesterol", "cholesterol"]
+              },
+              {
+                "label": "Atheroma/plaque in coronary arteries / CHD",
+                "alts": [
+                  "atheroma",
+                  "plaque",
+                  "coronary heart disease",
+                  "chd",
+                  "blocked arteries",
+                  "heart disease"
+                ]
+              },
+              {
+                "label": "High blood pressure",
+                "alts": ["high blood pressure", "hypertension"]
+              }
+            ]
+          },
+          "scheme": "Excess fat leads to obesity, elevated blood cholesterol, atheroma/plaque in coronary arteries, leading to coronary heart disease (CHD) and high blood pressure. [3 marks]"
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "title": "Section A · Question 12: Stomach Protein Digestion & Coeliac Disease",
+      "declaredMarks": 10,
+      "parts": [
+        {
+          "id": "A12a",
+          "ref": "(a)",
+          "prompt": "Describe how food passes from mouth to stomach.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Peristalsis",
+                "alts": ["peristalsis"]
+              },
+              {
+                "label": "Waves of muscular contraction along oesophagus",
+                "alts": [
+                  "muscular contraction",
+                  "muscle contraction",
+                  "waves of contraction",
+                  "oesophagus",
+                  "esophagus"
+                ]
+              }
+            ]
+          },
+          "scheme": "Peristalsis (waves of muscular contraction along oesophagus). [2 marks]"
+        },
+        {
+          "id": "A12b",
+          "ref": "(b)",
+          "prompt": "Explain what happens to protein in the stomach.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Stomach secretes hydrochloric acid (pH 1.5–2.0)",
+                "alts": [
+                  "hydrochloric acid",
+                  "hcl",
+                  "acidic",
+                  "ph 1.5",
+                  "ph 2"
+                ]
+              },
+              {
+                "label": "Kills bacteria / provides optimum pH",
+                "alts": [
+                  "kills bacteria",
+                  "optimum ph",
+                  "optimum acidic"
+                ]
+              },
+              {
+                "label": "Pepsin / protease",
+                "alts": ["pepsin", "protease"]
+              },
+              {
+                "label": "Digests proteins into peptides / amino acids",
+                "alts": [
+                  "proteins into peptides",
+                  "proteins into amino acids",
+                  "peptides",
+                  "amino acids",
+                  "soluble"
+                ]
+              }
+            ]
+          },
+          "scheme": "Stomach wall secretes hydrochloric acid (pH 1.5–2.0) which kills bacteria and provides optimum acidic conditions for pepsin (protease). Pepsin digests large insoluble proteins into smaller soluble peptides/amino acids. [4 marks]"
+        },
+        {
+          "id": "A12c",
+          "ref": "(c)",
+          "prompt": "In coeliac disease, gluten damages villi, making them flattened/shortened. Suggest how coeliac disease affects a child's growth.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Reduced surface area for absorption",
+                "alts": [
+                  "reduced surface area",
+                  "smaller surface area",
+                  "less surface area",
+                  "less absorption"
+                ]
+              },
+              {
+                "label": "Less glucose and amino acids absorbed",
+                "alts": [
+                  "less glucose",
+                  "less amino acids",
+                  "fewer amino acids",
+                  "fewer nutrients absorbed"
+                ]
+              },
+              {
+                "label": "Less glucose means reduced respiration / ATP",
+                "alts": [
+                  "less respiration",
+                  "reduced respiration",
+                  "less atp",
+                  "less energy"
+                ]
+              },
+              {
+                "label": "Less amino acids means reduced protein synthesis for growth",
+                "alts": [
+                  "less protein synthesis",
+                  "reduced protein synthesis",
+                  "muscle development",
+                  "less growth"
+                ]
+              }
+            ]
+          },
+          "scheme": "Damaged/flattened villi drastically reduce surface area for absorption in small intestine. Less glucose and amino acids are absorbed into blood. Less glucose means reduced respiration/ATP release, and less amino acids means reduced protein synthesis for growth and muscle development. [4 marks]"
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "title": "Section A · Question 13: Liver Blood Vessels & Glucose Concentration Regulation",
+      "context": "Blood vessels attached to liver: hepatic artery, hepatic vein, hepatic portal vein.",
+      "declaredMarks": 6,
+      "parts": [
+        {
+          "id": "A13b",
+          "ref": "(b)",
+          "prompt": "How many of these blood vessels transport deoxygenated blood away from the liver?",
+          "marks": 1,
+          "type": "numeric",
+          "answer": {
+            "value": 1,
+            "tol": 0
+          },
+          "scheme": "1 (hepatic vein). [1 mark]"
+        },
+        {
+          "id": "A13c-i",
+          "ref": "(c)(i)",
+          "prompt": "Explain why glucose concentration in hepatic portal vein (9.0 mmol/dm³) is higher than in hepatic vein (6.6 mmol/dm³) 1 hour after a meal.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Glucose absorbed from small intestine into hepatic portal vein",
+                "alts": [
+                  "absorbed from small intestine",
+                  "absorbed into hepatic portal vein",
+                  "from gut",
+                  "from intestine"
+                ]
+              },
+              {
+                "label": "Insulin secreted by pancreas",
+                "alts": ["insulin", "pancreas secretes insulin"]
+              },
+              {
+                "label": "Liver takes up glucose and converts it to glycogen",
+                "alts": [
+                  "glucose to glycogen",
+                  "converted to glycogen",
+                  "stored as glycogen",
+                  "liver takes up glucose"
+                ]
+              }
+            ]
+          },
+          "scheme": "1 hour after a meal, glucose is actively absorbed from small intestine into hepatic portal vein; insulin is secreted by pancreas, causing liver cells to take up glucose and convert it into glycogen for storage, lowering glucose in hepatic vein. [3 marks]"
+        },
+        {
+          "id": "A13c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Explain why glucose concentration in hepatic vein (7.1 mmol/dm³) is higher than in hepatic portal vein (5.0 mmol/dm³) 5 hours after a meal.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Absorption ceased / glucagon secreted",
+                "alts": [
+                  "absorption ceased",
+                  "absorption stopped",
+                  "no glucose absorbed",
+                  "glucagon"
+                ]
+              },
+              {
+                "label": "Liver breaks down glycogen into glucose",
+                "alts": [
+                  "glycogen to glucose",
+                  "glycogen broken down",
+                  "breaks down glycogen",
+                  "releases glucose"
+                ]
+              }
+            ]
+          },
+          "scheme": "5 hours after a meal, absorption from gut has ceased; glucagon stimulates liver to break down stored glycogen into glucose, releasing it into the hepatic vein to maintain normal blood glucose level. [2 marks]"
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "title": "Section B · Question 1: Salmon Diet & Balanced Nutrition Components",
+      "declaredMarks": 4,
+      "parts": [
+        {
+          "id": "B1a",
+          "ref": "(a)",
+          "prompt": "Which statement describes what happens to salmon protein in the human stomach?",
+          "marks": 1,
+          "type": "mcq",
+          "options": [
+            {"key": "A", "text": "It is digested into amino acids"},
+            {"key": "B", "text": "Surface area increased by bile"},
+            {"key": "C", "text": "pH raised by HCl"},
+            {"key": "D", "text": "Absorbed by villi"}
+          ],
+          "answer": {"key": "A"},
+          "scheme": "Correct Option: A (it is digested into amino acids). [1 mark]"
+        },
+        {
+          "id": "B1b",
+          "ref": "(b)",
+          "prompt": "Complete the table listing components of a balanced diet and their functions.",
+          "marks": 3,
+          "type": "table",
+          "table": {
+            "headers": ["Component", "Function"],
+            "rows": [
+              ["lipid", "store of energy"],
+              [
+                "vitamin D",
+                {
+                  "input": true,
+                  "label": "vitamin D function",
+                  "answer": [
+                    "bone growth",
+                    "teeth growth",
+                    "calcium absorption",
+                    "prevents rickets",
+                    "strong bones"
+                  ]
+                }
+              ],
+              [
+                "iron",
+                {
+                  "input": true,
+                  "label": "iron function",
+                  "answer": [
+                    "haemoglobin",
+                    "hemoglobin",
+                    "red blood cells",
+                    "carry oxygen",
+                    "oxygen transport"
+                  ]
+                }
+              ],
+              [
+                "fibre",
+                {
+                  "input": true,
+                  "label": "fibre function",
+                  "answer": [
+                    "peristalsis",
+                    "prevents constipation",
+                    "moves food along gut",
+                    "bowel movement"
+                  ]
+                }
+              ]
+            ]
+          },
+          "scheme": "Vitamin D: bone/teeth growth / calcium absorption [1]; Iron: haemoglobin / red blood cells [1]; Fibre: peristalsis / prevents constipation [1]. [3 marks]"
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "title": "Section B · Question 2: Fruit Juice Sugar Content & Health Risks",
+      "context": "A student tests sugar content in 4 juices (5 cm³ juice + 5 cm³ Benedict's at 70°C for 3 mins): Juice A (blue), Juice B (brick red), Juice C (yellow), Juice D (green).",
+      "declaredMarks": 11,
+      "parts": [
+        {
+          "id": "B2a-i",
+          "ref": "(a)(i)",
+          "prompt": "Give two variables controlled in this investigation.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              {
+                "label": "Volume of fruit juice (5 cm³)",
+                "alts": [
+                  "volume of juice",
+                  "volume of fruit juice",
+                  "amount of juice",
+                  "5 cm3 juice"
+                ]
+              },
+              {
+                "label": "Volume of Benedict's solution (5 cm³)",
+                "alts": [
+                  "volume of benedict",
+                  "volume of benedict's",
+                  "amount of benedict",
+                  "5 cm3 benedict"
+                ]
+              },
+              {
+                "label": "Temperature (70°C)",
+                "alts": [
+                  "temperature",
+                  "70 degrees",
+                  "70 c",
+                  "water bath temperature"
+                ]
+              },
+              {
+                "label": "Heating time (3 mins)",
+                "alts": [
+                  "heating time",
+                  "time",
+                  "3 minutes",
+                  "3 mins",
+                  "duration"
+                ]
+              }
+            ]
+          },
+          "scheme": "Volume of fruit juice (5 cm³), volume of Benedict's solution (5 cm³), temperature (70°C), heating time (3 mins). [2 marks]"
+        },
+        {
+          "id": "B2a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Order the juices from highest to lowest sugar content.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "B, C, D, A",
+                "marks": 2,
+                "alts": ["B C D A", "B, C, D, A", "B -> C -> D -> A"],
+                "reject": ["A D C B", "A, D, C, B", "A -> D -> C -> B"]
+              }
+            ]
+          },
+          "scheme": "Order: B, C, D, A (Brick red > Yellow > Green > Blue). [2 marks]"
+        },
+        {
+          "id": "B2a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Explain how the student could use 1%, 5%, 10%, 20% sugar solutions to estimate exact sugar concentrations in the juices.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Test each standard sugar solution with Benedict's",
+                "alts": [
+                  "test standard",
+                  "test each sugar solution",
+                  "1% 5% 10% 20%",
+                  "known concentrations",
+                  "benedict"
+                ]
+              },
+              {
+                "label": "Use same volume, temperature (70°C) and time (3 mins)",
+                "alts": [
+                  "same volume",
+                  "same temperature",
+                  "same time",
+                  "same conditions",
+                  "control variables"
+                ]
+              },
+              {
+                "label": "Compare juice colour against standard colour scale",
+                "alts": [
+                  "compare colour",
+                  "compare color",
+                  "colour scale",
+                  "color scale",
+                  "match colour",
+                  "match color"
+                ]
+              }
+            ]
+          },
+          "scheme": "Test each standard sugar solution (1%, 5%, 10%, 20%) with the same volume of Benedict's at 70°C for 3 mins; compare juice color results against standard color scale to estimate concentration. [3 marks]"
+        },
+        {
+          "id": "B2b-i",
+          "ref": "(b)(i)",
+          "prompt": "Suggest why high sugar concentrations increase tooth decay.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Bacteria respire / feed on sugar",
+                "alts": [
+                  "bacteria",
+                  "respire sugar",
+                  "feed on sugar",
+                  "sugar substrate"
+                ]
+              },
+              {
+                "label": "Produce acid which dissolves tooth enamel",
+                "alts": [
+                  "produce acid",
+                  "acid dissolves enamel",
+                  "acid erodes enamel",
+                  "tooth enamel"
+                ]
+              }
+            ]
+          },
+          "scheme": "Sugar provides food/substrate for bacteria in the mouth; bacteria respire sugar and produce acid which dissolves tooth enamel. [2 marks]"
+        },
+        {
+          "id": "B2b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Explain another health risk to children drinking high-sugar juices.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Obesity / weight gain / Type 2 diabetes",
+                "alts": [
+                  "obesity",
+                  "weight gain",
+                  "type 2 diabetes",
+                  "diabetes",
+                  "cardiovascular disease"
+                ]
+              },
+              {
+                "label": "Excess sugar stored as fat / high blood glucose",
+                "alts": [
+                  "stored as fat",
+                  "excess energy",
+                  "high blood glucose",
+                  "blood sugar"
+                ]
+              }
+            ]
+          },
+          "scheme": "Risk of obesity/weight gain (excess sugar stored as fat) or Type 2 diabetes / increased risk of cardiovascular disease. [2 marks]"
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "title": "Section B · Question 3: Meal Food Components & Chemical Tests",
+      "declaredMarks": 10,
+      "parts": [
+        {
+          "id": "B3a",
+          "ref": "(a)",
+          "prompt": "Complete the table listing functions of food components.",
+          "marks": 4,
+          "type": "table",
+          "table": {
+            "headers": ["Component", "Function of Component"],
+            "rows": [
+              [
+                "vitamin A",
+                {
+                  "input": true,
+                  "label": "vitamin A",
+                  "answer": [
+                    "vision in dim light",
+                    "vision",
+                    "sight in dim light",
+                    "night vision",
+                    "healthy skin"
+                  ]
+                }
+              ],
+              [
+                "vitamin C",
+                {
+                  "input": true,
+                  "label": "vitamin C",
+                  "answer": [
+                    "healthy skin",
+                    "connective tissue",
+                    "prevents scurvy",
+                    "scurvy",
+                    "wound healing"
+                  ]
+                }
+              ],
+              ["vitamin D", "bone growth"],
+              [
+                "iron",
+                {
+                  "input": true,
+                  "label": "iron",
+                  "answer": [
+                    "haemoglobin",
+                    "hemoglobin",
+                    "oxygen transport",
+                    "red blood cells"
+                  ]
+                }
+              ],
+              [
+                "dietary fibre",
+                {
+                  "input": true,
+                  "label": "dietary fibre",
+                  "answer": [
+                    "peristalsis",
+                    "prevents constipation",
+                    "reduces constipation",
+                    "bowel movement"
+                  ]
+                }
+              ]
+            ]
+          },
+          "scheme": "Vitamin A: vision in dim light [1]; Vitamin C: skin/tissue health / prevents scurvy [1]; Iron: haemoglobin [1]; Fibre: peristalsis [1]. [4 marks]"
+        },
+        {
+          "id": "B3b",
+          "ref": "(b)",
+          "prompt": "Describe a chemical test to show that a meal contains glucose.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Add Benedict's solution",
+                "alts": [
+                  "benedict",
+                  "benedicts",
+                  "benedict's solution",
+                  "benedict's reagent"
+                ]
+              },
+              {
+                "label": "Heat in water bath (70–80°C)",
+                "alts": ["heat", "water bath", "70", "80", "boil"]
+              },
+              {
+                "label": "Colour changes blue to green/yellow/orange/brick-red",
+                "alts": [
+                  "brick red",
+                  "brick-red",
+                  "orange",
+                  "yellow",
+                  "green",
+                  "blue to red"
+                ]
+              }
+            ]
+          },
+          "scheme": "Add Benedict's solution to sample, heat in water bath (70–80°C); color change from blue to green/yellow/orange/brick-red indicates glucose. [3 marks]"
+        },
+        {
+          "id": "B3c-i",
+          "ref": "(c)(i)",
+          "prompt": "Give 3 chemical elements found in both lipids and proteins.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Carbon, Hydrogen, Oxygen (C, H, O)",
+                "alts": ["carbon hydrogen oxygen", "C H O", "carbon, hydrogen, oxygen"]
+              }
+            ]
+          },
+          "scheme": "Carbon, Hydrogen, Oxygen (C, H, O). [1 mark]"
+        },
+        {
+          "id": "B3c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Name the organs producing bile and lipase.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Bile: Liver",
+                "alts": ["liver"]
+              },
+              {
+                "label": "Lipase: Pancreas",
+                "alts": ["pancreas"]
+              }
+            ]
+          },
+          "scheme": "Bile: Liver [1] | Lipase: Pancreas [1]. [2 marks]"
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "title": "Section B · Question 4: Carbohydrate Testing & Storage Molecules",
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "B4a",
+          "ref": "(a)",
+          "prompt": "Describe the two chemical tests to identify glucose vs starch.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Starch test: add iodine solution",
+                "alts": ["iodine", "iodine solution"]
+              },
+              {
+                "label": "Starch result: turns blue-black",
+                "alts": ["blue-black", "blue black", "black"]
+              },
+              {
+                "label": "Glucose test: add Benedict's reagent and heat in water bath",
+                "alts": ["benedict", "benedict's", "heat", "water bath"]
+              },
+              {
+                "label": "Glucose result: turns brick-red / orange",
+                "alts": ["brick-red", "brick red", "orange", "yellow", "green"]
+              }
+            ]
+          },
+          "scheme": "Starch test: add iodine solution, color turns blue-black [2 marks]. Glucose test: add Benedict's reagent and heat in water bath, color turns brick-red/orange [2 marks]. [4 marks]"
+        },
+        {
+          "id": "B4b",
+          "ref": "(b)",
+          "prompt": "Complete the table showing carbohydrate storage in different groups.",
+          "marks": 4,
+          "type": "table",
+          "table": {
+            "headers": ["Group", "Example from Group", "Molecule Used to Store Carbohydrate"],
+            "rows": [
+              [
+                "animals",
+                "cat",
+                {
+                  "input": true,
+                  "label": "animals storage",
+                  "answer": ["glycogen"]
+                }
+              ],
+              [
+                "plants",
+                "maize",
+                {
+                  "input": true,
+                  "label": "plants storage",
+                  "answer": ["starch", "sucrose"]
+                }
+              ],
+              [
+                "fungi",
+                {
+                  "input": true,
+                  "label": "fungi example",
+                  "answer": ["mucor", "yeast", "mushroom"]
+                },
+                {
+                  "input": true,
+                  "label": "fungi storage",
+                  "answer": ["glycogen"]
+                }
+              ]
+            ]
+          },
+          "scheme": "Animals store as glycogen [1]; Plants store as starch/sucrose [1]; Fungi example: yeast/mucor [1]; Fungi store as glycogen [1]. [4 marks]"
+        }
+      ]
+    },
+    {
+      "id": "B5",
+      "title": "Section B · Question 5: Female Energy Requirements Graph & Analysis",
+      "declaredMarks": 10,
+      "parts": [
+        {
+          "id": "B5a",
+          "ref": "(a)",
+          "prompt": "Plot a line graph showing how age affects energy requirements at Sitting and Active levels.",
+          "marks": 5,
+          "type": "draw",
+          "answer": {
+            "points": [
+              {"label": "S: Linear scales using >50% of grid", "alts": ["scale"], "marks": 1},
+              {"label": "L: Straight lines joining points", "alts": ["lines"], "marks": 1},
+              {"label": "A: Axes labelled with units (kJ & age in years)", "alts": ["axes"], "marks": 1},
+              {"label": "P: Points plotted accurately for both series", "alts": ["points"], "marks": 1},
+              {"label": "K: Clear key/legend for Sitting and Active", "alts": ["key"], "marks": 1}
+            ]
+          },
+          "scheme": "Graph criteria: S (linear scales using >50% grid) [1], L (straight lines joining points) [1], A (axes labeled with units kJ & age) [1], P (points plotted accurately) [1], K (clear key/legend) [1]. [5 marks]"
+        },
+        {
+          "id": "B5b",
+          "ref": "(b)",
+          "prompt": "Describe how increasing age changes female energy requirements.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Increases with age up to 16–25 years",
+                "alts": [
+                  "increases with age",
+                  "increases up to",
+                  "rises to 25",
+                  "peaks at 25",
+                  "increases from 3"
+                ]
+              },
+              {
+                "label": "Then decreases / levels off at older ages",
+                "alts": [
+                  "decreases",
+                  "levels off",
+                  "drops",
+                  "declines",
+                  "41",
+                  "55"
+                ]
+              }
+            ]
+          },
+          "scheme": "Energy requirement increases with age from 3 up to 16–25 years, then decreases/levels off at older ages (41–55 years). [2 marks]"
+        },
+        {
+          "id": "B5c",
+          "ref": "(c)",
+          "prompt": "Explain the effect that activity level has on energy requirements.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Active females require more energy at all ages",
+                "alts": [
+                  "active require more energy",
+                  "more energy when active",
+                  "higher energy requirement"
+                ]
+              },
+              {
+                "label": "Physical activity requires more muscle contraction",
+                "alts": [
+                  "muscle contraction",
+                  "muscles contract",
+                  "more movement"
+                ]
+              },
+              {
+                "label": "Higher rate of cellular respiration / ATP production",
+                "alts": [
+                  "more respiration",
+                  "higher rate of respiration",
+                  "cellular respiration",
+                  "produce atp",
+                  "more atp"
+                ]
+              }
+            ]
+          },
+          "scheme": "Active females require significantly more energy at all ages because physical activity requires more muscle contraction, which demands higher rates of cellular respiration to produce ATP energy. [3 marks]"
+        }
+      ]
+    },
+    {
+      "id": "B6",
+      "title": "Section B · Question 6: Squirrel Nutrition & Ecosystem Population Dynamics",
+      "declaredMarks": 14,
+      "parts": [
+        {
+          "id": "B6a",
+          "ref": "(a)",
+          "prompt": "Describe a method to show that a nut contains fat.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Crush/grind nut and dissolve in ethanol",
+                "alts": ["crush", "grind", "ethanol", "alcohol"]
+              },
+              {
+                "label": "Filter and pour liquid into water",
+                "alts": ["pour into water", "add water", "filter"]
+              },
+              {
+                "label": "White milky emulsion indicates fat",
+                "alts": [
+                  "white emulsion",
+                  "milky emulsion",
+                  "cloudy white",
+                  "white precipitate"
+                ]
+              }
+            ]
+          },
+          "scheme": "Ethanol emulsion test: crush/grind nut sample, dissolve in ethanol, filter, pour liquid into water; formation of a white milky emulsion indicates fat. [3 marks]"
+        },
+        {
+          "id": "B6b-i",
+          "ref": "(b)(i)",
+          "prompt": "Explain the role of fibre in the squirrel's diet.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Adds bulk and stimulates peristalsis",
+                "alts": [
+                  "adds bulk",
+                  "bulk",
+                  "peristalsis",
+                  "stimulates peristalsis"
+                ]
+              },
+              {
+                "label": "Moves food along intestine / prevents constipation",
+                "alts": [
+                  "moves food",
+                  "prevents constipation",
+                  "constipation"
+                ]
+              }
+            ]
+          },
+          "scheme": "Fibre adds bulk to indigestible food material, stimulating peristalsis along intestine to move food and prevent constipation. [2 marks]"
+        },
+        {
+          "id": "B6b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Explain which nut (Nut A: 0.05 mg/g iron, 150 mg/g protein vs Nut B: 0.03 mg/g iron, 78 mg/g protein) is better for making red blood cells.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Nut A has more iron for haemoglobin",
+                "alts": ["nut a", "more iron", "haemoglobin", "hemoglobin"]
+              },
+              {
+                "label": "More protein for red blood cell production",
+                "alts": ["more protein", "protein for red blood cells", "150"]
+              }
+            ]
+          },
+          "scheme": "Nut A is better because it contains more iron (0.05 mg/g) needed to synthesise haemoglobin, and more protein (150 mg/g) for red blood cell production. [2 marks]"
+        },
+        {
+          "id": "B6b-iii",
+          "ref": "(b)(iii)",
+          "prompt": "Nut A has a mass of 28.0 g. Calculate total mass of carbohydrate (167 mg/g = 0.167 g/g).",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 4.68,
+            "tol": 0.02,
+            "alts": [4.676],
+            "units": ["g"],
+            "working": [
+              {
+                "label": "0.167 × 28.0",
+                "alts": ["0.167 x 28", "0.167 * 28", "167 x 28"]
+              }
+            ]
+          },
+          "scheme": "Calculation: 0.167 g/g × 28.0 g = 4.68 g (or 4.676 g). [2 marks]"
+        },
+        {
+          "id": "B6c",
+          "ref": "(c)",
+          "prompt": "Discuss possible reasons for the decrease in squirrel numbers from 2010 to 2018 using the population graphs.",
+          "marks": 5,
+          "type": "short",
+          "figures": ["assets/quiz-img/bio-ch4-p9-i0.png"],
+          "answer": {
+            "mode": "anyN",
+            "n": 5,
+            "points": [
+              {
+                "label": "Fox population increased / more predation",
+                "alts": [
+                  "fox population increased",
+                  "more foxes",
+                  "predation",
+                  "foxes eat squirrels",
+                  "2.5 to 7"
+                ]
+              },
+              {
+                "label": "Tree density decreased / less food and habitat",
+                "alts": [
+                  "trees decreased",
+                  "fewer trees",
+                  "less food",
+                  "less habitat",
+                  "nesting habitats",
+                  "21.5 to 20"
+                ]
+              },
+              {
+                "label": "Increased competition for food/space",
+                "alts": [
+                  "competition",
+                  "compete for food",
+                  "compete for space"
+                ]
+              },
+              {
+                "label": "Outbreak of disease / infection",
+                "alts": ["disease", "infection", "pathogen"]
+              },
+              {
+                "label": "Harsh weather / human disturbance",
+                "alts": [
+                  "weather",
+                  "climate",
+                  "human disturbance",
+                  "deforestation"
+                ]
+              }
+            ]
+          },
+          "scheme": "1) Fox population increased significantly (from 2.5 to 7 per km²), causing increased predation on squirrels; 2) Tree density decreased slightly, reducing food supply (nuts) and nesting habitats; 3) Increased competition for food/space; 4) Outbreak of disease/infection; 5) Harsh weather or human disturbance. [5 marks]"
+        }
+      ]
+    }
+  ]
+}

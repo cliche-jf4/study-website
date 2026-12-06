@@ -1,0 +1,506 @@
+{
+ "id": "phys-static",
+ "subject": "physics",
+ "title": "Static Electricity (Unit 2)",
+ "files": [
+  "subjects/physics/blank-worksheets/PDF Static Electricity.pdf",
+  "subjects/physics/solved-worksheets/PDF Static Electricity_completed.pdf"
+ ],
+ "source": "subjects/physics/solved-worksheets/PDF Static Electricity_completed.pdf",
+ "groups": [
+  {
+   "id": "1",
+   "title": "Question 1",
+   "context": "A man pushes a metal trolley along a corridor towards a lift.\nThe trolley has nylon wheels and the floor of the corridor is covered with plastic.\nThe man wears shoes with rubber soles.\nAs he moves the trolley, the man gains an electric charge.",
+   "parts": [
+    {
+     "id": "1a",
+     "ref": "(a)",
+     "prompt": "Explain how the man gains an electric charge.",
+     "marks": 2,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "friction",
+        "alts": [
+         "friction",
+         "rubbing",
+         "rubs"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "electrons transfer",
+        "alts": [
+         "electrons transferred",
+         "electrons move",
+         "electrons gained",
+         "electrons lost"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "Friction between the rubber soles and the plastic floor transfers electrons, leaving the man electrically charged."
+    },
+    {
+     "id": "1b",
+     "ref": "(b)",
+     "prompt": "Metal appliances, such as the lift button, are earthed for safety.\nExplain why the man receives a shock even though the button is properly earthed.",
+     "marks": 3,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "insulated from earth",
+        "alts": [
+         "insulate",
+         "insulator",
+         "insulated"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "charge cannot escape",
+        "alts": [
+         "charge builds up",
+         "charge stays",
+         "charge cannot leak"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "charge flows to earth",
+        "alts": [
+         "discharges through him",
+         "charge flows through him",
+         "current flows through him"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "The rubber soles and nylon wheels insulate him from earth, so the charge cannot escape. Touching the earthed button lets charge flow through him to earth -> shock."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Question 2",
+   "context": "The photograph shows an investigation of static electricity.\nA teacher rubs a balloon with a cloth so that the balloon gains a positive charge.\nShe then holds the balloon close to her head, and her hair rises.",
+   "figures": [
+    "assets/quiz-img/phys-static-q-p1-i2.jpeg"
+   ],
+   "parts": [
+    {
+     "id": "2a",
+     "ref": "(a)",
+     "prompt": "Explain, in terms of moving charges, how the balloon becomes positively charged.",
+     "marks": 2,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "electrons move off balloon",
+        "alts": [
+         "electrons rubbed off",
+         "electrons removed",
+         "electrons leave balloon",
+         "electrons transferred to cloth"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "more positive than negative",
+        "alts": [
+         "loses electrons",
+         "electron loss",
+         "positive charge left"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "Electrons are rubbed off the balloon onto the cloth, leaving more positive than negative charge on the balloon."
+    },
+    {
+     "id": "2b",
+     "ref": "(b)",
+     "prompt": "Explain why the teacher's hair rises.",
+     "marks": 2,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "hairs same charge repel",
+        "alts": [
+         "same charge",
+         "like charges repel",
+         "strands repel",
+         "hairs repel each other"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "attracted to balloon",
+        "alts": [
+         "attracted to opposite charge",
+         "attracted by balloon",
+         "opposite charge attracts"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "Each hair gains the same charge, so the strands repel each other and are also attracted to the oppositely charged balloon, making them stand up."
+    },
+    {
+     "id": "2c",
+     "ref": "(c)",
+     "prompt": "Suggest why the charge remains on the balloon even when it is being held.",
+     "marks": 1,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "insulator",
+        "alts": [
+         "rubber insulator",
+         "balloon insulates",
+         "cannot conduct",
+         "charge cannot flow"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "Rubber is an insulator, so charge cannot flow through the balloon to her hand."
+    },
+    {
+     "id": "2d",
+     "ref": "(d)",
+     "prompt": "Suggest why the experiment does not work so well when the air is humid (damp).",
+     "marks": 1,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "moisture conducts",
+        "alts": [
+         "water conducts",
+         "damp air conducts",
+         "charge leaks away",
+         "charge lost to air",
+         "charge escapes"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "Damp air and moisture conduct charge away, so it leaks from the balloon."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Question 3",
+   "context": "A car becomes electrically charged as it travels along a road.",
+   "figures": [
+    "assets/quiz-img/phys-static-q-p2-i4.jpeg"
+   ],
+   "parts": [
+    {
+     "id": "3ai",
+     "ref": "(a)(i)",
+     "prompt": "Explain how a moving car becomes electrically charged.",
+     "marks": 2,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "friction",
+        "alts": [
+         "friction",
+         "rubbing",
+         "rubs"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "electrons transfer",
+        "alts": [
+         "electrons transferred",
+         "electrons move",
+         "electrons gained",
+         "electrons lost"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "Friction between the tyres and the road transfers electrons to the car."
+    },
+    {
+     "id": "3aii",
+     "ref": "(a)(ii)",
+     "prompt": "Why does this charge remain on the car after it has stopped moving?",
+     "marks": 1,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "insulated",
+        "alts": [
+         "rubber insulates",
+         "tyres insulate",
+         "tyres insulator",
+         "cannot flow to earth",
+         "cannot discharge"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "The rubber tyres insulate the car, so the charge cannot flow to earth."
+    },
+    {
+     "id": "3bi",
+     "ref": "(b)(i)",
+     "prompt": "Some people prefer to prevent their car from becoming charged. They do this by fixing a metal strap underneath the car. The metal strap rubs on the ground as the car moves.\nSuggest why it is safer to have no electrical charge on a car.",
+     "marks": 1,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "spark",
+        "alts": [
+         "spark",
+         "shock",
+         "ignite fuel",
+         "fire",
+         "explosion"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "A spark could ignite fuel vapour or give someone a shock.",
+     "figures": [
+      "assets/quiz-img/phys-static-q-p3-i1.png"
+     ]
+    },
+    {
+     "id": "3bii",
+     "ref": "(b)(ii)",
+     "prompt": "Explain how the metal strap prevents a car from becoming charged.",
+     "marks": 2,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "metal conducts",
+        "alts": [
+         "strap conducts",
+         "strap is conductor",
+         "metal is conductor"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "charge flows to ground",
+        "alts": [
+         "charge to earth",
+         "charge cannot build up",
+         "discharges to earth",
+         "earthed"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "The metal strap conducts the charge to the ground, so it cannot build up."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Question 4",
+   "context": "Electrostatic charges can be useful during paint spraying.",
+   "parts": [
+    {
+     "id": "4i",
+     "ref": "(i)",
+     "prompt": "The droplets of paint are given the same charge as they leave the sprayer.\nExplain why this is an advantage.",
+     "marks": 2,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "repel",
+        "alts": [
+         "droplets repel",
+         "like charges repel",
+         "same charge repel"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "spread out",
+        "alts": [
+         "spread apart",
+         "even coat",
+         "even coverage",
+         "fine spray",
+         "do not clump"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "Like charges repel, so the droplets spread apart and give an even coat."
+    },
+    {
+     "id": "4ii",
+     "ref": "(ii)",
+     "prompt": "The droplets of paint are positively charged.\nThe object being painted is given a negative charge.\nExplain why this is an advantage.",
+     "marks": 2,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "attracted",
+        "alts": [
+         "droplets attracted",
+         "opposite charges attract",
+         "attracted to object"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "less waste",
+        "alts": [
+         "less paint wasted",
+         "wraps around",
+         "coats all sides",
+         "covers back",
+         "even coverage"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "Positive droplets are attracted to the negatively charged object, so less paint is wasted and the coating wraps around it."
+    }
+   ],
+   "figures": []
+  },
+  {
+   "id": "5",
+   "title": "Question 5",
+   "context": "The photograph shows a fuel delivery at a petrol station.",
+   "parts": [
+    {
+     "id": "5a",
+     "ref": "(a)",
+     "prompt": "Explain how a fuel tanker can become electrically charged while it is moving.",
+     "marks": 2,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "friction",
+        "alts": [
+         "friction",
+         "rubbing",
+         "rubs"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "charge transferred",
+        "alts": [
+         "electrons transferred",
+         "electrons move",
+         "charge transfer",
+         "charge gained"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "Friction between the tanker and the road/air transfers charge to the tanker."
+    },
+    {
+     "id": "5bi",
+     "ref": "(b)(i)",
+     "prompt": "Pumping fuel from an electrically-charged tanker can be dangerous.\nDescribe a possible danger of pumping fuel from an electrically-charged tanker.",
+     "marks": 1,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "spark ignites",
+        "alts": [
+         "spark",
+         "ignite vapour",
+         "fire",
+         "explosion"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "A spark could ignite the fuel vapour and cause a fire or explosion."
+    },
+    {
+     "id": "5bii",
+     "ref": "(b)(ii)",
+     "prompt": "The driver connects an earth wire to the fuel tanker before pumping fuel.\nExplain how connecting the earth wire reduces the possible dangers.",
+     "marks": 2,
+     "type": "short",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "charge flows to earth",
+        "alts": [
+         "charge flows to ground",
+         "discharges",
+         "charge conducted away",
+         "charge cannot build up"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "no spark",
+        "alts": [
+         "prevents sparks",
+         "no sparks",
+         "safely",
+         "no explosion"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "scheme": "The earth wire lets charge flow safely to the ground, preventing sparks."
+    }
+   ]
+  }
+ ]
+}

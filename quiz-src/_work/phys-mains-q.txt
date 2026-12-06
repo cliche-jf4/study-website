@@ -1,0 +1,41 @@
+# PDF Mains.pdf  (3 pages)
+
+===== PAGE 1 =====
+[14|-|#ff1418] MAINS WORKSHEET
+[11|-|#000000] 1. The diagram shows the lighting circuit in an office.
+[IMG assets/quiz-img/phys-mains-q-p1-i0.png 236x115 @y=58]
+[IMG assets/quiz-img/phys-mains-q-p1-i1.png 487x34 @y=182]
+[IMG assets/quiz-img/phys-mains-q-p1-i2.png 491x31 @y=263]
+[IMG assets/quiz-img/phys-mains-q-p1-i3.png 492x36 @y=324]
+[IMG assets/quiz-img/phys-mains-q-p1-i4.jpeg 490x54 @y=405]
+[11|-|#000000] 2. A hairdryer connected to the mains supply takes a current of 5.5 A.
+[IMG assets/quiz-img/phys-mains-q-p1-i5.png 431x121 @y=534]
+[11|-|#000000] (ii) Explain your answer                                                                                                                      (1)
+
+===== PAGE 2 =====
+[11|-|#000000] (iii) The hairdryer has a plastic case so there is no need for an earth wire connection in the plug.
+[11|-|#000000] Explain why the hairdryer is still safe to use.
+[11|B|#a6a6a6] (2)
+[IMG assets/quiz-img/phys-mains-q-p2-i1.png 407x83 @y=163]
+[11|-|#000000] 3.
+[IMG assets/quiz-img/phys-mains-q-p2-i0.png 497x472 @y=250]
+
+===== PAGE 3 =====
+[11|-|#000000] 4. The photograph shows a hair dryer plugged into the mains supply. The hair dryer contains a fuse.
+[IMG assets/quiz-img/phys-mains-q-p3-i0.jpeg 136x128 @y=58]
+[12|-|#242021] (a) State which wire in the hair dryer should be in series with the fuse.
+[12|B|#a8a9ad] (1)
+[12|-|#242021] (b) The fuse is an electrical safety feature used in mains-operated domestic
+[12|-|#242021] appliances. State two other electrical safety features that can be used in mains-
+[12|-|#242021] operated domestic appliances.
+[12|B|#a8a9ad] (2)
+[12|-|#242021] (c) The hair dryer has a current of 9.6 A. The mains supply voltage is 230V.
+[12|-|#242021] (i) State the formula linking power, current and voltage.
+[12|B|#a8a9ad] (1)
+[12|-|#242021] (ii) Calculate the power of the hair dryer. Give the unit.
+[12|B|#a8a9ad] (3)
+[12|-|#242021] (iii) The hair dryer contains a coil of wire which is used to heat air passing through the hair dryer.
+[12|-|#242021] Explain why the coil of wire heats up when there is a current in it.
+[12|B|#a8a9ad] (3)
+[12|-|#242021] (d) Explain how a fuse protects a domestic appliance.
+[12|B|#a8a9ad] (3)

@@ -1,0 +1,398 @@
+# chapter-2-organisms-and-classification-answer-key.pdf  (8 pages)
+
+===== PAGE 1 =====
+[8|B|#718096] CHAPTER 2: ORGANISMS & CLASSIFICATION — PRACTICE PAPER & MS
+[8|B|#718096] SOLVED PRACTICE PAPER
+[20|B|#1a365d] CHAPTER 2: ORGANISMS & CLASSIFICATION
+[11|B|#2b6cb0] Merged Practice Questions & Mark Scheme Answer Key
+[11|B|#1a365d] Question 1 [Total Marks: 10]
+[10|-|#2d3748] The following organisms can be classified into major groups:
+[9|-|#2d3748] Amoeba
+[9|-|#2d3748] Lactobacillus
+[9|-|#2d3748] bean
+[9|-|#2d3748] Mucor
+[9|-|#2d3748] mosquito
+[10|-|#2d3748] (a) From the list above give the name of:
+[10|-|#2d3748] (i) a bacterium [1 mark]
+[10|-|#2d3748] (ii) a fungus [1 mark]
+[10|-|#2d3748] (iii) a flowering plant [1 mark]
+[10|-|#2d3748] (iv) an animal [1 mark]
+[9|B|#2b6cb0] [ANSWER KEY - Question 1(a)]
+[10|B|#22543d] (i) Bacterium: Lactobacillus [1 mark]
+[10|B|#22543d] (ii) Fungus: Mucor [1 mark]
+[10|B|#22543d] (iii) Flowering plant: bean [1 mark]
+[10|B|#22543d] (iv) Animal: mosquito [1 mark]
+[10|-|#2d3748] (b) Viruses are not included in most classification systems.
+[10|-|#2d3748] (i) Give three ways in which viruses differ from other living organisms. [3 marks]
+[9|B|#2b6cb0] [ANSWER KEY - Question 1(b)(i)]
+[10|-|#22543d] 1. They only reproduce inside living cells / host cells. [1 mark]
+[10|-|#22543d] 2. They have a protein coat / capsid instead of cellular structures. [1 mark]
+[10|-|#22543d] 3. They contain only DNA or only RNA (one type of nucleic acid) and lack cytoplasm, organelles, and cell membrane. [1
+[10|-|#22543d] mark]
+[10|-|#22543d] (Other valid points: Do not move, respire, excrete, grow, feed, or show sensitivity/homeostasis)
+[10|-|#2d3748] (ii) Give one example of a disease caused by a virus, name the organism it infects, and describe its effect on the
+[10|-|#2d3748] organism. [3 marks]
+[9|B|#2b6cb0] [ANSWER KEY - Question 1(b)(ii)]
+[10|-|#22543d] • Disease: Tobacco Mosaic Virus (TMV) / Influenza / AIDS (HIV) / COVID-19 [1 mark]
+[10|-|#22543d] • Organism infected: Tobacco plants (for TMV) / Humans (for Influenza or HIV) [1 mark]
+[10|-|#22543d] • Effect: Discoloration/mottling of leaves preventing photosynthesis (TMV) / Destroys white blood cells & weakens immune
+[10|-|#22543d] system (HIV) / Fever & respiratory tract damage (Influenza) [1 mark]
+[9|-|#718096] Page 1
+
+===== PAGE 2 =====
+[8|B|#718096] CHAPTER 2: ORGANISMS & CLASSIFICATION — PRACTICE PAPER & MS
+[8|B|#718096] SOLVED PRACTICE PAPER
+[11|B|#1a365d] Question 2 [Total Marks: 4]
+[10|-|#2d3748] Yeast is a single-celled fungus. In a diagram of a yeast cell:
+[10|-|#2d3748] • A: Cytoplasm
+[10|-|#2d3748] • B: Glycogen granule / vacuole
+[10|-|#2d3748] • C: Nucleus
+[10|-|#2d3748] • D: Cell wall (chitin)
+[10|-|#2d3748] • E: Cell membrane
+[10|-|#2d3748] • F: Vacuole
+[10|-|#2d3748] (a) Complete the table by giving the letter of the part that carries out the function. [2 marks]
+[10|B|#ffffff] Function
+[10|B|#ffffff] Letter of part
+[9|-|#2d3748] controls the movement of molecules into the cell
+[9|B|#22543d] E (Cell membrane)
+[9|-|#2d3748] contains DNA that controls the cell
+[9|B|#22543d] C (Nucleus)
+[10|-|#2d3748] (b) Put a tick () in the boxes next to the statements that are correct for yeast. [2 marks]
+[10|B|#ffffff] Statement
+[10|B|#ffffff] Tick ()
+[9|-|#2d3748] can be used in the production of beer
+[9|-|#22543d] 
+[9|-|#2d3748] contains chloroplasts
+[9|-|#2d3748] 
+[9|-|#2d3748] cell wall is made of chitin
+[9|-|#22543d] 
+[9|-|#2d3748] can only reproduce inside living cells
+[9|-|#2d3748] 
+[9|-|#2d3748] contains plasmids
+[9|-|#2d3748] 
+[11|B|#1a365d] Question 3 [Total Marks: 8]
+[10|-|#2d3748] (a) Complete the table to show the characteristic features of the three groups of organisms. Use a tick () if the group
+[10|-|#2d3748] has the characteristic and a cross () if it does not. [4 marks]
+[10|B|#ffffff] Can carry out
+[10|B|#ffffff] Group
+[10|B|#ffffff] Have a cell wall
+[10|B|#ffffff] Can be pathogenic
+[10|B|#ffffff] photosynthesis
+[9|B|#2d3748] bacteria
+[9|-|#22543d]  (some)
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|B|#2d3748] fungi
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|B|#2d3748] viruses
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#22543d] 
+[10|-|#2d3748] (b) Complete the table showing characteristics shared by most animals. [4 marks]
+[10|B|#ffffff] Characteristic
+[10|B|#ffffff] Example
+[9|-|#2d3748] they require nutrition
+[9|-|#2d3748] eating food
+[9|-|#2d3748] they respire
+[9|-|#2d3748] releasing energy from carbohydrate
+[9|B|#22543d] they move
+[9|-|#2d3748] some animals can fly / walk / swim
+[9|-|#2d3748] they control their internal conditions
+[9|B|#22543d] blood glucose / body temperature / osmoregulation
+[9|B|#22543d] they reproduce
+[9|-|#2d3748] increase of the population of foxes
+[9|-|#2d3748] they grow
+[9|B|#22543d] cells divide / increase in mass or height
+[9|-|#718096] Page 2
+
+===== PAGE 3 =====
+[8|B|#718096] CHAPTER 2: ORGANISMS & CLASSIFICATION — PRACTICE PAPER & MS
+[8|B|#718096] SOLVED PRACTICE PAPER
+[11|B|#1a365d] Question 4 [Total Marks: 4]
+[10|-|#2d3748] Complete the table by putting a tick () if the organisms in the group have the feature and a cross () if they do not. [4
+[10|-|#2d3748] marks]
+[10|B|#ffffff] Feature of organism
+[10|B|#ffffff] Bacteria
+[10|B|#ffffff] Fungus
+[10|B|#ffffff] Virus
+[9|-|#2d3748] have a protein coat
+[9|-|#2d3748]  (given)
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#2d3748] all are pathogens
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#2d3748] cell walls made of chitin
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#2d3748] contain DNA in a nucleus
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#2d3748] respire
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#22543d] 
+[11|B|#1a365d] Question 5 [Total Marks: 3]
+[10|-|#2d3748] In each box, place a tick () if the structure is present or a cross () if absent. [3 marks]
+[10|B|#ffffff] Structure
+[10|B|#ffffff] Bacteria
+[10|B|#ffffff] Fungi
+[10|B|#ffffff] Viruses
+[9|-|#2d3748] cell wall
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#2d3748] nucleus
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#2d3748] chloroplast
+[9|-|#2d3748]  (some given)
+[9|-|#22543d] 
+[9|-|#22543d] 
+[11|B|#1a365d] Question 7 [Total Marks: 4]
+[10|-|#2d3748] Match each characteristic of living organisms to its correct description: [4 marks]
+[10|B|#ffffff] Characteristic
+[10|B|#ffffff] Matched Description
+[9|-|#2d3748] sensitivity
+[9|B|#22543d] respond to the surroundings
+[9|-|#2d3748] respiration
+[9|B|#22543d] release of energy in cells
+[9|-|#2d3748] excretion
+[9|B|#22543d] removal of metabolic waste
+[9|-|#2d3748] reproduction
+[9|B|#22543d] production of new organisms
+[9|-|#2d3748] growth
+[9|B|#22543d] increase in number of cells / mass
+[9|-|#2d3748] nutrition
+[9|B|#22543d] taking in of food
+[9|-|#718096] Page 3
+
+===== PAGE 4 =====
+[8|B|#718096] CHAPTER 2: ORGANISMS & CLASSIFICATION — PRACTICE PAPER & MS
+[8|B|#718096] SOLVED PRACTICE PAPER
+[11|B|#1a365d] Question 8 [Total Marks: 8]
+[10|-|#2d3748] (a) Complete the table to give an example for each group. [4 marks]
+[10|B|#ffffff] Group
+[10|B|#ffffff] Example
+[9|-|#2d3748] animals
+[9|B|#22543d] human / dog / mosquito / fly
+[9|-|#2d3748] fungi
+[9|B|#22543d] Mucor / yeast / mushroom
+[9|-|#2d3748] bacteria
+[9|B|#22543d] Lactobacillus / Pneumococcus / Salmonella
+[9|-|#2d3748] protoctists
+[9|B|#22543d] Amoeba / Chlorella / Plasmodium
+[10|-|#2d3748] (b) Complete the table to show if the feature is present in all, some, or none of each group. [3 marks]
+[10|B|#ffffff] Cells contain
+[10|B|#ffffff] Group
+[10|B|#ffffff] Are multicellular
+[10|B|#ffffff] Cells have nucleus
+[10|B|#ffffff] Cells have cell walls
+[10|B|#ffffff] chloroplasts
+[9|-|#2d3748] fungi
+[9|B|#22543d] some
+[9|-|#2d3748] all (given)
+[9|B|#22543d] none
+[9|-|#2d3748] all (given)
+[9|-|#2d3748] bacteria
+[9|B|#22543d] none
+[9|B|#22543d] none
+[9|-|#2d3748] some (given)
+[9|-|#2d3748] all (given)
+[9|-|#2d3748] protoctists
+[9|-|#2d3748] none (given)
+[9|B|#22543d] all
+[9|-|#2d3748] some (given)
+[9|B|#22543d] some
+[10|-|#2d3748] (c) Bacteria and viruses can act as pathogens. Give an example of a disease caused by a virus. [1 mark]
+[9|B|#2b6cb0] [ANSWER KEY - Question 8(c)]
+[10|-|#22543d] Influenza / Common cold / AIDS (HIV) / Measles / COVID-19 / Tobacco Mosaic Virus [1 mark]
+[11|B|#1a365d] Question 9 [Total Marks: 4]
+[10|-|#2d3748] (a) Suggest two reasons why most biologists do not classify viruses as living organisms. [2 marks]
+[9|B|#2b6cb0] [ANSWER KEY - Question 9(a)]
+[10|-|#22543d] 1. They cannot reproduce without a host cell. [1 mark]
+[10|-|#22543d] 2. They do not carry out metabolic processes (no respiration, excretion, nutrition, growth, or movement). [1 mark]
+[10|-|#2d3748] (b) Name one example of a virus. [1 mark]
+[9|B|#2b6cb0] [ANSWER KEY - Question 9(b)]
+[10|-|#22543d] Tobacco Mosaic Virus (TMV) / Influenza virus / HIV / Swine flu [1 mark]
+[10|-|#2d3748] (c) Give one structural difference between a bacterium and a virus. [1 mark]
+[9|B|#2b6cb0] [ANSWER KEY - Question 9(c)]
+[10|-|#22543d] A bacterium has a cell wall/cell membrane/cytoplasm/plasmids/ribosomes, whereas a virus consists only of a protein coat
+[10|-|#22543d] (capsid) surrounding nucleic acid and lacks cellular organelles. [1 mark]
+[9|-|#718096] Page 4
+
+===== PAGE 5 =====
+[8|B|#718096] CHAPTER 2: ORGANISMS & CLASSIFICATION — PRACTICE PAPER & MS
+[8|B|#718096] SOLVED PRACTICE PAPER
+[11|B|#1a365d] Question 10 [Total Marks: 3]
+[10|-|#2d3748] Complete the diagram by drawing and labeling the parts found inside the cell wall of a bacterium. [3 marks]
+[9|B|#2b6cb0] [ANSWER KEY - Question 10]
+[10|-|#22543d] • Cell membrane: Inner lining directly inside the cell wall. [1 mark]
+[10|-|#22543d] • Cytoplasm: Fluid filling the cell interior. [1 mark]
+[10|-|#22543d] • Genetic Material: Circular chromosome / nucleoid DNA strand and small circular plasmids. [1 mark]
+[10|-|#22543d] (Note: Reject nucleus or membrane-bound organelles)
+[11|B|#1a365d] Question 11 [Total Marks: 6]
+[10|-|#2d3748] Lichens consist of a fungus and an algae living together.
+[10|-|#2d3748] (a) The fungus grows hyphae that help it feed by saprotrophic nutrition. Explain what is meant by the term saprotrophic
+[10|B|#2d3748] nutrition. [3 marks]
+[9|B|#2b6cb0] [ANSWER KEY - Question 11(a)]
+[10|-|#22543d] 1. Feeding on dead or decaying organic material. [1 mark]
+[10|-|#22543d] 2. Secretion of extracellular digestive enzymes onto the food outside the organism. [1 mark]
+[10|-|#22543d] 3. Digestion occurs externally, followed by absorption of soluble digested products. [1 mark]
+[10|-|#2d3748] (b) In a fungal hypha diagram with parts labeled A to D (A = cell wall, B = cytoplasm, C = glycogen granule, D = cell wall
+[10|-|#2d3748] chitin):
+[10|-|#2d3748] (i) Which letter labels the part made from chitin? [1 mark]
+[10|-|#2d3748] (ii) Which letter labels the part made from glycogen? [1 mark]
+[9|B|#2b6cb0] [ANSWER KEY - Question 11(b)]
+[10|B|#22543d] (i) Chitin cell wall: D [1 mark]
+[10|B|#22543d] (ii) Glycogen storage: B or C [1 mark]
+[10|-|#2d3748] (c) Algae are green organisms that carry out photosynthesis. Name the molecule that makes algae look green. [1 mark]
+[9|B|#2b6cb0] [ANSWER KEY - Question 11(c)]
+[10|-|#22543d] Chlorophyll [1 mark]
+[9|-|#718096] Page 5
+
+===== PAGE 6 =====
+[8|B|#718096] CHAPTER 2: ORGANISMS & CLASSIFICATION — PRACTICE PAPER & MS
+[8|B|#718096] SOLVED PRACTICE PAPER
+[11|B|#1a365d] Question 12 [Total Marks: 5]
+[10|-|#2d3748] (a) Explain why viruses are not classified as living. [3 marks]
+[9|B|#2b6cb0] [ANSWER KEY - Question 12(a)]
+[10|-|#22543d] Viruses cannot reproduce without a host cell, do not respire, do not excrete, do not feed, do not grow, and lack a cellular
+[10|-|#22543d] structure (no cytoplasm or organelles). [3 marks]
+[10|-|#2d3748] (b) Prions are simple proteins that cause fatal diseases. Suggest two ways in which prions differ from viruses. [2 marks]
+[9|B|#2b6cb0] [ANSWER KEY - Question 12(b)]
+[10|-|#22543d] 1. Prions contain no genetic material (neither DNA nor RNA). [1 mark]
+[10|-|#22543d] 2. Prions are simple proteins that are not recognized as foreign by the immune system (smaller than viruses and lack a
+[10|-|#22543d] protein coat/capsid). [1 mark]
+[11|B|#1a365d] Question 13 [Total Marks: 6]
+[10|-|#2d3748] (a) Complete the table using a tick () if the feature is present and a cross () if absent. [4 marks]
+[10|B|#ffffff] Group
+[10|B|#ffffff] Cell wall
+[10|B|#ffffff] Plasmid
+[10|B|#ffffff] Cytoplasm
+[10|B|#ffffff] Nucleus
+[9|-|#2d3748] bacteria
+[9|-|#2d3748]  (given)
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#2d3748] fungi
+[9|-|#2d3748]  (given)
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#22543d] 
+[9|-|#2d3748] protoctists
+[9|-|#2d3748]  (given)
+[9|-|#2d3748]  (given)
+[9|-|#22543d] 
+[9|-|#22543d] 
+[10|-|#2d3748] (b) (i) Name another type of pathogen. [1 mark]
+[10|-|#2d3748] (ii) Give an example of a disease caused by a protoctist. [1 mark]
+[9|B|#2b6cb0] [ANSWER KEY - Question 13(b)]
+[10|B|#22543d] (i) Pathogen type: Virus / Prion [1 mark]
+[10|B|#22543d] (ii) Protoctist disease: Malaria (caused by Plasmodium) / Dysentery / Sleeping sickness [1 mark]
+[9|-|#718096] Page 6
+
+===== PAGE 7 =====
+[8|B|#718096] CHAPTER 2: ORGANISMS & CLASSIFICATION — PRACTICE PAPER & MS
+[8|B|#718096] SOLVED PRACTICE PAPER
+[11|B|#1a365d] Question 14 [Total Marks: 5]
+[10|-|#2d3748] (a) Complete the table by inserting a tick () to show the level of organisation of each example. [3 marks]
+[10|B|#ffffff] Example
+[10|B|#ffffff] Organelle
+[10|B|#ffffff] Organ
+[10|B|#ffffff] System
+[9|-|#2d3748] nucleus
+[9|-|#2d3748]  (given)
+[9|-|#2d3748] circulation
+[9|-|#22543d] 
+[9|-|#2d3748] chloroplast
+[9|-|#22543d] 
+[9|-|#2d3748] leaf
+[9|-|#22543d] 
+[9|-|#2d3748] bulb
+[9|-|#22543d] 
+[10|-|#2d3748] (b) Place the following human structures in order of size from the smallest to the largest: liver, red blood cell, eye, white
+[10|-|#2d3748] blood cell, kidney. [2 marks]
+[10|B|#ffffff] Order
+[10|B|#ffffff] Structure Name
+[9|-|#2d3748] Smallest
+[9|B|#22543d] 1. Red blood cell
+[9|B|#22543d] 2. White blood cell
+[9|-|#2d3748] ↓
+[9|B|#22543d] 3. Eye
+[9|-|#2d3748] ↓
+[9|B|#22543d] 4. Kidney
+[9|-|#2d3748] ↓
+[9|-|#2d3748] Largest
+[9|B|#22543d] 5. Liver
+[9|-|#718096] Page 7
+
+===== PAGE 8 =====
+[8|B|#718096] CHAPTER 2: ORGANISMS & CLASSIFICATION — PRACTICE PAPER & MS
+[8|B|#718096] SOLVED PRACTICE PAPER
+[11|B|#1a365d] Question 15 [Total Marks: 10]
+[10|-|#2d3748] Write down the difference between the following terms:
+[10|-|#2d3748] (a) Prokaryotic and Eukaryotic cell. [5 marks]
+[10|B|#ffffff] Feature
+[10|B|#ffffff] Prokaryotic Cell
+[10|B|#ffffff] Eukaryotic Cell
+[9|B|#2d3748] Cell Size
+[9|B|#22543d] Small (< 5 µm)
+[9|B|#22543d] Larger (10 – 100 µm)
+[9|B|#22543d] Membrane-bound nucleus containing linear
+[9|B|#2d3748] Nucleus
+[9|B|#22543d] No distinct nucleus (DNA free in cytoplasm)
+[9|B|#22543d] DNA
+[9|B|#22543d] No membrane-bound organelles (e.g. no
+[9|B|#22543d] Membrane-bound organelles present
+[9|B|#2d3748] Organelles
+[9|B|#22543d] mitochondria)
+[9|B|#22543d] (mitochondria, ER, etc.)
+[9|B|#22543d] Linear chromosomes bound to histone
+[9|B|#2d3748] DNA Structure
+[9|B|#22543d] Circular DNA chromosome + plasmids
+[9|B|#22543d] proteins
+[9|B|#2d3748] Ribosomes
+[9|B|#22543d] Smaller 70S ribosomes
+[9|B|#22543d] Larger 80S ribosomes
+[9|B|#2d3748] Cell Wall
+[9|B|#22543d] Peptidoglycan (murein)
+[9|B|#22543d] Cellulose (plants) or chitin (fungi)
+[9|B|#2d3748] Cell Division
+[9|B|#22543d] Binary fission
+[9|B|#22543d] Mitosis and Meiosis
+[10|-|#2d3748] (b) Bacteria and Fungi. [5 marks]
+[10|B|#ffffff] Feature
+[10|B|#ffffff] Bacteria
+[10|B|#ffffff] Fungi
+[9|B|#2d3748] Cell Type
+[9|B|#22543d] Prokaryotic
+[9|B|#22543d] Eukaryotic
+[9|B|#22543d] Mostly multicellular hyphae/mycelium (except
+[9|B|#2d3748] Organization
+[9|B|#22543d] Unicellular (microscopic)
+[9|B|#22543d] yeast)
+[9|B|#22543d] Present (membrane-bound nucleus,
+[9|B|#2d3748] Nucleus & Organelles
+[9|B|#22543d] Absent (no mitochondria or ER)
+[9|B|#22543d] mitochondria, ER)
+[9|B|#2d3748] Cell Wall
+[9|B|#22543d] Peptidoglycan
+[9|B|#22543d] Chitin
+[9|B|#2d3748] Sterols in Membrane
+[9|B|#22543d] Cholesterol / absent
+[9|B|#22543d] Ergosterol / sterols present
+[9|B|#2d3748] Replication & Spores
+[9|B|#22543d] Binary fission (endospores for survival)
+[9|B|#22543d] Budding / Spores for reproduction / Mitosis
+[9|B|#2d3748] Ribosomes
+[9|B|#22543d] 70S ribosomes
+[9|B|#22543d] 80S ribosomes
+[9|-|#718096] Page 8

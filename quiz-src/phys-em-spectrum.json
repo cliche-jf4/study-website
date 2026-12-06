@@ -1,0 +1,307 @@
+{
+  "id": "phys-em-spectrum",
+  "subject": "physics",
+  "title": "Electromagnetic Spectrum · Unit 3",
+  "files": [
+    "subjects/physics/blank-worksheets/PDF EM Spectrum.pdf",
+    "subjects/physics/solved-worksheets/PDF EM Spectrum_completed.pdf"
+  ],
+  "source": "subjects/physics/solved-worksheets/PDF EM Spectrum_completed.pdf",
+  "groups": [
+    {
+      "id": "1",
+      "title": "Question 1",
+      "figures": [
+        "assets/quiz-img/phys-em-spectrum-q-p1-i0.jpeg"
+      ],
+      "declaredMarks": 2,
+      "parts": [
+        {
+          "id": "1a-i",
+          "ref": "(a)(i)",
+          "prompt": "State two properties of electromagnetic waves.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "Transverse waves; they travel at 3 x 10^8 m/s in a vacuum (no medium needed).",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "transverse",
+                "alts": [
+                  "transverse",
+                  "transverse waves"
+                ]
+              },
+              {
+                "label": "speed in vacuum",
+                "alts": [
+                  "3 x 10^8",
+                  "speed of light",
+                  "same speed vacuum",
+                  "travel in a vacuum",
+                  "no medium needed",
+                  "travel through vacuum"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Question 2",
+      "context": "The chart lists some electromagnetic waves:\nradio | microwave | infrared | visible light | ultraviolet | X-ray | gamma",
+      "declaredMarks": 3,
+      "parts": [
+        {
+          "id": "2a",
+          "ref": "(a)",
+          "prompt": "Complete the table by giving one radiation from the chart for each use. You may give each type of radiation once, more than once or not at all.",
+          "marks": 3,
+          "type": "table",
+          "scheme": "cooking: microwaves; treating cancer: gamma rays; identifying broken bones: X-rays",
+          "table": {
+            "headers": [
+              "Use for radiation",
+              "Type of radiation"
+            ],
+            "rows": [
+              [
+                "cooking",
+                {
+                  "input": true,
+                  "answer": [
+                    "microwaves",
+                    "microwave"
+                  ]
+                }
+              ],
+              [
+                "treating cancer",
+                {
+                  "input": true,
+                  "answer": [
+                    "gamma rays",
+                    "gamma",
+                    "gamma ray"
+                  ]
+                }
+              ],
+              [
+                "identifying broken bones",
+                {
+                  "input": true,
+                  "answer": [
+                    "x-rays",
+                    "x-ray",
+                    "x rays",
+                    "x ray"
+                  ]
+                }
+              ]
+            ]
+          }
+        }
+      ],
+      "figures": [
+        "assets/quiz-img/phys-em-spectrum-q-p1-i1.png"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Question 3",
+      "context": "Radio waves are part of the electromagnetic spectrum.",
+      "declaredMarks": 5,
+      "parts": [
+        {
+          "id": "3i",
+          "ref": "(i)",
+          "prompt": "Suggest a property of radio waves that makes them suitable for use in communication.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Radio waves travel long distances and diffract around obstacles.",
+          "answer": {
+            "mode": "anyN",
+            "n": 1,
+            "points": [
+              {
+                "label": "long distances",
+                "alts": [
+                  "travel long distances",
+                  "long distances",
+                  "long range",
+                  "travel far"
+                ]
+              },
+              {
+                "label": "diffract",
+                "alts": [
+                  "diffract around obstacles",
+                  "diffract",
+                  "diffraction",
+                  "bend around obstacles"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "3ii",
+          "ref": "(ii)",
+          "prompt": "Complete the table to show uses and possible harmful effects of some other parts of the electromagnetic spectrum.",
+          "marks": 4,
+          "type": "table",
+          "scheme": "microwaves: cooking / mobile phones; harmful: tissue heating / cataracts. ultraviolet: sterilising / fluorescence; harmful: skin cancer / eye damage",
+          "table": {
+            "headers": [
+              "Part of electromagnetic spectrum",
+              "Use",
+              "Possible harmful effect on people"
+            ],
+            "rows": [
+              [
+                "microwaves",
+                {
+                  "input": true,
+                  "answer": [
+                    "cooking",
+                    "mobile phones",
+                    "mobile phone",
+                    "heating food",
+                    "satellite communication"
+                  ]
+                },
+                {
+                  "input": true,
+                  "answer": [
+                    "tissue heating",
+                    "cataracts",
+                    "heating body tissue",
+                    "burns",
+                    "internal heating"
+                  ]
+                }
+              ],
+              [
+                "ultraviolet",
+                {
+                  "input": true,
+                  "answer": [
+                    "sterilising",
+                    "sterilizing",
+                    "fluorescence",
+                    "security marking",
+                    "sunbeds",
+                    "detecting forged notes"
+                  ]
+                },
+                {
+                  "input": true,
+                  "answer": [
+                    "skin cancer",
+                    "eye damage",
+                    "sunburn",
+                    "cataracts",
+                    "blindness"
+                  ]
+                }
+              ]
+            ]
+          },
+          "figures": [
+            "assets/quiz-img/phys-em-spectrum-q-p2-i1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Question 4",
+      "context": "A student writes some sentences about electromagnetic waves. His teacher circles a mistake in each sentence. In the table, write a suitable correction for each mistake. The first one has been done for you.\nFirst sentence: \"Electromagnetic waves travel at 3 × 10^2 m/s in a vacuum.\" (circled: 10^2; correction given: 10^8)\nMarks: none printed; 1 mark per correction inferred.",
+      "parts": [
+        {
+          "id": "4a",
+          "ref": "4a",
+          "prompt": "Write a correction for each circled mistake.",
+          "marks": 5,
+          "type": "table",
+          "scheme": "Light waves; Gamma rays; Microwaves; Gamma rays; Radio waves",
+          "table": {
+            "headers": [
+              "Sentence (circled word)",
+              "Correction"
+            ],
+            "rows": [
+              [
+                "Sound waves are electromagnetic. (circled: Sound)",
+                {
+                  "input": true,
+                  "answer": [
+                    "light waves",
+                    "light",
+                    "radio waves",
+                    "microwaves",
+                    "infrared",
+                    "ultraviolet",
+                    "x-rays",
+                    "gamma rays"
+                  ]
+                }
+              ],
+              [
+                "Infra-red waves are the most harmful to people. (circled: Infra-red)",
+                {
+                  "input": true,
+                  "answer": [
+                    "gamma rays",
+                    "gamma",
+                    "gamma waves"
+                  ]
+                }
+              ],
+              [
+                "Gamma waves are used for heating up food. (circled: Gamma)",
+                {
+                  "input": true,
+                  "answer": [
+                    "microwaves",
+                    "microwave",
+                    "infrared",
+                    "infra-red"
+                  ]
+                }
+              ],
+              [
+                "Radio waves have the highest frequency. (circled: Radio)",
+                {
+                  "input": true,
+                  "answer": [
+                    "gamma rays",
+                    "gamma",
+                    "gamma waves"
+                  ]
+                }
+              ],
+              [
+                "Gamma waves have a very long wavelength. (circled: Gamma)",
+                {
+                  "input": true,
+                  "answer": [
+                    "radio waves",
+                    "radio",
+                    "radio wave"
+                  ]
+                }
+              ]
+            ]
+          }
+        }
+      ],
+      "figures": [
+        "assets/quiz-img/phys-em-spectrum-q-p2-i0.png"
+      ]
+    }
+  ]
+}

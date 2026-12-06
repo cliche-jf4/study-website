@@ -1,0 +1,60 @@
+# PDF Static Electricity_completed.pdf  (4 pages)
+
+===== PAGE 1 =====
+[11|B|#000000] STATIC ELECTRICITY WORKSHEET
+[IMG assets/quiz-img/None 516x245 @y=58]
+[10|-|#0d268c] 1(a) Friction between the rubber soles and the plastic floor transfers electrons,
+[10|-|#0d268c] leaving the man electrically charged.
+[IMG assets/quiz-img/None 476x71 @y=386]
+[11|-|#000000] (b)
+[10|-|#0d268c] 1(b) The rubber soles and nylon wheels insulate him from earth, so the charge cannot
+[10|-|#0d268c] escape. Touching the earthed button lets charge flow through him to earth -> shock.
+[IMG assets/quiz-img/None 476x66 @y=559]
+[11|B|#000000] 2.
+[IMG assets/quiz-img/None 155x105 @y=649]
+
+===== PAGE 2 =====
+[IMG assets/quiz-img/None 515x38 @y=36]
+[10|-|#0d268c] 2(a) Electrons are rubbed off the balloon onto the cloth, leaving more positive than
+[10|-|#0d268c] negative charge on the balloon.
+[IMG assets/quiz-img/None 514x35 @y=158]
+[10|-|#0d268c] 2(b) Each hair gains the same charge, so the strands repel each other and are also
+[10|-|#0d268c] attracted to the oppositely charged balloon, making them stand up.
+[IMG assets/quiz-img/None 508x38 @y=266]
+[10|-|#0d268c] 2(c) Rubber is an insulator, so charge cannot flow through the balloon to her hand.
+[IMG assets/quiz-img/None 513x34 @y=337]
+[10|-|#0d268c] 2(d) Damp air and moisture conduct charge away, so it leaks from the balloon.
+[IMG assets/quiz-img/None 468x20 @y=426]
+[11|B|#000000] 3.
+[IMG assets/quiz-img/None 370x95 @y=454]
+[IMG assets/quiz-img/None 493x33 @y=558]
+[10|-|#0d268c] 3(a)(i) Friction between the tyres and the road transfers electrons to the car.
+[IMG assets/quiz-img/None 456x32 @y=681]
+[10|-|#0d268c] 3(a)(ii) The rubber tyres insulate the car, so the charge cannot flow to earth.
+
+===== PAGE 3 =====
+[IMG assets/quiz-img/None 494x66 @y=51]
+[IMG assets/quiz-img/None 287x148 @y=126]
+[IMG assets/quiz-img/None 488x34 @y=283]
+[10|-|#0d268c] 3(b)(i) A spark could ignite fuel vapour or give someone a shock.
+[IMG assets/quiz-img/None 489x34 @y=371]
+[10|-|#0d268c] 3(b)(ii) The metal strap conducts the charge to the ground, so it cannot build up.
+[IMG assets/quiz-img/None 451x19 @y=458]
+[11|B|#000000] 4.
+[IMG assets/quiz-img/None 197x142 @y=481]
+[IMG assets/quiz-img/None 446x56 @y=632]
+
+===== PAGE 4 =====
+[IMG assets/quiz-img/None 480x82 @y=36]
+[10|-|#0d268c] 4(i) Like charges repel, so the droplets spread apart and give an even coat.
+[10|-|#0d268c] 4(ii) Positive droplets are attracted to the negatively charged object, so less paint is
+[10|-|#0d268c] wasted and the coating wraps around it.
+[10|-|#0d268c] 5(a) Friction between the tanker and the road/air transfers charge to the tanker.
+[IMG assets/quiz-img/None 466x17 @y=195]
+[11|B|#000000] 5.
+[IMG assets/quiz-img/None 246x162 @y=217]
+[IMG assets/quiz-img/None 503x34 @y=388]
+[10|-|#0d268c] 5(b)(i) A spark could ignite the fuel vapour and cause a fire or explosion.
+[IMG assets/quiz-img/None 494x61 @y=475]
+[10|-|#0d268c] 5(b)(ii) The earth wire lets charge flow safely to the ground, preventing sparks.
+[IMG assets/quiz-img/None 503x56 @y=612]

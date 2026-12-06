@@ -1,0 +1,40 @@
+# PDF Forces and motion_completed.pdf  (4 pages)
+
+===== PAGE 1 =====
+[16|-|#000000] WORKSHEET ON FORCES AND MOTION
+[IMG assets/quiz-img/None 461x235 @y=65]
+[10|-|#0d268c] 1(a)(i) W = m g  (weight = mass x gravitational field strength)
+[10|-|#0d268c] 1(a)(ii) W = 70 x 9.8 = 686 N (about 700 N if g = 10 N/kg)
+[IMG assets/quiz-img/None 476x398 @y=310]
+[10|-|#0d268c] 1(b) At first weight is much greater than air resistance, so the skydiver accelerates.
+[10|-|#0d268c] As his speed rises, air resistance increases, so the resultant force and
+[10|-|#0d268c] acceleration decrease. Eventually air resistance equals his weight, so the
+[10|-|#0d268c] resultant force is zero and he falls at a constant (terminal) velocity.
+
+===== PAGE 2 =====
+[IMG assets/quiz-img/None 437x53 @y=36]
+[IMG assets/quiz-img/None 211x82 @y=127]
+[9|-|#0d268c] air resistance
+[9|-|#0d268c] weight
+[10|-|#0d268c] 1(c) Weight (down) and air resistance (up) are shown, equal in size.
+[IMG assets/quiz-img/None 432x283 @y=241]
+[10|-|#0d268c] 1(d) The line drops steeply when the parachute opens, then levels off at a
+[10|-|#0d268c] lower terminal velocity (see continuation drawn on the graph).
+[IMG assets/quiz-img/None 466x86 @y=534]
+[IMG assets/quiz-img/None 144x124 @y=628]
+
+===== PAGE 3 =====
+[IMG assets/quiz-img/None 455x26 @y=36]
+[IMG assets/quiz-img/None 407x278 @y=71]
+[IMG assets/quiz-img/None 428x150 @y=358]
+[10|-|#0d268c] 2(a)(i) acceleration = change in velocity / time = 2.0 / 1.25 = 1.6 m/s^2
+[IMG assets/quiz-img/None 454x124 @y=517]
+[10|-|#0d268c] 2(a)(ii) height = area under graph = 1/2 x 1.25 s x 2.0 m/s = 1.25 m
+[IMG assets/quiz-img/None 460x105 @y=650]
+[10|-|#0d268c] 2(b) The Moon has less mass than the Earth, so its gravitational field strength is smaller.
+
+===== PAGE 4 =====
+[IMG assets/quiz-img/None 469x296 @y=36]
+[10|-|#0d268c] 2(c) The feather has a much smaller weight, so air resistance becomes equal to its
+[10|-|#0d268c] weight sooner. Its resultant force and acceleration are then smaller than the
+[10|-|#0d268c] hammer's, so it falls more slowly and reaches the ground later.

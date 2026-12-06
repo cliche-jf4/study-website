@@ -1,0 +1,110 @@
+# chapter-7-chemical-coordination-answer-key.pdf  (3 pages)
+
+===== PAGE 1 =====
+[8|B|#1b365d] CHAPTER 7: CHEMICAL COORDINATION — PRACTICE PAPER & MARK SCHEME
+[19|B|#1b365d] CHAPTER 7: CHEMICAL COORDINATION
+[12|B|#0066cc] PRACTICE PAPER & MARK SCHEME SOLUTIONS
+[10|B|#2d3748] Instructions & Guidelines: Complete all questions in the designated spaces provided. Answers from the official mark
+[10|-|#2d3748] scheme are detailed in the blue designated solution boxes for immediate feedback and self-assessment.
+[10|B|#1b365d] 1. Which of the following statement(s) is/are true? [1 mark]
+[10|B|#1b365d] I. Insulin converts glucose to glycogen
+[10|B|#1b365d] II. Insulin causes blood glucose levels to fall
+[10|B|#1b365d] III. Glucose is stored as glucagon in the liver
+[10|B|#1b365d] IV. Glycogen can be broken down to release glucose into the blood
+[9|-|#2d3748] [   ] A   I only
+[9|-|#2d3748] [ X ] B   II and IV
+[9|-|#2d3748] [   ] C   III and IV
+[9|-|#2d3748] [   ] D   I and II
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|B|#2c3e50] Correct Option: B (II and IV) [1 mark]
+[9|B|#2c3e50] Explanation:
+[9|-|#2c3e50] • Statement II is TRUE: Insulin secreted by the pancreas causes liver and muscle cells to absorb glucose, causing blood glucose
+[9|-|#2c3e50] levels to fall.
+[9|-|#2c3e50] • Statement IV is TRUE: Glycogen stored in the liver is broken down into glucose by glucagon/adrenaline to increase blood glucose.
+[9|-|#2c3e50] • Statement I is FALSE: Insulin stimulates cells to convert glucose to glycogen, but insulin itself is a hormone, not an enzyme.
+[9|-|#2c3e50] • Statement III is FALSE: Glucose is stored as glycogen (not glucagon; glucagon is the hormone).
+[10|B|#1b365d] 2. Which hormone controls the development of the male secondary sexual characteristics? [1 mark]
+[9|-|#2d3748] [ X ] Testosterone
+[9|-|#2d3748] [   ] Oestrogen
+[9|-|#2d3748] [   ] Progesterone
+[9|-|#2d3748] [   ] Follicle Stimulating Hormone (FSH)
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|B|#2c3e50] Correct Answer: Testosterone [1 mark]
+[9|-|#2c3e50] Testosterone is produced in the testes and stimulates secondary sexual characteristics in males (e.g. voice breaking, body hair
+[9|-|#2c3e50] growth, muscle development).
+[10|B|#1b365d] 3. Which of the following will NOT happen when the hormone adrenaline is released? [1 mark]
+[9|-|#2d3748] [   ] An increase in heart rate
+[9|-|#2d3748] [ X ] An increase in blood flow to the gut
+[9|-|#2d3748] [   ] Dilation of the pupils
+[9|-|#2d3748] [   ] An increase in breathing rate
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|B|#2c3e50] Correct Answer: An increase in blood flow to the gut [1 mark]
+[9|B|#2c3e50] Reason: During a 'fight or flight' response, adrenaline constricts blood vessels supplying the digestive tract (gut) to divert
+[9|-|#2c3e50] oxygenated blood to skeletal muscles and organs required for rapid action.
+[8|-|#718096] Biology IGCSE / GCSE Practice Series
+[8|-|#718096] Page 1 of 3
+
+===== PAGE 2 =====
+[8|B|#1b365d] CHAPTER 7: CHEMICAL COORDINATION — PRACTICE PAPER & MARK SCHEME
+[10|B|#1b365d] 4. Which of the following is a symptom of Type 1 diabetes? [1 mark]
+[9|-|#2d3748] [   ] High insulin in the blood
+[9|-|#2d3748] [   ] Low glucose level in the blood
+[9|-|#2d3748] [ X ] Glucose present in the urine
+[9|-|#2d3748] [   ] Insulin present in the urine
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|B|#2c3e50] Correct Answer: Glucose present in the urine [1 mark]
+[9|B|#2c3e50] Reason: In Type 1 diabetes, blood glucose concentration rises so high that the kidneys cannot reabsorb all the glucose filtered from
+[9|-|#2c3e50] the blood, causing glucose to overflow into the urine.
+[10|B|#1b365d] 5. a. Define the key biological terms relating to chemical coordination: [4 marks]
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|-|#2c3e50] • Hormones: Chemical messenger substances, carried in the blood. [1 mark]
+[9|-|#2c3e50] • Secreted: Refers to the process where a cell makes a chemical that passes to the outside of the cell. [1 mark]
+[9|-|#2c3e50] • Glands: Organs that secrete chemicals. [1 mark]
+[9|-|#2c3e50] • Endocrine glands: Glands that secrete their products (hormones) directly into the blood. [1 mark]
+[10|B|#1b365d] 5. b. Identify the hormones A to D in the table below based on their primary function: [4 marks]
+[9|B|#ffffff] Hormone
+[9|B|#ffffff] One function of this hormone
+[10|B|#2d3748] A
+[10|-|#2d3748] Stimulates the liver to convert glucose to glycogen
+[10|B|#2d3748] B
+[10|-|#2d3748] Controls the 'fight or flight' responses
+[10|B|#2d3748] C
+[10|-|#2d3748] Controls the breaking of the voice at puberty in boys
+[10|B|#2d3748] D
+[10|-|#2d3748] Completes the development of the uterus lining during the menstrual cycle
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|-|#2c3e50] • A = Insulin (Stimulates liver to store glucose as glycogen) [1 mark]
+[9|-|#2c3e50] • B = Adrenaline (Triggers fight or flight response) [1 mark]
+[9|-|#2c3e50] • C = Testosterone (Controls male puberty and voice breaking) [1 mark]
+[9|-|#2c3e50] • D = Progesterone (Maintains/completes uterus lining development) [1 mark]
+[10|B|#1b365d] 6. The graph shows the changes in blood glucose in a healthy woman over a 12-hour period.
+[IMG assets/quiz-img/bio-ch7-p2-i0.png 389x189 @y=520]
+[10|B|#1b365d] a. Explain why there was a rise in blood glucose at X. [1 mark]
+[8|-|#718096] Biology IGCSE / GCSE Practice Series
+[8|-|#718096] Page 2 of 3
+
+===== PAGE 3 =====
+[8|B|#1b365d] CHAPTER 7: CHEMICAL COORDINATION — PRACTICE PAPER & MARK SCHEME
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|-|#2c3e50] Glucose has been absorbed into the blood following a meal (e.g. lunch). [1 mark]
+[10|B|#1b365d] b. How does the body bring about a decrease in blood glucose at Y? Your answer should include the words
+[10|B|#1b365d] insulin, liver and pancreas. [3 marks]
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|-|#2c3e50] 1. The high concentration of glucose in the blood is detected by the pancreas. [1 mark]
+[9|-|#2c3e50] 2. The pancreas secretes the hormone insulin into the blood. [1 mark]
+[9|-|#2c3e50] 3. Insulin stimulates the uptake of blood glucose into the liver, where it is converted into an insoluble storage carbohydrate called
+[9|-|#2c3e50] glycogen. [1 mark]
+[10|B|#1b365d] c. Diabetes is a disease where the body cannot control the concentration of glucose in the blood.
+[10|B|#2d3748] i. Why is this dangerous? [1 mark]
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|-|#2c3e50] Untreated diabetes leads to extreme weakness and loss of weight, and eventually coma and death. [1 mark]
+[10|B|#2d3748] ii. Describe two ways a person with diabetes can monitor their blood glucose level. [3 marks]
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|-|#2c3e50] 1. Using coloured test strips to detect the presence of glucose in urine. [1 mark]
+[9|-|#2c3e50] 2. Direct measurement of blood glucose concentration using an electronic blood glucose sensor / meter. [2 marks]
+[10|B|#2d3748] iii. Explain two ways that a person with diabetes can help to control their blood glucose level. [3 marks]
+[9|B|#0066cc] DESIGNATED ANSWER SPACE — MARK SCHEME SOLUTION
+[9|-|#2c3e50] 1. Reducing the intake of carbohydrates/sugars in the daily diet. [1 mark]
+[9|-|#2c3e50] 2. Administering regular injections of insulin. [2 marks]
+[8|-|#718096] Biology IGCSE / GCSE Practice Series
+[8|-|#718096] Page 3 of 3

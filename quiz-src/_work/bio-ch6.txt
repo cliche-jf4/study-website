@@ -1,0 +1,305 @@
+# chapter-6-eye-and-nerve-answer-key.pdf  (10 pages)
+
+===== PAGE 1 =====
+[8|B|#718096] CHAPTER 6: EYE & NERVOUS SYSTEM
+[8|B|#718096] INTEGRATED PRACTICE PAPER
+[20|B|#1a365d] CHAPTER 6: EYE & NERVOUS SYSTEM
+[11|-|#718096] Merged Practice Paper & Complete Answer Key
+[12|B|#ffffff] SECTION A: CHAPTER 6 — THE EYE
+[12|B|#1a365d] 1. (a) The diagram shows the structure of a human eye.
+[IMG assets/quiz-img/bio-ch6-p1-i0.png 220x154 @y=199]
+[10|B|#2d3748] (i) Which of these is the structure labelled X? [1 mark]
+[10|-|#2d3748] A conjunctiva      B cornea      C lens      D retina
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] B — cornea (1 mark)
+[10|-|#1a365d] Explanation: X points to the transparent outer front layer of the eye (cornea).
+[10|B|#2d3748] (ii) When looking at a close object, which row of the table shows the state of the ciliary muscles and suspensory
+[10|-|#2d3748] ligaments? [1 mark]
+[10|B|#ffffff] Option
+[10|B|#ffffff] Ciliary muscles
+[10|B|#ffffff] Suspensory ligaments
+[10|-|#2d3748] A
+[10|-|#2d3748] contracted
+[10|-|#2d3748] loose / slack
+[10|-|#2d3748] B
+[10|-|#2d3748] contracted
+[10|-|#2d3748] tight / taut
+[10|-|#2d3748] C
+[10|-|#2d3748] relaxed
+[10|-|#2d3748] loose / slack
+[10|-|#2d3748] D
+[10|-|#2d3748] relaxed
+[10|-|#2d3748] tight / taut
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] A — contracted / loose (1 mark)
+[10|-|#1a365d] Explanation: For near objects, ciliary muscles contract, causing suspensory ligaments to slacken/loosen so the lens
+[10|-|#1a365d] becomes fat/convex.
+[10|B|#2d3748] (iii) Explain how structure Y controls the light entering the eye when someone walks into a dark room. [2 marks]
+[8|-|#718096] Biology Practice Series — Chapter 6
+[8|-|#718096] Page 1
+
+===== PAGE 2 =====
+[8|B|#718096] CHAPTER 6: EYE & NERVOUS SYSTEM
+[8|B|#718096] INTEGRATED PRACTICE PAPER
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Pupil widens / dilates (1 mark)
+[10|-|#1a365d] • Radial muscles contract AND circular muscles relax (1 mark)
+[10|B|#2d3748] (b) Multiple sclerosis slows impulse speed along neurones. Air is blown onto the eye to test the blink reflex
+[10|-|#2d3748] pathway shown below:
+[IMG assets/quiz-img/bio-ch6-p2-i0.png 260x118 @y=163]
+[10|B|#2d3748] (i) The impulse speed along the reflex arc without MS is 77 m/s. For a person with MS, time taken = 0.0050 s and
+[10|-|#2d3748] length of reflex arc = 25 cm. Calculate the difference in impulse speed between the two people. [3 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Convert distance: 25 cm = 0.25 m (1 mark)
+[10|-|#1a365d] • Calculate speed for MS person: 0.25 m ÷ 0.0050 s = 50 m/s (1 mark)
+[10|-|#1a365d] • Difference in speed: 77 m/s - 50 m/s = 27 m/s (1 mark)
+[10|B|#2d3748] (ii) The speed of an impulse along a single motor neurone axon is 120 m/s. Suggest why the speed along all three
+[10|-|#2d3748] neurones in the reflex arc is less than along only the motor neurone. [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Synapses / synaptic gaps are present between neurones (1 mark)
+[10|-|#1a365d] • Chemical diffusion of neurotransmitters across synaptic clefts takes time / slows down transmission (1 mark)
+[12|B|#1a365d] 2. The diagram shows a section through the human eye.
+[IMG assets/quiz-img/bio-ch6-p2-i1.png 220x167 @y=520]
+[10|B|#2d3748] (a) Name the structures labelled A, B, C and D. [4 marks]
+[8|-|#718096] Biology Practice Series — Chapter 6
+[8|-|#718096] Page 2
+
+===== PAGE 3 =====
+[8|B|#718096] CHAPTER 6: EYE & NERVOUS SYSTEM
+[8|B|#718096] INTEGRATED PRACTICE PAPER
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • A: Iris (1 mark)
+[10|-|#1a365d] • B: Cornea (1 mark)
+[10|-|#1a365d] • C: Pupil (1 mark)
+[10|-|#1a365d] • D: Lens (1 mark)
+[10|B|#2d3748] (b) (i) A person is reading a book and then looks at a distant object. Explain the changes that occur in the
+[10|-|#2d3748] structures of the eye to focus on the distant object. [4 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Ciliary muscles relax (1 mark)
+[10|-|#1a365d] • Suspensory ligaments become pulled tight / taut (1 mark)
+[10|-|#1a365d] • Lens becomes thinner / less convex / less curved (1 mark)
+[10|-|#1a365d] • Light rays are refracted / bent less (1 mark)
+[10|B|#2d3748] (ii) Age-related macular degeneration (AMD) damages cells in the fovea. Suggest how AMD affects vision. [2
+[10|-|#2d3748] marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Loss of central vision / blind spot in center of visual field (1 mark)
+[10|-|#1a365d] • Loss of visual detail / high acuity vision / color vision (1 mark)
+[10|B|#2d3748] (iii) Scientists are testing a new stem cell operation to replace damaged fovea cells in AMD patients. The test
+[10|-|#2d3748] involved 2 patients. Suggest what else scientists need to do before this treatment is approved for all AMD patients.
+[10|-|#2d3748] [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Test on a much larger sample / trial with more patients (1 mark)
+[10|-|#1a365d] • Monitor long-term effects / conduct longer study for side effects or risks (1 mark)
+[12|B|#1a365d] 3. The diagram shows the difference in pupil diameter in bright light and dim light.
+[IMG assets/quiz-img/bio-ch6-p3-i0.png 240x109 @y=511]
+[10|B|#2d3748] (a) Complete the table by naming each part of the reflex arc. [3 marks]
+[10|B|#ffffff] Description of part
+[10|B|#ffffff] Name of part
+[10|-|#2d3748] contains light receptor cells
+[10|B|#2d3748] Retina
+[10|-|#2d3748] neurone that sends impulses into the brain
+[10|B|#2d3748] Sensory neurone
+[10|-|#2d3748] microscopic gap between neurones
+[10|B|#2d3748] Synapse / Synaptic cleft
+[8|-|#718096] Biology Practice Series — Chapter 6
+[8|-|#718096] Page 3
+
+===== PAGE 4 =====
+[8|B|#718096] CHAPTER 6: EYE & NERVOUS SYSTEM
+[8|B|#718096] INTEGRATED PRACTICE PAPER
+[10|-|#2d3748] contains muscle effector cells
+[10|-|#2d3748] Iris (given)
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] Answers: 1. Retina (1 mark) | 2. Sensory neurone (1 mark) | 3. Synapse (1 mark)
+[10|B|#2d3748] (b) Explain how the lens changes when you view a near object. [4 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Ciliary muscles contract (1 mark)
+[10|-|#1a365d] • Suspensory ligaments loosen / slacken (1 mark)
+[10|-|#1a365d] • Lens becomes fatter / thicker / more convex (1 mark)
+[10|-|#1a365d] • Light rays are refracted / bent more strongly (1 mark)
+[12|B|#1a365d] 4. (a) A deer sees a wolf and runs away.
+[10|B|#2d3748] (i) Name the effector in this response. [1 mark]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] Leg muscle / skeletal muscle (1 mark)
+[10|B|#2d3748] (ii) The deer releases adrenaline. Explain how adrenaline helps the deer run away. [3 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Increases heart rate / pumps more blood and glucose to muscles (1 mark)
+[10|-|#1a365d] • Increases breathing rate / opens airways for more oxygen (1 mark)
+[10|-|#1a365d] • Stimulates glycogen breakdown to glucose for increased cellular respiration / energy release (1 mark)
+[12|B|#1a365d] (b) The diagram shows a section through an owl's eye.
+[IMG assets/quiz-img/bio-ch6-p4-i0.png 200x155 @y=462]
+[10|B|#2d3748] (i) Name the parts labelled A and B. [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • A: Retina (1 mark)
+[10|-|#1a365d] • B: Optic nerve (1 mark)
+[10|B|#2d3748] (ii) Describe the function of part A. [2 marks]
+[8|-|#718096] Biology Practice Series — Chapter 6
+[8|-|#718096] Page 4
+
+===== PAGE 5 =====
+[8|B|#718096] CHAPTER 6: EYE & NERVOUS SYSTEM
+[8|B|#718096] INTEGRATED PRACTICE PAPER
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] Contains photoreceptors / light-sensitive rod and cone cells that detect light and convert it into electrical nerve impulses.
+[10|-|#1a365d] (2 marks)
+[10|B|#2d3748] (iii) Describe the function of part B. [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] Transmits electrical nerve impulses from the retina to the brain for visual processing. (2 marks)
+[12|B|#1a365d] 5. (a) Diagram 1 shows an eye section with parts labelled A to F.
+[IMG assets/quiz-img/bio-ch6-p5-i0.png 220x154 @y=228]
+[10|B|#2d3748] (i) Give the letter that labels the cornea. [1 mark]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] D — cornea (1 mark)
+[10|B|#2d3748] (ii) Give the letter that labels a jelly-like fluid. [1 mark]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] B — vitreous humor (1 mark)
+[10|B|#2d3748] (iii) Give the function of part A (Optic nerve). [1 mark]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] Transmits electrical impulses / signals to the brain / CNS. (1 mark)
+[12|B|#1a365d] (b) Diagram 2 shows an eye with a detached retina.
+[8|-|#718096] Biology Practice Series — Chapter 6
+[8|-|#718096] Page 5
+
+===== PAGE 6 =====
+[8|B|#718096] CHAPTER 6: EYE & NERVOUS SYSTEM
+[8|B|#718096] INTEGRATED PRACTICE PAPER
+[IMG assets/quiz-img/bio-ch6-p6-i0.png 200x142 @y=69]
+[10|-|#2d3748] Suggest how a detached retina affects vision. [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Loss of vision / partial blindness / blurred image (1 mark)
+[10|-|#1a365d] • Photoreceptors lose blood supply / signal connection to optic nerve disrupted (1 mark)
+[10|B|#2d3748] (c) State three differences between nervous communication and hormonal communication. [3 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] 1. Nerves use electrical impulses; hormones use chemical signals in blood plasma. (1 mark)
+[10|-|#1a365d] 2. Nerve response is fast/instantaneous; hormonal response is slower. (1 mark)
+[10|-|#1a365d] 3. Nerve action is short-lived and localized to specific effectors; hormone action is longer-lasting and widespread. (1
+[10|-|#1a365d] mark)
+[12|B|#ffffff] SECTION B: CHAPTER 6 — NERVOUS SYSTEM & NEURONES
+[12|B|#1a365d] 1. (a) A person touches a sharp pin. The diagram shows the reflex arc response.
+[IMG assets/quiz-img/bio-ch6-p6-i1.png 250x145 @y=475]
+[10|B|#2d3748] (i) Name the parts labelled A, B, C and D. [4 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • A: Receptor (pain receptor in skin) (1 mark)
+[10|-|#1a365d] • B: Motor neurone (1 mark)
+[10|-|#1a365d] • C: Relay neurone / interneurone (1 mark)
+[10|-|#1a365d] • D: Sensory neurone (1 mark)
+[8|-|#718096] Biology Practice Series — Chapter 6
+[8|-|#718096] Page 6
+
+===== PAGE 7 =====
+[8|B|#718096] CHAPTER 6: EYE & NERVOUS SYSTEM
+[8|B|#718096] INTEGRATED PRACTICE PAPER
+[10|B|#2d3748] (ii) Explain how this reflex arc protects the body. [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Involuntary / automatic response without conscious brain thought prevents delay (1 mark)
+[10|-|#1a365d] • Rapid withdrawal of hand minimizes tissue damage from the sharp stimulus (1 mark)
+[10|B|#2d3748] (b) Compare animal reflexes and plant phototropisms.
+[10|B|#2d3748] (i) Give two similarities between the mechanisms involved in each response. [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Both respond to external environmental stimuli (1 mark)
+[10|-|#1a365d] • Both involve chemical signaling (neurotransmitters in animals / auxins in plants) and receptors (1 mark)
+[10|B|#2d3748] (ii) Give two differences between the mechanisms involved in each response. [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Animals use electrical nerve impulses; plants rely solely on chemical transport (auxin diffusion) (1 mark)
+[10|-|#1a365d] • Animal reflex is rapid muscle contraction; plant tropism is slow growth response (1 mark)
+[12|B|#1a365d] 2. (a) The diagram shows an animal cell called a neurone.
+[IMG assets/quiz-img/bio-ch6-p7-i0.png 250x100 @y=364]
+[10|-|#2d3748] Name 3 structures found in this cell that are also in plant cells. [3 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Cell membrane (1 mark)
+[10|-|#1a365d] • Cytoplasm (1 mark)
+[10|-|#1a365d] • Nucleus / Mitochondria / Ribosomes (1 mark)
+[12|B|#1a365d] (b) The diagram shows a reflex arc with parts labelled A, B, C, D and E.
+[8|-|#718096] Biology Practice Series — Chapter 6
+[8|-|#718096] Page 7
+
+===== PAGE 8 =====
+[8|B|#718096] CHAPTER 6: EYE & NERVOUS SYSTEM
+[8|B|#718096] INTEGRATED PRACTICE PAPER
+[IMG assets/quiz-img/bio-ch6-p8-i0.png 240x140 @y=69]
+[10|B|#2d3748] (i) Complete the table naming each part of the reflex arc. [4 marks]
+[10|B|#ffffff] Part
+[10|B|#ffffff] Name
+[10|-|#2d3748] A
+[10|B|#2d3748] Receptor
+[10|-|#2d3748] B
+[10|-|#2d3748] Sensory neurone (given)
+[10|-|#2d3748] C
+[10|B|#2d3748] Relay neurone
+[10|-|#2d3748] D
+[10|B|#2d3748] Motor neurone
+[10|-|#2d3748] E
+[10|B|#2d3748] Effector / Muscle
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] A: Receptor (1 mark) | C: Relay neurone (1 mark) | D: Motor neurone (1 mark) | E: Effector (1 mark)
+[10|B|#2d3748] (ii) What is the name of the small gap between neurones? [1 mark]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] Synapse / Synaptic cleft (1 mark)
+[10|B|#2d3748] (c) Nerve impulse speed = 120 m/s. Distance from spinal cord to foot = 90 cm. Calculate the impulse travel time in
+[10|-|#2d3748] seconds. [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Convert distance: 90 cm = 0.9 m (1 mark)
+[10|-|#1a365d] • Time = Distance ÷ Speed = 0.9 m ÷ 120 m/s = 0.0075 s (or 7.5 × 10I³ s) (1 mark)
+[12|B|#1a365d] 3. (a) The diagram shows a motor neurone involved in finger withdrawal.
+[IMG assets/quiz-img/bio-ch6-p8-i1.png 250x100 @y=589]
+[10|B|#2d3748] (i) Circle the part where impulses transfer to effector. [1 mark]
+[8|-|#718096] Biology Practice Series — Chapter 6
+[8|-|#718096] Page 8
+
+===== PAGE 9 =====
+[8|B|#718096] CHAPTER 6: EYE & NERVOUS SYSTEM
+[8|B|#718096] INTEGRATED PRACTICE PAPER
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] Axon terminals at the end of the neurone (1 mark)
+[10|B|#2d3748] (ii) What type of neurone is this? [1 mark]
+[10|-|#2d3748] A association      B motor      C relay      D sensory
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] B — motor neurone (1 mark)
+[10|B|#2d3748] (iii) Explain the advantage of a withdrawal reflex when touching a hot object. [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Fast and involuntary response without thinking prevents delay (1 mark)
+[10|-|#1a365d] • Minimizes skin burn and tissue damage (1 mark)
+[12|B|#1a365d] (b) The graph shows impulse speed vs neurone diameter with and without a myelin
+[12|B|#1a365d] sheath.
+[IMG assets/quiz-img/bio-ch6-p9-i0.png 260x180 @y=319]
+[10|B|#2d3748] (i) Which conclusion is supported by the graph? [1 mark]
+[10|-|#2d3748] A impulses are always faster in neurones with myelin sheath
+[10|-|#2d3748] B neurones always have a myelin sheath
+[10|-|#2d3748] C wider neurones have a myelin sheath
+[10|-|#2d3748] D wider neurones have faster impulses
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] D — wider neurones have faster impulses (1 mark)
+[10|B|#2d3748] (ii) A myelinated neurone has a diameter of 1.0 µm. Determine impulse speed from graph. [1 mark]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] 4.4 m/s (allow 4.3 - 4.5 m/s) (1 mark)
+[10|B|#2d3748] (iii) The neurone is 90 cm long. Calculate travel time in standard form. [3 marks]
+[8|-|#718096] Biology Practice Series — Chapter 6
+[8|-|#718096] Page 9
+
+===== PAGE 10 =====
+[8|B|#718096] CHAPTER 6: EYE & NERVOUS SYSTEM
+[8|B|#718096] INTEGRATED PRACTICE PAPER
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Distance = 0.9 m
+[10|-|#1a365d] • Time = 0.9 m ÷ 4.4 m/s = 0.2045 s (1 mark)
+[10|-|#1a365d] • In standard form = 2.0 × 10I¹ s (or 2.05 × 10I¹ s) (2 marks)
+[12|B|#1a365d] 4. (a) Hormone Questions [3 marks]
+[10|B|#2d3748] (i) Which hormone causes development of secondary sexual characteristics in girls? [1 mark]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] B — oestrogen (1 mark)
+[10|B|#2d3748] (ii) Which hormone causes increased blood flow to muscles during exercise? [1 mark]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] A — adrenaline (1 mark)
+[10|B|#2d3748] (iii) Which statement about hormones is correct? [1 mark]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|B|#1a365d] C — they are transported in the plasma (1 mark)
+[12|B|#1a365d] (b) The diagram shows a motor neurone structure connected to muscle fibres.
+[IMG assets/quiz-img/bio-ch6-p10-i0.png 250x100 @y=400]
+[10|-|#2d3748] Suggest two ways the structure of the motor neurone is adapted for its function. [2 marks]
+[10|B|#1a365d] [ANSWER KEY]:
+[10|-|#1a365d] • Elongated axon allows long-distance electrical impulse transmission without synaptic delays (1 mark)
+[10|-|#1a365d] • Insulating myelin sheath enables faster saltatory impulse conduction (1 mark)
+[10|-|#1a365d] • Multiple dendrites collect impulses from CNS / highly branched axon terminals connect with multiple muscle fibres (1
+[10|-|#1a365d] mark)
+[8|-|#718096] Biology Practice Series — Chapter 6
+[8|-|#718096] Page 10

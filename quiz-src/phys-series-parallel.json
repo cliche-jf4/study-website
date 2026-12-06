@@ -1,0 +1,230 @@
+{
+  "id": "phys-series-parallel",
+  "subject": "physics",
+  "title": "Series and Parallel Calculations",
+  "files": [
+    "subjects/physics/blank-worksheets/PDF Series and Parallel Calculations.pdf",
+    "subjects/physics/solved-worksheets/PDF Series and Parallel Calculations_completed.pdf"
+  ],
+  "source": "subjects/physics/solved-worksheets/PDF Series and Parallel Calculations_completed.pdf",
+  "groups": [
+    {
+      "id": "1",
+      "title": "Series calculation",
+      "context": "The diagram shows an electric circuit.\nWhen the thermistor is in hot water, its resistance is 490 Ω.",
+      "figures": [
+        "assets/quiz-img/phys-series-parallel-q-p1-i0.png"
+      ],
+      "declaredMarks": 5,
+      "parts": [
+        {
+          "id": "1",
+          "ref": "1",
+          "prompt": "Show that the resistance of the fixed resistor is about 400 Ω. Give the value you calculate (in Ω).",
+          "marks": 5,
+          "type": "numeric",
+          "scheme": "Total resistance R = V/I = 6.0 / 0.0068 = 882 ohm. Fixed resistor = 882 - 490 = 392 ohm, which is about 400 ohm.",
+          "answer": {
+            "value": 392,
+            "tol": 5,
+            "units": [
+              "ohm",
+              "Ω"
+            ],
+            "working": [
+              {
+                "alts": [
+                  "0.0068",
+                  "6.8 mA"
+                ]
+              },
+              {
+                "alts": [
+                  "V/I",
+                  "V = IR",
+                  "R = V/I"
+                ]
+              },
+              {
+                "alts": [
+                  "882",
+                  "880"
+                ]
+              },
+              {
+                "alts": [
+                  "882 - 490",
+                  "total minus thermistor",
+                  "subtract 490"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Parallel circuits",
+      "context": "The diagram shows an electric circuit with two resistors, R and S.",
+      "figures": [
+        "assets/quiz-img/phys-series-parallel-q-p1-i1.png"
+      ],
+      "parts": [
+        {
+          "id": "2a",
+          "ref": "(a)",
+          "prompt": "R has a resistance of 15 ohms. Calculate the potential difference across R.",
+          "marks": 2,
+          "type": "numeric",
+          "scheme": "(a) Current in S = 0.60 - 0.40 = 0.20 A. V across R = 0.40 x 15 = 6.0 V; parallel branches have the same p.d., so V across the cell = 6.0 V.",
+          "answer": {
+            "value": 6.0,
+            "units": [
+              "V",
+              "volt"
+            ],
+            "working": [
+              {
+                "alts": [
+                  "0.40 x 15",
+                  "V = IR",
+                  "I x R"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "2b",
+          "ref": "(b)",
+          "prompt": "Calculate the resistance of resistor S.",
+          "marks": 2,
+          "type": "numeric",
+          "scheme": "(b) R = V/I = 6.0 / 0.20 = 30 ohm.",
+          "answer": {
+            "value": 30,
+            "units": [
+              "ohm",
+              "Ω"
+            ],
+            "working": [
+              {
+                "alts": [
+                  "0.20 A",
+                  "0.60 - 0.40",
+                  "6.0 / 0.20",
+                  "V/I"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Mathematical and theoretical",
+      "context": "Diagram 1 shows a light-emitting diode (LED) and a resistor in series with a cell and an ammeter.",
+      "figures": [
+        "assets/quiz-img/phys-series-parallel-q-p2-i1.png"
+      ],
+      "parts": [
+        {
+          "id": "3a",
+          "ref": "(a)",
+          "prompt": "The voltage across the LED is 0.63 V. Calculate the current in the circuit. Give your answer in milliamps (mA).",
+          "marks": 4,
+          "type": "numeric",
+          "scheme": "Voltage across resistor = 1.5 - 0.63 = 0.87 V. I = V/R = 0.87/95 = 0.00916 A = 9.2 mA.",
+          "answer": {
+            "value": 9.2,
+            "tol": 0.1,
+            "units": [
+              "mA",
+              "milliamp"
+            ],
+            "working": [
+              {
+                "alts": [
+                  "1.5 - 0.63",
+                  "0.87"
+                ]
+              },
+              {
+                "alts": [
+                  "V/R",
+                  "0.87/95",
+                  "0.87 / 95"
+                ]
+              },
+              {
+                "alts": [
+                  "0.00916",
+                  "0.0092",
+                  "9.16"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "3b",
+          "ref": "(b)",
+          "prompt": "Diagram 2 shows a second LED and an extra resistor connected in parallel with the cell. The resistor and the LED are the same as the components used in diagram 1. The two resistors are identical and the two LEDs are identical. Explain how the ammeter reading will change.",
+          "marks": 4,
+          "type": "short",
+          "figures": [
+            "assets/quiz-img/phys-series-parallel-q-p2-i0.png"
+          ],
+          "scheme": "(b) Each branch still has 1.5 V, so each carries the same current as before. The currents add at the ammeter, so the reading doubles (about 18 mA).",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "same p.d. across each branch",
+                "alts": [
+                  "same voltage",
+                  "same p.d.",
+                  "1.5 V across each",
+                  "each branch 1.5"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "each branch same current as before",
+                "alts": [
+                  "same current as before",
+                  "each carries same current",
+                  "current in each branch unchanged"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "currents add",
+                "alts": [
+                  "currents add",
+                  "current adds",
+                  "total current sum",
+                  "current splits and adds"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "reading doubles",
+                "alts": [
+                  "reading doubles",
+                  "ammeter doubles",
+                  "double the current",
+                  "18 mA",
+                  "increases twofold"
+                ],
+                "marks": 1
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

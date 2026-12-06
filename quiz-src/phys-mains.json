@@ -1,0 +1,529 @@
+{
+  "id": "phys-mains",
+  "subject": "physics",
+  "title": "Mains Electricity",
+  "files": [
+    "subjects/physics/blank-worksheets/PDF Mains.pdf",
+    "subjects/physics/solved-worksheets/PDF Mains_completed.pdf"
+  ],
+  "source": "subjects/physics/solved-worksheets/PDF Mains_completed.pdf",
+  "groups": [
+    {
+      "id": "1",
+      "title": "Question 1",
+      "context": "The diagram shows the lighting circuit in an office.",
+      "figures": [
+        "assets/quiz-img/phys-mains-q-p1-i0.png"
+      ],
+      "parts": [
+        {
+          "id": "1a-i",
+          "ref": "(a)(i)",
+          "prompt": "State two advantages of connecting lamps in parallel rather than in series.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "Each lamp gets the full 230 V (normal brightness); if one fails the others still work.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "full voltage",
+                "alts": [
+                  "full 230 V",
+                  "full voltage",
+                  "same voltage",
+                  "normal brightness",
+                  "brighter"
+                ]
+              },
+              {
+                "label": "independent",
+                "alts": [
+                  "others still work",
+                  "others keep working",
+                  "one fails others",
+                  "lamps work independently",
+                  "switched independently"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "1a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "What is the purpose of the 5 A fuse?",
+          "marks": 1,
+          "type": "short",
+          "scheme": "The fuse breaks the circuit if the current becomes too large, preventing overheating/fire.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "alts": [
+                  "breaks the circuit",
+                  "break circuit",
+                  "stops current",
+                  "prevents overheating",
+                  "prevent fire",
+                  "protect the circuit",
+                  "current too large"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "1a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Explain how a fuse works.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "A fuse has a thin wire with a low melting point; a large current heats it (I^2R) until it melts and breaks the circuit.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "thin low-melting wire",
+                "alts": [
+                  "thin wire",
+                  "low melting point",
+                  "wire inside fuse"
+                ]
+              },
+              {
+                "label": "large current heats",
+                "alts": [
+                  "large current heats",
+                  "current too high heats",
+                  "wire heats up",
+                  "heating effect",
+                  "wire gets hot"
+                ]
+              },
+              {
+                "label": "melts, breaks circuit",
+                "alts": [
+                  "wire melts",
+                  "melts and breaks",
+                  "breaks the circuit",
+                  "circuit broken"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "1a-iv",
+          "ref": "(a)(iv)",
+          "prompt": "Some circuits use a circuit breaker instead of a fuse.\nState two advantages of using a circuit breaker instead of a fuse.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "A circuit breaker can be reset rather than replaced, and it trips quickly/more sensitively.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "resettable",
+                "alts": [
+                  "can be reset",
+                  "reset not replaced",
+                  "reusable",
+                  "no need to replace",
+                  "resettable"
+                ]
+              },
+              {
+                "label": "faster/sensitive",
+                "alts": [
+                  "trips quickly",
+                  "faster",
+                  "more sensitive",
+                  "quicker to react",
+                  "acts quicker"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Question 2",
+      "context": "A hairdryer connected to the mains supply takes a current of 5.5 A.",
+      "parts": [
+        {
+          "id": "2i",
+          "ref": "(i)",
+          "prompt": "Which of these fuses should be used with the hairdryer?",
+          "marks": 1,
+          "type": "mcq",
+          "scheme": "C, 7 A (the next rating above the normal 5.5 A).",
+          "options": [
+            {
+              "key": "A",
+              "text": "3 A"
+            },
+            {
+              "key": "B",
+              "text": "5 A"
+            },
+            {
+              "key": "C",
+              "text": "7 A"
+            },
+            {
+              "key": "D",
+              "text": "13 A"
+            }
+          ],
+          "answer": {
+            "key": "C"
+          }
+        },
+        {
+          "id": "2ii",
+          "ref": "(ii)",
+          "prompt": "Explain your answer.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "The fuse must be rated just above normal current so it does not blow normally, but below a dangerous current.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "alts": [
+                  "just above normal current",
+                  "slightly above normal",
+                  "above 5.5",
+                  "does not blow normally",
+                  "doesn't blow normally",
+                  "next rating above",
+                  "below dangerous current"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "2iii",
+          "ref": "(iii)",
+          "prompt": "The hairdryer has a plastic case so there is no need for an earth wire connection in the plug.\nExplain why the hairdryer is still safe to use.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "The plastic case is an insulator and there are no exposed metal parts to become live (double insulation), so there is no conducting path through the user to earth.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "insulator / no exposed metal",
+                "alts": [
+                  "plastic is an insulator",
+                  "case is insulator",
+                  "double insulation",
+                  "no exposed metal",
+                  "no metal parts",
+                  "insulated"
+                ]
+              },
+              {
+                "label": "no path to earth",
+                "alts": [
+                  "no conducting path",
+                  "no path to earth",
+                  "cannot become live",
+                  "no shock",
+                  "current cannot flow through user",
+                  "user not shocked"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Question 3",
+      "context": "A kitchen has a water supply, an electricity supply and electric lighting.\n\nThere are several electrical appliances in the kitchen including a toaster, a kettle, a clothes iron, a microwave oven and a dishwasher.",
+      "parts": [
+        {
+          "id": "3",
+          "ref": "3",
+          "prompt": "Discuss three hazards of using electricity in this kitchen.",
+          "marks": 6,
+          "type": "short",
+          "scheme": "1 Water near appliances/wet hands can conduct electricity, giving a shock.\n2 Overloaded sockets/damaged cables overheat and can cause a fire.\n3 Hot elements (kettle, toaster, iron) can burn skin or ignite nearby material.\n(Marks not printed per hazard: 2 marks per hazard inferred from the 6 total.)",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "water/shock",
+                "marks": 2,
+                "alts": [
+                  "water conducts electricity",
+                  "wet hands",
+                  "water near appliances",
+                  "electric shock",
+                  "water and electricity"
+                ]
+              },
+              {
+                "label": "overload/cables/fire",
+                "marks": 2,
+                "alts": [
+                  "overloaded sockets",
+                  "damaged cables",
+                  "frayed cable",
+                  "overheat fire",
+                  "cause a fire",
+                  "too many appliances"
+                ]
+              },
+              {
+                "label": "hot elements/burns",
+                "marks": 2,
+                "alts": [
+                  "hot elements",
+                  "burn skin",
+                  "burns",
+                  "ignite nearby",
+                  "hot surfaces",
+                  "hot kettle",
+                  "hot toaster",
+                  "hot iron"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Question 4",
+      "context": "The photograph shows a hair dryer plugged into the mains supply. The hair dryer contains a fuse.",
+      "figures": [
+        "assets/quiz-img/phys-mains-q-p3-i0.jpeg"
+      ],
+      "parts": [
+        {
+          "id": "4a",
+          "ref": "(a)",
+          "prompt": "State which wire in the hair dryer should be in series with the fuse.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "the live wire",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "alts": [
+                  "live wire",
+                  "live"
+                ],
+                "reject": [
+                  "neutral",
+                  "earth"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "4b",
+          "ref": "(b)",
+          "prompt": "The fuse is an electrical safety feature used in mains-operated domestic appliances. State two other electrical safety features that can be used in mains-operated domestic appliances.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "Double insulation; a circuit breaker (or RCD / earthing).",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              {
+                "label": "double insulation",
+                "alts": [
+                  "double insulation",
+                  "insulation",
+                  "plastic case"
+                ]
+              },
+              {
+                "label": "circuit breaker",
+                "alts": [
+                  "circuit breaker",
+                  "mcb",
+                  "trip switch"
+                ]
+              },
+              {
+                "label": "RCD",
+                "alts": [
+                  "rcd",
+                  "residual current device"
+                ]
+              },
+              {
+                "label": "earthing",
+                "alts": [
+                  "earth wire",
+                  "earthing",
+                  "earthed"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "4c-i",
+          "ref": "(c)(i)",
+          "prompt": "The hair dryer has a current of 9.6 A. The mains supply voltage is 230 V.\nState the formula linking power, current and voltage.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "P = V x I",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "alts": [
+                  "P = V I",
+                  "P = I V",
+                  "power = voltage x current",
+                  "power = current x voltage",
+                  "P=VI",
+                  "P=IV",
+                  "V x I",
+                  "I x V"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "4c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Calculate the power of the hair dryer. Give the unit.",
+          "marks": 3,
+          "type": "numeric",
+          "scheme": "P = 230 x 9.6 = 2208 W (about 2.2 kW)",
+          "answer": {
+            "value": 2208,
+            "rtol": 0.01,
+            "alts": [
+              2.208,
+              2.2
+            ],
+            "units": [
+              "W",
+              "watt",
+              "watts",
+              "kW"
+            ],
+            "working": [
+              {
+                "alts": [
+                  "230 x 9.6",
+                  "9.6 x 230",
+                  "P = V I",
+                  "VI",
+                  "IV"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "4c-iii",
+          "ref": "(c)(iii)",
+          "prompt": "The hair dryer contains a coil of wire which is used to heat air passing through the hair dryer.\nExplain why the coil of wire heats up when there is a current in it.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "The coil has resistance; electrons collide with ions and transfer energy to it, heating the coil (electrical energy -> thermal energy). (Marks split 1 per point; inferred.)",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "resistance",
+                "alts": [
+                  "coil has resistance",
+                  "wire has resistance",
+                  "resists current",
+                  "resistance"
+                ]
+              },
+              {
+                "label": "collisions",
+                "alts": [
+                  "electrons collide",
+                  "collide with ions",
+                  "collisions with atoms",
+                  "electrons collide with atoms",
+                  "electrons hit ions"
+                ]
+              },
+              {
+                "label": "energy transfer",
+                "alts": [
+                  "transfer energy",
+                  "energy transferred",
+                  "electrical to thermal",
+                  "thermal energy",
+                  "heat energy",
+                  "heats up"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "4d",
+          "ref": "(d)",
+          "prompt": "Explain how a fuse protects a domestic appliance.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "If the current is too high the fuse wire heats and melts, breaking the circuit and stopping the flow before the appliance overheats. (Marks split 1 per point; inferred.)",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "current too high heats wire",
+                "alts": [
+                  "current too high",
+                  "large current",
+                  "excess current",
+                  "wire heats",
+                  "fuse wire heats"
+                ]
+              },
+              {
+                "label": "melts, breaks circuit",
+                "alts": [
+                  "wire melts",
+                  "fuse melts",
+                  "melts and breaks",
+                  "breaks the circuit",
+                  "circuit broken",
+                  "fuse blows"
+                ]
+              },
+              {
+                "label": "stops flow, no overheating",
+                "alts": [
+                  "stops current",
+                  "stops the flow",
+                  "no current flows",
+                  "before appliance overheats",
+                  "prevents overheating",
+                  "prevents damage",
+                  "prevents fire"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

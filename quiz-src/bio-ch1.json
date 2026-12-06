@@ -1,0 +1,974 @@
+{
+  "id": "bio-ch1",
+  "subject": "biology",
+  "title": "Chapter 1 · Cells, Movement & Enzymes",
+  "files": [
+    "subjects/biology/blank-worksheets/chapter-1-cells-and-substances-practice-paper-and-ms.pdf",
+    "subjects/biology/solved-worksheets/chapter-1-cells-and-substances-answer-key.pdf"
+  ],
+  "source": "subjects/biology/solved-worksheets/chapter-1-cells-and-substances-answer-key.pdf",
+  "groups": [
+    {
+      "id": "1",
+      "title": "Question 1 · Plant Cell Structure & Organelle Functions",
+      "context": "A 3-dimensional diagram represents a plant cell showing key internal organelles labeled A, B, C, D, and E (chloroplast).",
+      "declaredMarks": 9,
+      "parts": [
+        {
+          "id": "1a",
+          "ref": "(a)",
+          "prompt": "Name the structures labelled A, B, C, and D.",
+          "marks": 4,
+          "type": "selfmark",
+          "answer": {
+            "points": [
+              { "label": "A: Vacuole", "alts": ["Vacuole"], "marks": 1 },
+              { "label": "B: Nucleus", "alts": ["Nucleus"], "marks": 1 },
+              { "label": "C: Cell wall", "alts": ["Cell wall"], "marks": 1 },
+              { "label": "D: Cell membrane", "alts": ["Cell membrane"], "marks": 1 }
+            ]
+          },
+          "scheme": "A: Vacuole (large central vacuole containing cell sap)\nB: Nucleus (contains genetic material/DNA)\nC: Cell wall (made of cellulose, provides structural support)\nD: Cell membrane (selectively permeable, controls movement of substances in/out)\n[4 marks: 1 mark for each correctly identified organelle]"
+        },
+        {
+          "id": "1b-i",
+          "ref": "(b)(i)",
+          "prompt": "Give the letter of another structure shown in the diagram but not found in animal cells.",
+          "marks": 1,
+          "type": "selfmark",
+          "answer": {
+            "points": [
+              { "label": "Letter C (Cell wall) OR Letter A (Vacuole)", "alts": ["C", "A"], "marks": 1 }
+            ]
+          },
+          "scheme": "Letter C (Cell wall) OR Letter A (Vacuole).\n[1 mark]"
+        },
+        {
+          "id": "1b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Explain why some plant cells contain many chloroplasts, some plant cells contain few chloroplasts, and some plant cells contain no chloroplasts.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Chloroplasts/chlorophyll absorb light for photosynthesis",
+                "alts": ["absorb light photosynthesis", "chlorophyll photosynthesis", "light for photosynthesis", "photosynthesis"],
+                "marks": 1
+              },
+              {
+                "label": "Many in palisade mesophyll (high light intensity)",
+                "alts": ["palisade", "palisade mesophyll", "upper leaf high light"],
+                "marks": 1
+              },
+              {
+                "label": "Few in spongy/guard cells; none in root/epidermal cells",
+                "alts": ["spongy", "root cells", "underground no light", "no sunlight", "guard cells"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "• Chloroplasts contain chlorophyll to absorb light for photosynthesis.\n• Many chloroplasts: Found in palisade mesophyll cells near the upper leaf surface, which receive high light intensity.\n• Few chloroplasts: Found in spongy mesophyll or guard cells, which receive less light.\n• No chloroplasts: Found in root cells (grow underground where there is no sunlight) or upper epidermal cells (transparent to let light pass through).\n[3 marks: max 3 for referencing photosynthesis/light requirement + distribution across palisade, spongy, and root cells]"
+        },
+        {
+          "id": "1c",
+          "ref": "(c)",
+          "prompt": "Ribosomes are found in plant cells and in animal cells. Name the process that occurs at the ribosomes.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Protein synthesis / translation",
+                "alts": ["protein synthesis", "translation", "making proteins", "synthesising proteins"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "Protein synthesis (or translation).\n[1 mark]"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Question 2 · Diffusion of Food Dye in Agar Jelly",
+      "context": "A student investigated the effect of concentration on the rate of diffusion. Different concentrations of coloured food dye (0.1%, 0.2%, 0.3%, 0.4%, 0.5%) were placed into 5 wells cut in agar plates. The diameter of the coloured circle was measured after 24 hours across 3 separate plates.",
+      "declaredMarks": 9,
+      "parts": [
+        {
+          "id": "2a",
+          "ref": "(a)",
+          "prompt": "Describe what is meant by the term diffusion.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Net movement from higher to lower concentration",
+                "alts": ["high to low concentration", "higher to lower concentration", "down concentration gradient", "net movement high low"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "Net movement of particles (molecules/ions) from a region of higher concentration to a region of lower concentration down a concentration gradient.\n[1 mark]"
+        },
+        {
+          "id": "2b-i",
+          "ref": "(b)(i)",
+          "prompt": "Calculate the average diameter for 0.2% concentration of food dye. Results for 0.2%: Plate 1 = 1.5 cm, Plate 2 = 1.4 cm, Plate 3 = 1.4 cm.",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 1.43,
+            "tol": 0.05,
+            "alts": [1.4],
+            "units": ["cm"],
+            "working": [
+              {
+                "label": "4.3 ÷ 3",
+                "alts": ["4.3 / 3", "4.3 ÷ 3", "1.5 + 1.4 + 1.4"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "Working: Average = (1.5 + 1.4 + 1.4) ÷ 3 = 4.3 ÷ 3 = 1.43 cm (or 1.4 cm).\n[2 marks: 1 mark for correct working (4.3 ÷ 3), 1 mark for final answer 1.43/1.4]"
+        },
+        {
+          "id": "2b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Describe the effect of food dye concentration on diffusion.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Diameter / diffusion rate increases with concentration",
+                "alts": ["concentration increases diameter increases", "diffusion rate increases", "diameter increases", "rate increases"],
+                "marks": 1
+              },
+              {
+                "label": "Rate of increase slows down / levels off at higher concentrations",
+                "alts": ["levels off", "slows down", "plateaus", "non-linear", "flattens"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "1. As food dye concentration increases, the diameter of the diffusion circle / diffusion rate increases.\n2. The rate of increase slows down / levels off at higher concentrations (e.g. between 0.4% and 0.5%, diameter remains at ~1.9–2.0 cm).\n[2 marks: 1 mark for general trend, 1 mark for levelling off/non-linear relationship]"
+        },
+        {
+          "id": "2b-iii",
+          "ref": "(b)(iii)",
+          "prompt": "Explain the relationship between food dye concentration and diffusion.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "More dye molecules/particles per unit volume",
+                "alts": ["more particles", "more molecules", "more dye"],
+                "marks": 1
+              },
+              {
+                "label": "Steeper concentration gradient / faster net movement",
+                "alts": ["steeper concentration gradient", "steeper gradient", "greater concentration difference", "faster net movement"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "Higher food dye concentration contains more dye molecules/particles per unit volume, creating a steeper concentration gradient between the well and the agar jelly, which drives faster net movement of particles.\n[2 marks: 1 mark for more particles/molecules, 1 mark for steeper concentration gradient]"
+        },
+        {
+          "id": "2c",
+          "ref": "(c)",
+          "prompt": "State two variables that the student should control in this experiment to ensure that the results are valid.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              { "label": "Volume of food dye solution", "alts": ["volume of dye", "volume of food dye", "volume of solution", "amount of dye"], "marks": 1 },
+              { "label": "Depth / thickness / concentration of agar jelly", "alts": ["depth of agar", "thickness of agar", "concentration of agar", "agar jelly"], "marks": 1 },
+              { "label": "Size / diameter / depth of wells", "alts": ["size of wells", "diameter of wells", "well size", "depth of wells"], "marks": 1 },
+              { "label": "Temperature", "alts": ["temperature"], "marks": 1 },
+              { "label": "Time left before measuring (24 hours)", "alts": ["time", "24 hours", "duration"], "marks": 1 }
+            ]
+          },
+          "scheme": "• Volume of food dye solution added to each well.\n• Depth / thickness / concentration of the agar jelly.\n• Size / diameter / depth of the wells.\n• Temperature of the room/incubator.\n• Time left before measuring (24 hours).\n[2 marks: 1 mark for each valid controlled variable]"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Question 3 · Surface Area to Volume Ratio and Diffusion in Agar Cubes",
+      "context": "A student investigated the effect of cube size on diffusion rate. Three agar jelly cubes (Cube A: 2×2×2 cm, Cube B: 1×1×1 cm, Cube C: 0.5×0.5×0.5 cm) were placed in a red dye solution for 5 minutes, removed, cut in half, and examined.",
+      "declaredMarks": 14,
+      "parts": [
+        {
+          "id": "3a",
+          "ref": "(a)",
+          "prompt": "Why should the student wear safety glasses during this experiment?",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Protect eyes from chemical splash / eye damage",
+                "alts": ["protect eyes", "chemical splash", "eye damage", "prevent blindness", "acid in eyes", "dye in eyes"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "To protect eyes from chemical splash / prevent blindness / eye damage from acid/dye.\n[1 mark]"
+        },
+        {
+          "id": "3b",
+          "ref": "(b)",
+          "prompt": "Name the process by which the red dye enters the agar cubes.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Diffusion", "alts": ["diffusion"], "marks": 1 },
+              { "label": "High to low concentration", "alts": ["high to low concentration", "higher to lower concentration", "down concentration gradient"], "marks": 1 }
+            ]
+          },
+          "scheme": "Diffusion: Red dye particles move from an area of high concentration in solution to low concentration inside the agar cube.\n[2 marks: 1 mark for diffusion, 1 mark for high to low concentration]"
+        },
+        {
+          "id": "3c",
+          "ref": "(c)",
+          "prompt": "State the distance the red dye entered each cube in 5 minutes.",
+          "marks": 1,
+          "type": "numeric",
+          "answer": {
+            "value": 1,
+            "tol": 0.1,
+            "alts": [0.1],
+            "units": ["mm", "cm"]
+          },
+          "scheme": "1 mm (or 0.1 cm).\n[1 mark]"
+        },
+        {
+          "id": "3d-i",
+          "ref": "(d)(i)",
+          "prompt": "Calculate the surface area of Cube A (2×2×2 cm).",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 24,
+            "tol": 0.1,
+            "alts": [2400],
+            "units": ["cm²", "cm2", "mm²", "mm2"],
+            "working": [
+              { "label": "6 × 4 or 6 sides × 2 × 2", "alts": ["6 x 4", "6 × 4", "2 x 2", "6 sides"], "marks": 1 }
+            ]
+          },
+          "scheme": "Working: Cube A has 6 sides. Each side area = 2 cm × 2 cm = 4 cm².\nTotal Surface Area = 6 × 4 cm² = 24 cm² (or 2400 mm²).\n[2 marks: 1 mark for correct number 24, 1 mark for correct unit cm² or mm²]"
+        },
+        {
+          "id": "3d-ii",
+          "ref": "(d)(ii)",
+          "prompt": "Calculate the volume of Cube A.",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 8,
+            "tol": 0.1,
+            "alts": [8000],
+            "units": ["cm³", "cm3", "mm³", "mm3"],
+            "working": [
+              { "label": "2 × 2 × 2", "alts": ["2 x 2 x 2", "2 × 2 × 2"], "marks": 1 }
+            ]
+          },
+          "scheme": "Working: Volume = 2 cm × 2 cm × 2 cm = 8 cm³ (or 8000 mm³).\n[2 marks: 1 mark for number 8, 1 mark for unit cm³ or mm³]"
+        },
+        {
+          "id": "3e",
+          "ref": "(e)",
+          "prompt": "Complete the table by identifying Cube A, B, or C for each statement (enter A, B, or C).",
+          "marks": 3,
+          "type": "table",
+          "table": {
+            "headers": ["Statement", "Cube (A, B, or C)"],
+            "rows": [
+              ["Largest surface area", { "input": true, "answer": ["A", "Cube A"] }],
+              ["Largest surface area to volume ratio", { "input": true, "answer": ["C", "Cube C"] }],
+              ["Greatest proportion of cube coloured red", { "input": true, "answer": ["C", "Cube C"] }]
+            ]
+          },
+          "scheme": "Largest surface area: Cube A\nLargest surface area to volume ratio: Cube C\nGreatest proportion of cube coloured red: Cube C\n[3 marks: 1 mark for each correct tick]"
+        },
+        {
+          "id": "3f",
+          "ref": "(f)",
+          "prompt": "Explain how this experiment can be used to understand the need for transport systems in larger organisms such as humans.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Smaller surface area to volume ratio in large organisms",
+                "alts": ["smaller surface area to volume ratio", "small sa vol ratio", "lower surface area to volume"],
+                "marks": 1
+              },
+              {
+                "label": "Diffusion is too slow / inefficient to reach internal cells",
+                "alts": ["diffusion too slow", "diffusion inefficient", "too slow to reach cells"],
+                "marks": 1
+              },
+              {
+                "label": "Need circulatory / internal transport system / mass flow",
+                "alts": ["circulatory system", "transport system", "mass flow"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "1. Larger organisms (like humans) have a much smaller surface area to volume ratio than smaller organisms.\n2. Simple diffusion across the body surface is too slow and inefficient to reach deep internal cells.\n3. Therefore, large organisms require specialized internal transport systems (e.g. circulatory system / mass flow) to transport oxygen and nutrients rapidly to all body tissues.\n[3 marks: 1 mark for smaller SA:Vol ratio in large organisms, 1 mark for diffusion being too slow, 1 mark for need for circulatory system/mass flow]"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Question 4 · Osmosis in Onion Epidermal Cells & Red Blood Cells",
+      "context": "Onion epidermal cells were photographed in distilled water, and then in concentrated salt solution.",
+      "declaredMarks": 11,
+      "parts": [
+        {
+          "id": "4a",
+          "ref": "(a)",
+          "prompt": "Describe the differences in the appearance of the cells in concentrated salt solution compared with distilled water.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Cells in salt solution are shrunken / flaccid / plasmolysed",
+                "alts": ["plasmolysed", "plasmolyzed", "flaccid", "shrunken", "shrunk"],
+                "marks": 1
+              },
+              {
+                "label": "Cytoplasm and cell membrane pull away from cell wall",
+                "alts": ["cytoplasm pulls away", "membrane pulls away", "away from cell wall", "gap between membrane wall"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "• Cells in salt solution are flaccid / plasmolysed / shrunken.\n• The cytoplasm and cell membrane pull away from the rigid cell wall, leaving clear gaps.\n• In distilled water, cells are turgid with cytoplasm pressing firmly against the cell wall.\n[2 marks: 1 mark for shrunken/plasmolysed, 1 mark for cytoplasm pulling away from cell wall]"
+        },
+        {
+          "id": "4b",
+          "ref": "(b)",
+          "prompt": "What is meant by the term osmosis?",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Water movement down water potential gradient",
+                "alts": ["water high to low", "water dilute to concentrated", "water potential gradient", "net movement water"],
+                "marks": 1
+              },
+              {
+                "label": "Across a selectively permeable membrane",
+                "alts": ["selectively permeable membrane", "partially permeable membrane", "semi permeable membrane"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "Net movement of water molecules from a dilute solution (higher water potential) to a concentrated solution (lower water potential) across a selectively permeable membrane.\n[2 marks: 1 mark for water movement down water potential gradient, 1 mark for selectively permeable membrane]"
+        },
+        {
+          "id": "4c",
+          "ref": "(c)",
+          "prompt": "Explain what happens to the cells in concentrated salt solution to change their appearance.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Water leaves the vacuole / cytoplasm / cell",
+                "alts": ["water leaves cell", "water leaves vacuole", "water moves out", "water exits"],
+                "marks": 1
+              },
+              {
+                "label": "By osmosis down water potential gradient",
+                "alts": ["osmosis", "water potential gradient", "high to low water concentration"],
+                "marks": 1
+              },
+              {
+                "label": "Cell membrane shrinks away from cell wall (plasmolysis)",
+                "alts": ["membrane shrinks away", "cytoplasm shrinks", "plasmolysis", "volume decreases"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "1. Water leaves the vacuole/cytoplasm by osmosis.\n2. Water moves down the water potential gradient from high water concentration inside the cell to low water concentration outside.\n3. Loss of water decreases cell volume, causing the cell membrane to shrink away from the cell wall (plasmolysis).\n[3 marks: max 3 for water leaves cell + osmosis down gradient + plasmolysis/membrane shrinks away]"
+        },
+        {
+          "id": "4d-i",
+          "ref": "(d)(i)",
+          "prompt": "Describe and explain what red blood cells would look like in distilled water.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Cells swell and burst (lyse)", "alts": ["burst", "lyse", "swell and burst"], "marks": 1 },
+              { "label": "Water enters by osmosis / no cell wall", "alts": ["water enters", "water moves in", "no cell wall", "lack cell wall"], "marks": 1 }
+            ]
+          },
+          "scheme": "Appearance & Explanation: The red blood cells will swell and burst (lyse). Water enters the cell by osmosis down a water potential gradient, and because animal cells lack a cell wall, they cannot withstand the turgor pressure and burst.\n[2 marks: 1 mark for cells burst, 1 mark for water enters / no cell wall]"
+        },
+        {
+          "id": "4d-ii",
+          "ref": "(d)(ii)",
+          "prompt": "Describe and explain what red blood cells would look like in concentrated salt solution.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Cells shrink and become crenated / buckled", "alts": ["shrink", "shrivel", "crenated", "buckled"], "marks": 1 },
+              { "label": "Water leaves the cell by osmosis", "alts": ["water leaves", "water moves out", "water exits"], "marks": 1 }
+            ]
+          },
+          "scheme": "Appearance & Explanation: The red blood cells will shrink and become crenated / buckled. Water leaves the cell cytoplasm by osmosis into the surrounding concentrated salt solution.\n[2 marks: 1 mark for shrunken/crenated, 1 mark for water leaves cell]"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Question 5 · Levels of Organisation in Living Organisms",
+      "declaredMarks": 6,
+      "parts": [
+        {
+          "id": "5a",
+          "ref": "(a)",
+          "prompt": "Complete the table below to show the level of organisation for each example (enter Organelle, Organ, or System).",
+          "marks": 4,
+          "type": "table",
+          "table": {
+            "headers": ["Example", "Level of Organisation (Organelle / Organ / System)"],
+            "rows": [
+              ["Nucleus (example)", "Organelle"],
+              ["Circulation", { "input": true, "answer": ["System"] }],
+              ["Chloroplast", { "input": true, "answer": ["Organelle"] }],
+              ["Leaf", { "input": true, "answer": ["Organ"] }],
+              ["Bulb", { "input": true, "answer": ["Organ"] }]
+            ]
+          },
+          "scheme": "Nucleus: Organelle (example)\nCirculation: System\nChloroplast: Organelle\nLeaf: Organ\nBulb: Organ\n[4 marks: 1 mark for each correct tick]"
+        },
+        {
+          "id": "5b",
+          "ref": "(b)",
+          "prompt": "Place the following human structures in order of size from smallest to largest: liver, red blood cell, eye, white blood cell, kidney.",
+          "marks": 2,
+          "type": "table",
+          "table": {
+            "headers": ["Order", "Structure"],
+            "rows": [
+              ["1 (Smallest)", { "input": true, "answer": ["red blood cell"] }],
+              ["2", { "input": true, "answer": ["white blood cell"] }],
+              ["3", { "input": true, "answer": ["eye"] }],
+              ["4", { "input": true, "answer": ["kidney"] }],
+              ["5 (Largest)", { "input": true, "answer": ["liver"] }]
+            ]
+          },
+          "scheme": "Smallest → Largest Order:\n1. Red blood cell (smallest, ~7 µm)\n2. White blood cell (~12–15 µm)\n3. Eye (~2.4 cm)\n4. Kidney (~11 cm)\n5. Liver (largest, ~15–20 cm)\n[2 marks: all 5 correct = 2 marks, 3 correct = 1 mark]"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Question 6 · Potato Chips Osmosis Investigation",
+      "context": "90 cm³ of glucose solution of different concentrations (0.0 to 1.0 mol/dm³) was added to six plastic cups. One potato chip of identical initial mass/dimensions was added to each cup. After 12 hours, the chips were removed and the remaining solution volume was measured.\n\nResults:\nCup 1 (0.0 mol/dm³): 84 cm³\nCup 2 (0.2 mol/dm³): 88 cm³\nCup 3 (0.4 mol/dm³): 93 cm³\nCup 4 (0.6 mol/dm³): 95 cm³\nCup 5 (0.8 mol/dm³): 95 cm³\nCup 6 (1.0 mol/dm³): 95 cm³",
+      "declaredMarks": 15,
+      "parts": [
+        {
+          "id": "6a",
+          "ref": "(a)",
+          "prompt": "What is meant by the term osmosis?",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Net movement of water molecules", "alts": ["water molecules", "movement of water", "water"], "marks": 1 },
+              { "label": "From higher water concentration to lower water concentration", "alts": ["high to low water", "higher to lower water", "dilute to concentrated", "water potential gradient"], "marks": 1 },
+              { "label": "Across a selectively permeable membrane", "alts": ["selectively permeable membrane", "partially permeable membrane", "semi permeable membrane"], "marks": 1 }
+            ]
+          },
+          "scheme": "Net movement of water molecules from a region of higher water concentration (dilute solution) to a lower water concentration (concentrated solution) across a selectively permeable membrane.\n[3 marks: 1 mark for water, 1 mark for high conc of water to low conc of water, 1 mark for selectively permeable membrane]"
+        },
+        {
+          "id": "6b-i",
+          "ref": "(b)(i)",
+          "prompt": "Plot a graph showing volume of solution remaining after 12 hours against glucose concentration.",
+          "marks": 5,
+          "type": "graph",
+          "graph": {
+            "x": { "label": "Concentration of glucose solution (mol/dm³)" },
+            "y": { "label": "Volume of solution remaining (cm³)" },
+            "expected": [[0.0, 84], [0.2, 88], [0.4, 93], [0.6, 95], [0.8, 95], [1.0, 95]],
+            "tol": { "x": 0.03, "y": 0.5 },
+            "checks": [
+              { "id": "S", "type": "scale", "marks": 1, "label": "Linear axes covering >50% of grid" },
+              { "id": "A", "type": "axes", "marks": 2, "splitMarks": true, "xAny": ["concentration", "glucose"], "yAny": ["volume", "solution"], "label": "Axes labelled" },
+              { "id": "P", "type": "points", "marks": 1, "label": "All points plotted accurately" },
+              { "id": "L", "type": "line", "mode": "join", "marks": 1, "label": "Straight line segments joining points" }
+            ]
+          },
+          "scheme": "Graph Plotting Criteria:\n• S (Scale): Linear axes covering >50% of grid.\n• L (Line): Straight line segments joining points accurately with a ruler.\n• A (Axes): Glucose concentration on X-axis (0.0–1.0 mol/dm³), Volume on Y-axis (80–100 cm³).\n• P (Plotting): All points plotted accurately: (0.0, 84), (0.2, 88), (0.4, 93), (0.6, 95), (0.8, 95), (1.0, 95).\n[5 marks: Scale, Line, Axes 1 & 2, Points]"
+        },
+        {
+          "id": "6b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Use your graph to estimate the concentration of the cytoplasm in the potato cells.",
+          "marks": 1,
+          "type": "numeric",
+          "answer": {
+            "value": 0.28,
+            "tol": 0.02,
+            "units": ["mol/dm³", "mol/dm3"]
+          },
+          "scheme": "~0.28 mol/dm³ (the concentration where remaining solution volume equals initial 90 cm³, indicating no net osmosis).\n[1 mark: allow 0.26–0.30 mol/dm³ based on graph intersection at 90 cm³]"
+        },
+        {
+          "id": "6b-iii",
+          "ref": "(b)(iii)",
+          "prompt": "Tick the boxes to show the cups in which the potato chips lost water.",
+          "marks": 1,
+          "type": "multi",
+          "options": [
+            { "key": "A", "text": "Cup 1 (0.0 mol/dm³)" },
+            { "key": "B", "text": "Cup 2 (0.2 mol/dm³)" },
+            { "key": "C", "text": "Cup 3 (0.4 mol/dm³)" },
+            { "key": "D", "text": "Cup 4 (0.6 mol/dm³)" },
+            { "key": "E", "text": "Cup 5 (0.8 mol/dm³)" },
+            { "key": "F", "text": "Cup 6 (1.0 mol/dm³)" }
+          ],
+          "answer": { "keys": ["C", "D", "E", "F"] },
+          "scheme": "Cups 3, 4, 5, and 6 (where final solution volume > 90 cm³, proving water exited the potato cells into the cup).\n[1 mark: all 4 cups correctly identified]"
+        },
+        {
+          "id": "6c-i",
+          "ref": "(c)(i)",
+          "prompt": "Name the independent variable in this investigation.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Concentration of glucose solution", "alts": ["concentration of glucose", "glucose concentration", "concentration of solution"], "marks": 1 }
+            ]
+          },
+          "scheme": "Concentration of glucose solution (mol/dm³).\n[1 mark]"
+        },
+        {
+          "id": "6c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Name a controlled variable in this investigation.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 1,
+            "points": [
+              { "label": "Initial volume of solution (90 cm³)", "alts": ["volume of solution", "initial volume", "90 cm3"], "marks": 1 },
+              { "label": "Mass / shape / surface area of potato chips", "alts": ["mass of potato", "size of potato", "surface area", "dimensions of potato"], "marks": 1 },
+              { "label": "Temperature", "alts": ["temperature"], "marks": 1 },
+              { "label": "Time (12 hours)", "alts": ["time", "12 hours", "duration"], "marks": 1 }
+            ]
+          },
+          "scheme": "Initial volume of solution (90 cm³) OR mass/shape/surface area of potato chips OR temperature OR time (12 hours).\n[1 mark]"
+        },
+        {
+          "id": "6c-iii",
+          "ref": "(c)(iii)",
+          "prompt": "Suggest two reasons why the volume of solution measured by the student may not be accurate.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              { "label": "Water remaining on potato chip surface", "alts": ["water on potato", "liquid on chip", "not dried"], "marks": 1 },
+              { "label": "Liquid remaining in cup or spilled", "alts": ["left in cup", "remaining in cup", "spilled", "spillage"], "marks": 1 },
+              { "label": "Evaporation of water", "alts": ["evaporation", "evaporated"], "marks": 1 },
+              { "label": "Parallax error / imprecise measuring container", "alts": ["parallax", "imprecise", "measuring container", "scale"], "marks": 1 }
+            ]
+          },
+          "scheme": "1. Water remaining on the surface of the potato chip when removed.\n2. Liquid remaining inside the cup or spilled during measuring.\n3. Evaporation of water from the uncovered plastic cups over 12 hours.\n4. Parallax error / using an imprecise measuring container.\n[2 marks: 1 mark for each valid source of error]"
+        },
+        {
+          "id": "6c-iv",
+          "ref": "(c)(iv)",
+          "prompt": "Suggest a piece of apparatus that could be used to give a precise measurement of the volume left.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Measuring cylinder / burette / volumetric pipette / syringe", "alts": ["measuring cylinder", "burette", "volumetric pipette", "pipette", "syringe"], "marks": 1 }
+            ]
+          },
+          "scheme": "Measuring cylinder (or burette / volumetric pipette / syringe).\n[1 mark]"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Question 7 · Osmosis in De-shelled Chicken Eggs",
+      "context": "Three chicken eggs were placed in dilute acid to dissolve their outer shells, leaving intact single-cell membranes. The eggs (original mass 60 g each) were weighed, placed in distilled water, 5% salt solution, and 15% salt solution for 15 minutes, and reweighed.",
+      "declaredMarks": 7,
+      "parts": [
+        {
+          "id": "7a-i",
+          "ref": "(a)(i)",
+          "prompt": "Name the dependent variable in this experiment.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Final mass / change in mass / percentage change in mass", "alts": ["final mass", "change in mass", "percentage change in mass", "mass of egg"], "marks": 1 }
+            ]
+          },
+          "scheme": "Final mass of egg / Change in mass / Percentage change in mass.\n[1 mark]"
+        },
+        {
+          "id": "7a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Explain the result for the egg placed in distilled water (mass increased from 60 g to 64 g).",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Water entered the egg cell", "alts": ["water entered", "water moved in", "water enters egg"], "marks": 1 },
+              { "label": "By osmosis down water potential gradient", "alts": ["osmosis", "high to low water", "water potential gradient", "dilute to concentrated"], "marks": 1 }
+            ]
+          },
+          "scheme": "Explanation: The mass increased (from 60 g to 64 g) because water entered the egg cell by osmosis down a water potential gradient from the dilute distilled water into the concentrated egg cytoplasm.\n[2 marks: 1 mark for water in, 1 mark for high conc to low conc of water / osmosis]"
+        },
+        {
+          "id": "7b-i",
+          "ref": "(b)(i)",
+          "prompt": "Calculate the percentage change in mass for the egg placed in 15% salt solution. Original mass = 60 g, Final mass = 54 g.",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": -10,
+            "tol": 0.1,
+            "units": ["%"],
+            "working": [
+              { "label": "Change in mass = -6 g", "alts": ["-6", "54 - 60", "6 / 60"], "marks": 1 }
+            ]
+          },
+          "scheme": "Working: Change in mass = 54 g - 60 g = -6 g.\nPercentage Change = (-6 ÷ 60) × 100 = -10%.\n[2 marks: 1 mark for calculating -6 g change, 1 mark for final -10%]"
+        },
+        {
+          "id": "7b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Complete the bar graph for the egg in 15% salt solution.",
+          "marks": 1,
+          "type": "draw",
+          "answer": {
+            "points": [
+              { "label": "Bar drawn downwards to -10% for 15% salt solution", "alts": ["Bar drawn downwards to -10%"], "marks": 1 }
+            ]
+          },
+          "scheme": "Bar drawn downwards to -10% for 15% salt solution.\n[1 mark]"
+        },
+        {
+          "id": "7c",
+          "ref": "(c)",
+          "prompt": "Give one way in which osmosis differs from diffusion.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Water molecules only AND selectively permeable membrane", "alts": ["water only", "water molecules only", "selectively permeable membrane", "partially permeable membrane"], "marks": 1 }
+            ]
+          },
+          "scheme": "Osmosis involves the movement of water molecules only AND requires a selectively permeable membrane.\n[1 mark]"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Question 8 · Plant Cell Identification & Thistle Funnel Osmosis",
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "8a-i",
+          "ref": "(a)(i)",
+          "prompt": "Which type of cell does the cell diagram show?",
+          "marks": 1,
+          "type": "selfmark",
+          "answer": {
+            "points": [
+              { "label": "D: A plant cell (contains cell wall, chloroplasts, and large central vacuole)", "alts": ["D", "plant cell"], "marks": 1 }
+            ]
+          },
+          "scheme": "D: A plant cell (contains cell wall, chloroplasts, and large central vacuole).\n[1 mark]"
+        },
+        {
+          "id": "8a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Which statement is correct for the process of osmosis regarding concentration gradient and ATP usage?",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "A: 1 only (requires concentration gradient; passive, does not use ATP)",
+                "alts": ["1 only", "A", "concentration gradient does not use atp", "passive no atp"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "A: 1 only (Osmosis requires a concentration gradient; it is a passive process that does NOT use ATP).\n[1 mark]"
+        },
+        {
+          "id": "8b",
+          "ref": "(b)",
+          "prompt": "Draw a labelled diagram showing how to assemble apparatus (thistle funnel, sugar solution, water, membrane, ruler, stop clock) to investigate rate of osmosis.",
+          "marks": 4,
+          "type": "draw",
+          "answer": {
+            "points": [
+              { "label": "Beaker with water & sugar solution in thistle funnel", "alts": ["beaker water sugar funnel"], "marks": 1 },
+              { "label": "Selectively permeable membrane tied across funnel base", "alts": ["membrane"], "marks": 1 },
+              { "label": "Ruler clamped alongside vertical glass tube", "alts": ["ruler"], "marks": 1 },
+              { "label": "Liquid level shown", "alts": ["liquid level"], "marks": 1 }
+            ]
+          },
+          "scheme": "Apparatus Setup Points:\n1. Thistle funnel filled with concentrated sugar solution.\n2. Selectively permeable membrane tied securely across the wide base of the thistle funnel.\n3. Funnel inverted and immersed in a beaker containing pure water.\n4. Vertical glass tube clamped alongside a ruler to measure the height of liquid rise over time.\n[4 marks: 1 mark for beaker with water & sugar in funnel, 1 mark for membrane separating solutions, 1 mark for ruler by tube, 1 mark for liquid level shown]"
+        },
+        {
+          "id": "8c",
+          "ref": "(c)",
+          "prompt": "Calculate the rate of osmosis in mm per minute that would occur for a sucrose concentration of 2.5% (graph reading at 2.5% sucrose = 42 mm per hour).",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 0.7,
+            "tol": 0.02,
+            "units": ["mm/min", "mm per minute"],
+            "working": [
+              { "label": "42 ÷ 60", "alts": ["42 / 60", "42 ÷ 60", "42 mm per hour"], "marks": 1 }
+            ]
+          },
+          "scheme": "Working: From graph at 2.5% sucrose concentration, rate = 42 mm per hour.\nRate in mm per minute = 42 ÷ 60 = 0.70 mm/min.\n[2 marks: 1 mark for reading 42 from graph, 1 mark for dividing by 60 to get 0.70 mm/min]"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Question 9 · Cell Organelles, Magnification & Mitochondria Density",
+      "context": "A student drew a human cheek cell under a light microscope and a magnified drawing of a mitochondrion.",
+      "declaredMarks": 7,
+      "parts": [
+        {
+          "id": "9a",
+          "ref": "(a)",
+          "prompt": "Name the organelle shown in the cheek cell drawing.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Nucleus", "alts": ["nucleus"], "marks": 1 }
+            ]
+          },
+          "scheme": "Nucleus.\n[1 mark]"
+        },
+        {
+          "id": "9b",
+          "ref": "(b)",
+          "prompt": "The actual length of the mitochondrion is 6 µm (1 µm = 0.001 mm). The drawing measures 60 mm. Calculate the magnification of the drawing.",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 10000,
+            "tol": 10,
+            "working": [
+              { "label": "Convert 60 mm to 60,000 µm", "alts": ["60000", "60,000", "60 x 1000", "60 × 1000"], "marks": 1 }
+            ]
+          },
+          "scheme": "Working: Convert image size to µm: 60 mm × 1000 = 60,000 µm.\nMagnification = Image Size ÷ Actual Size = 60,000 µm ÷ 6 µm = ×10,000.\n[2 marks: 1 mark for converting 60 mm to 60,000 µm, 1 mark for ×10,000]"
+        },
+        {
+          "id": "9c-i",
+          "ref": "(c)(i)",
+          "prompt": "Calculate the mean number of mitochondria per µm³ in a heart muscle cell. Heart muscle: 5,000 mitochondria per cell, mean cell volume = 15,000 µm³.",
+          "marks": 1,
+          "type": "numeric",
+          "answer": {
+            "value": 0.33,
+            "tol": 0.01,
+            "alts": [0.333],
+            "units": ["per µm³", "/µm³", "µm⁻³"]
+          },
+          "scheme": "Working: Mean density = 5,000 ÷ 15,000 = 0.33 per µm³.\n[1 mark]"
+        },
+        {
+          "id": "9c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Comment on the differences in the data for the sperm and for the egg cell. Sperm: Volume = 30 µm³, Total Mitochondria = 75, Density = 2.50/µm³. Egg: Volume = 4,000,000 µm³, Total Mitochondria = 600,000, Density = 0.15/µm³.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Sperm is smaller in volume and has fewer total mitochondria",
+                "alts": ["sperm smaller", "fewer mitochondria", "egg larger", "egg more mitochondria"],
+                "marks": 1
+              },
+              {
+                "label": "Sperm has higher density/concentration of mitochondria per unit volume",
+                "alts": ["higher density", "higher concentration of mitochondria", "more mitochondria per volume"],
+                "marks": 1
+              },
+              {
+                "label": "Sperm requires ATP/energy from respiration to swim to the egg",
+                "alts": ["atp", "energy", "respiration", "swim", "flagellum", "tail"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "1. Sperm cell is significantly smaller in volume (30 µm³ vs 4,000,000 µm³) and contains fewer total mitochondria (75 vs 600,000).\n2. Sperm cell has a much higher concentration/density of mitochondria per unit volume (2.50 vs 0.15 per µm³).\n3. Sperm requires high rates of aerobic respiration to produce ATP/energy for the tail/flagellum to swim and reach the egg for fertilisation.\n[3 marks: max 3 for sperm smaller/fewer total, higher density per volume, uses ATP for movement/swimming to egg]"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Question 10 · Catalase Enzyme Reaction Rate & Potato Discs",
+      "context": "Catalase enzyme breaks down hydrogen peroxide into water and oxygen (2H₂O₂ → 2H₂O + O₂). A teacher investigated the effect of potato disc number (enzyme concentration) on initial oxygen production rate.",
+      "declaredMarks": 12,
+      "parts": [
+        {
+          "id": "10a",
+          "ref": "(a)",
+          "prompt": "Give the expected relationship between the named independent and dependent variables.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Names enzyme concentration / potato discs and oxygen volume / reaction rate",
+                "alts": ["potato discs", "enzyme concentration", "volume of oxygen", "rate of reaction"],
+                "marks": 1
+              },
+              {
+                "label": "As enzyme concentration increases, oxygen volume / reaction rate increases",
+                "alts": ["increases", "directly proportional", "higher rate", "more oxygen"],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "As the enzyme concentration (number of potato discs - independent variable) increases, the volume of oxygen produced per minute / initial reaction rate (dependent variable) increases.\n[2 marks: 1 mark for naming variables correctly, 1 mark for direct relationship]"
+        },
+        {
+          "id": "10b",
+          "ref": "(b)",
+          "prompt": "Give two variables that the teacher controls in this demonstration.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              { "label": "Volume and concentration of hydrogen peroxide", "alts": ["hydrogen peroxide", "substrate volume", "substrate concentration"], "marks": 1 },
+              { "label": "pH and volume of buffer solution", "alts": ["ph", "buffer"], "marks": 1 },
+              { "label": "Temperature of water bath", "alts": ["temperature", "water bath"], "marks": 1 },
+              { "label": "Surface area / thickness / diameter of potato discs", "alts": ["surface area", "thickness", "diameter", "size of discs"], "marks": 1 }
+            ]
+          },
+          "scheme": "1. Volume and concentration of hydrogen peroxide solution (5 cm³).\n2. pH and volume of buffer solution (5 cm³).\n3. Temperature of the water bath.\n4. Surface area / thickness (0.2 mm) / diameter of the potato discs.\n[2 marks: 1 mark for each valid controlled variable]"
+        },
+        {
+          "id": "10c-i",
+          "ref": "(c)(i)",
+          "prompt": "Calculate the mean volume of oxygen produced in 1 minute using 5 potato discs. Readings for 5 discs: 1.2, 1.5, 0.0, 1.5 cm³.",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 1.4,
+            "tol": 0.05,
+            "units": ["cm³", "cm3"],
+            "working": [
+              { "label": "Discard anomaly 0.0 and calculate 4.2 ÷ 3", "alts": ["4.2 / 3", "4.2 ÷ 3", "anomaly", "discard 0.0"], "marks": 1 }
+            ]
+          },
+          "scheme": "Working: Discard anomalous reading 0.0 cm³.\nMean = (1.2 + 1.5 + 1.5) ÷ 3 = 4.2 ÷ 3 = 1.4 cm³.\n[2 marks: 1 mark for identifying/discarding anomaly 0.0 and calculating 4.2 ÷ 3, 1 mark for 1.4 cm³]"
+        },
+        {
+          "id": "10c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Calculate the percentage increase in mean volume of oxygen as enzyme concentration changes from 15 to 20 discs. Mean at 15 discs = 7.3 cm³, Mean at 20 discs = 8.3 cm³.",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 13.7,
+            "tol": 0.1,
+            "alts": [13.69],
+            "units": ["%"],
+            "working": [
+              { "label": "1.0 ÷ 7.3", "alts": ["1.0 / 7.3", "1 / 7.3", "8.3 - 7.3"], "marks": 1 }
+            ]
+          },
+          "scheme": "Working: Increase = 8.3 - 7.3 = 1.0 cm³.\nPercentage Increase = (1.0 ÷ 7.3) × 100 = 13.7% (or 13.69%).\n[2 marks: 1 mark for calculating 1.0 ÷ 7.3, 1 mark for final 13.7%]"
+        },
+        {
+          "id": "10c-iii",
+          "ref": "(c)(iii)",
+          "prompt": "Explain the relationship between enzyme concentration and mean volume of oxygen produced in one minute.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "More active sites available", "alts": ["more active sites", "active sites"], "marks": 1 },
+              { "label": "More frequent collisions / enzyme-substrate complexes per minute", "alts": ["more collisions", "successful collisions", "enzyme-substrate complexes", "enzyme substrate complex"], "marks": 1 }
+            ]
+          },
+          "scheme": "Increasing enzyme concentration provides more active sites available for substrate molecules, leading to more frequent successful collisions between catalase active sites and hydrogen peroxide molecules, forming more enzyme-substrate complexes per minute.\n[2 marks: 1 mark for more active sites, 1 mark for more collisions/enzyme-substrate complexes per unit time]"
+        },
+        {
+          "id": "10d",
+          "ref": "(d)",
+          "prompt": "Suggest why the teacher measures the volume of oxygen after the first minute of the reaction rather than after 10 minutes.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "To measure the initial / fastest rate of reaction", "alts": ["initial rate", "fastest rate", "maximum rate"], "marks": 1 },
+              { "label": "Substrate (hydrogen peroxide) concentration drops / gets used up", "alts": ["substrate used up", "hydrogen peroxide used up", "substrate concentration drops", "limiting factor"], "marks": 1 }
+            ]
+          },
+          "scheme": "1. To measure the initial / fastest rate of reaction.\n2. As time progresses, hydrogen peroxide substrate concentration drops / gets used up, making substrate concentration a limiting factor that slows the reaction rate.\n[2 marks: 1 mark for measuring initial/fastest rate, 1 mark for substrate concentration dropping/used up]"
+        }
+      ]
+    }
+  ]
+}

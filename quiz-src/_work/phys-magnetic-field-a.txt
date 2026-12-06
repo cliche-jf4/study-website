@@ -1,0 +1,115 @@
+# PDF Magnetic field 1_completed.pdf  (4 pages)
+
+===== PAGE 1 =====
+[12|-|#000000] Name:
+[12|-|#000000] Marks:
+[12|-|#000000] Date:
+[12|-|#000000] 1. A physics teacher uses the apparatus shown in a demonstration to her class
+[IMG assets/quiz-img/None 382x214 @y=121]
+[12|-|#000000] She moves the metal rod upwards and the voltmeter briefly shows a small reading.
+[12|-|#000000] (a) Why does the voltmeter show a reading?
+[12|-|#000000] [3]
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] 1(a) The rod cuts through magnetic field lines, inducing a potential difference across it.
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] The circuit is complete, so a current flows and this is shown by the voltmeter.
+[12|-|#000000] _______________________________________________________________________________
+[12|-|#000000] _______________________________________________________________________________
+[12|-|#000000] _______________________________________________________________________________
+[12|-|#000000] (b) A boy standing at the back of the class complains that he cannot read the voltmeter.
+[12|-|#000000] Suggest two ways in which the teacher could use the same apparatus to produce a bigger reading on
+[12|-|#000000] the voltmeter.
+[12|-|#000000] [2]
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] 1(b) Move the rod faster; use stronger magnets.
+[12|-|#000000] _______________________________________________________________________________
+[12|-|#000000] _______________________________________________________________________________
+[12|-|#000000] _______________________________________________________________________________
+[12|B|#000000] Total for Question 1: 5 marks
+
+===== PAGE 2 =====
+[12|-|#000000] 2. The diagram shows part of a simple electric motor
+[IMG assets/quiz-img/None 458x163 @y=77]
+[12|-|#000000] The motor is connected to a d.c. power supply.
+[12|-|#000000] (a) A student predicts that, when the motor is switched on, the coil will turn in a clockwise direction.
+[12|-|#000000] (i) Name the rule which the student could use to make this prediction
+[12|-|#000000] [1]
+[12|-|#000000] _________________________________________________________________________________
+[10|-|#0d268c] 2(a)(i) Fleming's left-hand rule.
+[12|-|#000000] (ii) Explain how the rule shows that the coil will turn in a clockwise direction.
+[12|-|#000000] You may add to the diagram to help you explain.
+[12|-|#000000] [2]
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] 2(a)(ii) Field N -> S and the current direction given; applying the left-hand rule gives
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] a force that turns the coil clockwise.
+[12|-|#000000] _______________________________________________________________________________
+[12|-|#000000] (iii) Suggest one change which would make the coil turn faster.
+[12|-|#000000] [1]
+[12|-|#000000] _________________________________________________________________________________
+[10|-|#0d268c] 2(a)(iii) Increase the current (or use a stronger magnet / more turns).
+[12|-|#000000] (iv) Suggest one change which would make the coil turn in the opposite direction.
+[12|-|#000000] [1]
+[12|-|#000000] _________________________________________________________________________________
+[10|-|#0d268c] 2(a)(iv) Reverse the current or swap the magnetic poles.
+[12|-|#000000] (b) The d.c supply is now replaced with an a.c supply.
+[12|-|#000000] Explain what would happen to the motion of the coil.
+[12|-|#000000] [2]
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] 2(b) The coil would oscillate back and forth: the force reverses each time the current
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] reverses, so it does not keep turning in one direction.
+[12|B|#000000] Total for Question 2: 7 marks
+
+===== PAGE 3 =====
+[12|-|#000000] 3. The diagram shows part of a transformer. There are 10 turns of insulated wire wrapped around the
+[12|-|#000000] right side of the core.
+[IMG assets/quiz-img/None 486x191 @y=104]
+[9|-|#0d268c] ~ (a.c.)
+[10|-|#0d268c] V
+[12|-|#000000] (a) Draw 5 turns of wire around the left side of the core.
+[12|-|#000000] [2]
+[12|-|#000000] (b) Below are the symbols for an alternating current (a.c.) supply and a 0 –10 V a.c.voltmeter.
+[IMG assets/quiz-img/None 387x33 @y=329]
+[12|-|#000000] Add these to the diagram to represent a step-up transformer from which the output voltage can be
+[12|-|#000000] measured.
+[12|-|#000000] [2]
+[12|-|#000000] (c) When a student uses the apparatus as a step-up transformer he gets the following readings.
+[IMG assets/quiz-img/None 331x107 @y=417]
+[12|-|#000000] There is a gap in the table of readings. Explain why the student could not get a reading to fill this gap
+[12|-|#000000] [2]
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] 3(c) Output would be 6.2 x (10/5) = 12.4 V, which is beyond the 0-10 V meter range.
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] (The other readings are exactly double the supply.)
+[12|-|#000000] (d) Suggest two reasons why the student did not use a 240 V a.c. supply with this equipment.
+[12|-|#000000] [2]
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] 3(d) 240 V is dangerous (could give a lethal shock) and would damage the equipment /
+[12|-|#000000] _______________________________________________________________________________
+[10|-|#0d268c] coil insulation; the voltmeter range is only 0-10 V.
+[12|B|#000000] Total for Question 3: 8 marks
+
+===== PAGE 4 =====
+[12|-|#000000] 4. (a) A family has a diesel generator. The output from the generator is 120 Va.c. They also have a
+[12|-|#000000] transformer which will reduce the voltage from the generator to 6 V a.c.
+[12|-|#000000] (i) What do the letters a.c. stand for?
+[12|-|#000000] [1]
+[12|-|#000000] _________________________________________________________________________________
+[10|-|#0d268c] 4(a)(i) alternating current
+[12|-|#000000] (ii) Describe a.c.
+[12|-|#000000] [1]
+[12|-|#000000] _________________________________________________________________________________
+[10|-|#0d268c] 4(a)(ii) Current repeatedly reverses direction.
+[12|-|#000000] (b) (i) Calculate the value of the output current, when the input current to the transformer is 1.5 A.
+[12|-|#000000] [2]
+[12|-|#000000] _________________________________________________________________________________
+[10|-|#0d268c] 4(b)(i) Vp/Vs = Np/Ns  ->  Is = Ip x Vp/Vs = 1.5 x 120/6 = 30 A
+[12|-|#000000] _________________________________________________________________________________
+[10|-|#0d268c] (assuming no losses, Vp Ip = Vs Is)
+[12|-|#000000] _________________________________________________________________________________
+[12|-|#000000] (ii) What assumption have you made in your calculation?
+[12|-|#000000] [1]
+[12|-|#000000] _________________________________________________________________________________
+[10|-|#0d268c] 4(b)(ii) The transformer is 100% efficient (no energy losses).
+[12|B|#000000] Total for Question 4: 5 marks

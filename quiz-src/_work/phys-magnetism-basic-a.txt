@@ -1,0 +1,45 @@
+# PDF Magnetism Basic Worksheet_completed.pdf  (4 pages)
+
+===== PAGE 1 =====
+[IMG assets/quiz-img/None 522x89 @y=36]
+[9|-|#0d268c] (a) A plotting compass.
+[IMG assets/quiz-img/None 510x85 @y=134]
+[11|-|#000000] (i)
+[IMG assets/quiz-img/None 325x275 @y=251]
+[11|-|#000000] (ii) Describe each mistake
+[11|-|#000000] (3)
+[9|-|#0d268c] (ii) Field lines outside a magnet must go from N to S. The inner top arrow points the
+[9|-|#0d268c] wrong way, and the lower loops point the wrong way (they should go S -> N below
+[9|-|#0d268c] the magnet). Field lines must not cross.
+[IMG assets/quiz-img/None 523x148 @y=648]
+[9|-|#0d268c] (c) It is difficult to magnetise, but once magnetised it keeps its magnetism.
+
+===== PAGE 2 =====
+[IMG assets/quiz-img/None 426x97 @y=36]
+[9|-|#0d268c] Field lines around the coil are drawn, looping from one end to the other.
+[IMG assets/quiz-img/None 289x175 @y=164]
+[IMG assets/quiz-img/None 424x326 @y=393]
+[9|-|#0d268c] N
+[9|-|#0d268c] S
+[IMG assets/quiz-img/None 394x67 @y=727]
+[9|-|#0d268c] Three parallel field lines are drawn in the gap, arrows left to right: the left
+[9|-|#0d268c] magnet face is N and the right face is S.
+
+===== PAGE 3 =====
+[IMG assets/quiz-img/None 443x73 @y=58]
+[9|-|#0d268c] Method: place a plotting compass in the gap; it aligns with the field and its north
+[9|-|#0d268c] pole shows the direction. Move it around to trace the shape of the field.
+[IMG assets/quiz-img/None 457x56 @y=321]
+[9|-|#0d268c] (iii) Iron (soft iron).
+[IMG assets/quiz-img/None 458x345 @y=409]
+[9|-|#0d268c] north
+[9|-|#0d268c] iron
+[9|-|#0d268c] hard
+[9|-|#0d268c] north
+[9|-|#0d268c] soft
+
+===== PAGE 4 =====
+[IMG assets/quiz-img/None 491x652 @y=36]
+[11|-|#0d268c] N
+[9|-|#0d268c] (i) The field line through the centre has an arrow pointing left.
+[9|-|#0d268c] (ii) The left-hand end of the solenoid is the north pole.

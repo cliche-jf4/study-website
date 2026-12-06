@@ -1,0 +1,423 @@
+{
+  "id": "phys-magnetism-basic",
+  "subject": "physics",
+  "title": "Magnetism Basic Worksheet",
+  "files": [
+    "subjects/physics/blank-worksheets/PDF Magnetism Basic Worksheet.pdf",
+    "subjects/physics/solved-worksheets/PDF Magnetism Basic Worksheet_completed.pdf"
+  ],
+  "source": "subjects/physics/solved-worksheets/PDF Magnetism Basic Worksheet_completed.pdf",
+  "groups": [
+    {
+      "id": "1",
+      "title": "Question 1",
+      "context": "A student uses iron filings to investigate the magnetic field pattern around a bar magnet.",
+      "parts": [
+        {
+          "id": "1a",
+          "ref": "(a)",
+          "prompt": "Name the apparatus that the student could use to find the direction of the field lines.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "A plotting compass.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "plotting compass",
+                "alts": [
+                  "plotting compass",
+                  "compass"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "1b-i",
+          "ref": "(b)(i)",
+          "prompt": "The student draws a diagram of the magnetic field pattern of the magnet. The student makes three mistakes. Draw a circle around each mistake on the diagram.",
+          "marks": 3,
+          "type": "draw",
+          "figures": [
+            "assets/quiz-img/phys-magnetism-basic-q-p1-i2.png"
+          ],
+          "scheme": "Mistakes: the inner top arrow points the wrong way; the lower loops point the wrong way (they should go S to N below the magnet); field lines must not cross.",
+          "answer": {
+            "points": [
+              {
+                "label": "inner top arrow circled",
+                "alts": [
+                  "inner top arrow"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "lower loops arrows circled",
+                "alts": [
+                  "lower loops"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "crossing field lines circled",
+                "alts": [
+                  "crossing lines"
+                ],
+                "marks": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "1b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Describe each mistake.",
+          "marks": 3,
+          "type": "short",
+          "figures": [
+            "assets/quiz-img/phys-magnetism-basic-q-p1-i2.png"
+          ],
+          "scheme": "Field lines outside a magnet must go from N to S. The inner top arrow points the wrong way, and the lower loops point the wrong way (they should go S -> N below the magnet). Field lines must not cross.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "inner top arrow wrong way",
+                "alts": [
+                  "inner top arrow wrong",
+                  "top arrow points wrong way",
+                  "top arrow wrong direction",
+                  "arrow points wrong way"
+                ]
+              },
+              {
+                "label": "lower loops wrong way",
+                "alts": [
+                  "lower loops wrong way",
+                  "lower arrows wrong direction",
+                  "lower loops point wrong",
+                  "bottom arrows wrong way"
+                ]
+              },
+              {
+                "label": "lines cross",
+                "alts": [
+                  "lines cross",
+                  "lines must not cross",
+                  "field lines crossing",
+                  "lines cross each other"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "1c",
+          "ref": "(c)",
+          "prompt": "The magnet is made of a magnetically hard material. Describe what is meant by the term magnetically hard.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "It is difficult to magnetise, but once magnetised it keeps its magnetism.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "difficult to magnetise",
+                "alts": [
+                  "difficult to magnetise",
+                  "hard to magnetise",
+                  "difficult to magnetize",
+                  "not easily magnetised"
+                ]
+              },
+              {
+                "label": "keeps magnetism",
+                "alts": [
+                  "keeps its magnetism",
+                  "keeps magnetism",
+                  "retains magnetism",
+                  "does not lose magnetism",
+                  "stays magnetised",
+                  "permanent magnet"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Question 2",
+      "context": "Diagram 1 shows a coil of wire wrapped around a cardboard tube. The coil is fixed to the cardboard tube.",
+      "figures": [
+        "assets/quiz-img/phys-magnetism-basic-q-p2-i1.png"
+      ],
+      "parts": [
+        {
+          "id": "2",
+          "ref": "2",
+          "prompt": "On diagram 1, draw field lines to represent the magnetic field produced when the current is in the direction shown.",
+          "marks": 3,
+          "type": "draw",
+          "scheme": "Field lines around the coil are drawn, looping from one end to the other.",
+          "answer": {
+            "points": [
+              {
+                "label": "field lines inside coil along its axis",
+                "alts": [
+                  "lines through coil"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "lines loop round outside from one end to the other",
+                "alts": [
+                  "loops outside"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "arrows showing correct direction",
+                "alts": [
+                  "direction arrows"
+                ],
+                "marks": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Question 3",
+      "context": "This question is about magnetism.",
+      "parts": [
+        {
+          "id": "3a-i",
+          "ref": "(a)(i)",
+          "prompt": "Diagram 1 shows the ends of two strong bar magnets and the space between the bar magnets. There is a uniform magnetic field in the space between the bar magnets. One of the magnetic field lines has already been drawn. Complete diagram 1 by drawing three more magnetic field lines and labelling the poles of the bar magnets.",
+          "marks": 3,
+          "type": "draw",
+          "figures": [
+            "assets/quiz-img/phys-magnetism-basic-q-p2-i2.png"
+          ],
+          "scheme": "Three parallel field lines are drawn in the gap, arrows left to right: the left magnet face is N and the right face is S.",
+          "answer": {
+            "points": [
+              {
+                "label": "three more parallel, evenly spaced lines",
+                "alts": [
+                  "three parallel lines"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "arrows left to right",
+                "alts": [
+                  "arrows left to right"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "left N, right S labelled",
+                "alts": [
+                  "left N right S"
+                ],
+                "marks": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "3a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Describe a method a student could use to show the shape and direction of the magnetic field between the bar magnets. You may draw a diagram to help your answer.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "Method: place a plotting compass in the gap; it aligns with the field and its north pole shows the direction. Move it around to trace the shape of the field.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "plotting compass in gap",
+                "alts": [
+                  "plotting compass",
+                  "compass in gap",
+                  "compass between magnets"
+                ]
+              },
+              {
+                "label": "north pole shows direction",
+                "alts": [
+                  "north pole shows direction",
+                  "points in direction of field",
+                  "compass needle direction",
+                  "compass north pole points"
+                ]
+              },
+              {
+                "label": "move around to trace shape",
+                "alts": [
+                  "move it around",
+                  "move compass around",
+                  "trace the field",
+                  "mark positions",
+                  "join the points"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "3a-iii",
+          "ref": "(iii)",
+          "prompt": "Name a magnetically soft material.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Iron (soft iron).",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "iron",
+                "alts": [
+                  "iron",
+                  "soft iron"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Question 4",
+      "context": "The passage describes some of the properties of magnets and magnetic fields. Use words from the box to complete the passage.\nBox: aluminium, copper, hard, negative, north, positive, soft, south, steel.\nEach word may be used once, more than once or not at all.",
+      "parts": [
+        {
+          "id": "4",
+          "ref": "4",
+          "prompt": "Complete the passage.",
+          "marks": 5,
+          "type": "table",
+          "scheme": "north; iron; hard; north; soft",
+          "table": {
+            "headers": [
+              "Sentence",
+              "Missing word"
+            ],
+            "rows": [
+              [
+                "The north pole of one magnet will repel the ______ pole of another magnet.",
+                {
+                  "input": true,
+                  "answer": [
+                    "north"
+                  ]
+                }
+              ],
+              [
+                "There is attraction between ______ and magnets.",
+                {
+                  "input": true,
+                  "answer": [
+                    "iron",
+                    "steel"
+                  ]
+                }
+              ],
+              [
+                "Materials that are difficult to magnetise are called ______ magnetic materials.",
+                {
+                  "input": true,
+                  "answer": [
+                    "hard"
+                  ]
+                }
+              ],
+              [
+                "The direction of the magnetic field lines for a magnet is from ______ to south.",
+                {
+                  "input": true,
+                  "answer": [
+                    "north"
+                  ]
+                }
+              ],
+              [
+                "Iron is a ______ magnetic material.",
+                {
+                  "input": true,
+                  "answer": [
+                    "soft"
+                  ]
+                }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Question 5",
+      "context": "The diagram shows a cross-section of a solenoid. Key: a cross means current into paper; a dot means current out of paper.",
+      "figures": [
+        "assets/quiz-img/phys-magnetism-basic-q-p4-i0.jpeg"
+      ],
+      "parts": [
+        {
+          "id": "5i",
+          "ref": "(i)",
+          "prompt": "Draw one field line on the diagram to show the direction of the magnetic field.",
+          "marks": 2,
+          "type": "draw",
+          "scheme": "The field line through the centre has an arrow pointing left.",
+          "answer": {
+            "points": [
+              {
+                "label": "field line drawn through the centre of the solenoid",
+                "alts": [
+                  "line through centre"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "arrow pointing left",
+                "alts": [
+                  "arrow left"
+                ],
+                "marks": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "5ii",
+          "ref": "(ii)",
+          "prompt": "Use the field line to determine which end of the solenoid is the north pole and label this on the diagram.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "The left-hand end of the solenoid is the north pole.",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "left end is north",
+                "alts": [
+                  "left",
+                  "left hand end",
+                  "left end"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

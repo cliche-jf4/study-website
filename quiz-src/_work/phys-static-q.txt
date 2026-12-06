@@ -1,0 +1,40 @@
+# PDF Static Electricity.pdf  (4 pages)
+
+===== PAGE 1 =====
+[11|B|#000000] STATIC ELECTRICITY WORKSHEET
+[IMG assets/quiz-img/phys-static-q-p1-i1.jpeg 516x245 @y=58]
+[IMG assets/quiz-img/phys-static-q-p1-i3.png 476x71 @y=386]
+[11|-|#000000] (b)
+[IMG assets/quiz-img/phys-static-q-p1-i0.png 476x66 @y=559]
+[11|B|#000000] 2.
+[IMG assets/quiz-img/phys-static-q-p1-i2.jpeg 155x105 @y=649]
+
+===== PAGE 2 =====
+[IMG assets/quiz-img/phys-static-q-p2-i0.png 515x38 @y=36]
+[IMG assets/quiz-img/phys-static-q-p2-i1.png 514x35 @y=158]
+[IMG assets/quiz-img/phys-static-q-p2-i2.png 508x38 @y=266]
+[IMG assets/quiz-img/phys-static-q-p2-i3.png 513x34 @y=337]
+[IMG assets/quiz-img/phys-static-q-p2-i7.png 468x20 @y=426]
+[11|B|#000000] 3.
+[IMG assets/quiz-img/phys-static-q-p2-i4.jpeg 370x95 @y=454]
+[IMG assets/quiz-img/phys-static-q-p2-i5.png 493x33 @y=558]
+[IMG assets/quiz-img/phys-static-q-p2-i6.png 456x32 @y=681]
+
+===== PAGE 3 =====
+[IMG assets/quiz-img/phys-static-q-p3-i0.jpeg 494x66 @y=51]
+[IMG assets/quiz-img/phys-static-q-p3-i1.png 287x148 @y=126]
+[IMG assets/quiz-img/phys-static-q-p3-i2.png 488x34 @y=283]
+[IMG assets/quiz-img/phys-static-q-p3-i3.png 489x34 @y=371]
+[IMG assets/quiz-img/phys-static-q-p3-i6.png 451x19 @y=458]
+[11|B|#000000] 4.
+[IMG assets/quiz-img/phys-static-q-p3-i4.jpeg 197x142 @y=481]
+[IMG assets/quiz-img/phys-static-q-p3-i5.png 446x56 @y=632]
+
+===== PAGE 4 =====
+[IMG assets/quiz-img/phys-static-q-p4-i0.jpeg 480x82 @y=36]
+[IMG assets/quiz-img/phys-static-q-p4-i5.png 466x17 @y=195]
+[11|B|#000000] 5.
+[IMG assets/quiz-img/phys-static-q-p4-i1.jpeg 246x162 @y=217]
+[IMG assets/quiz-img/phys-static-q-p4-i2.png 503x34 @y=388]
+[IMG assets/quiz-img/phys-static-q-p4-i3.jpeg 494x61 @y=475]
+[IMG assets/quiz-img/phys-static-q-p4-i4.jpeg 503x56 @y=612]

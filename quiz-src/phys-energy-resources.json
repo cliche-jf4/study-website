@@ -1,0 +1,537 @@
+{
+ "id": "phys-energy-resources",
+ "subject": "physics",
+ "title": "Energy Resources",
+ "files": [
+  "subjects/physics/blank-worksheets/PDF Energy Resources.pdf",
+  "subjects/physics/solved-worksheets/PDF Energy Resources_completed.pdf"
+ ],
+ "source": "subjects/physics/solved-worksheets/PDF Energy Resources_completed.pdf",
+ "groups": [
+  {
+   "id": "1",
+   "title": "Question 1",
+   "context": "The diagram shows a type of power station used to generate electricity.",
+   "figures": [
+    "assets/quiz-img/phys-energy-resources-q-p1-i0.jpeg"
+   ],
+   "parts": [
+    {
+     "id": "1a-i",
+     "ref": "(a)(i)",
+     "prompt": "What type of renewable resource does this power station use?",
+     "marks": 1,
+     "type": "short",
+     "scheme": "Geothermal energy (heat from hot rocks).",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "geothermal",
+        "alts": [
+         "geothermal",
+         "heat from hot rocks",
+         "hot rock heat"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "1a-ii",
+     "ref": "(a)(ii)",
+     "prompt": "Name another renewable resource.",
+     "marks": 1,
+     "type": "short",
+     "scheme": "Wind (or solar / hydroelectric / tidal).",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "renewable",
+        "alts": [
+         "wind",
+         "solar",
+         "hydroelectric",
+         "tidal",
+         "wave",
+         "biomass"
+        ],
+        "marks": 1,
+        "reject": [
+         "geothermal"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "1b",
+     "ref": "(b)",
+     "prompt": "Cold water is pumped down into the hot, dry rock.\n\nDescribe the energy transfers at each stage of electricity generation from this resource.",
+     "marks": 4,
+     "type": "short",
+     "scheme": "Thermal energy of rock -> water/steam -> turbine (kinetic) -> generator (electrical) -> homes.",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "rock heats water",
+        "alts": [
+         "thermal energy rock",
+         "heat from rock",
+         "rock heats water",
+         "water turns to steam",
+         "heat to steam"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "steam to turbine",
+        "alts": [
+         "steam turns turbine",
+         "steam drives turbine",
+         "kinetic energy turbine",
+         "steam kinetic"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "turbine to generator",
+        "alts": [
+         "turbine turns generator",
+         "generator kinetic",
+         "drives generator"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "electrical",
+        "alts": [
+         "electrical energy",
+         "electricity",
+         "electrical to homes",
+         "transmitted homes"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Question 2",
+   "context": "An experimental solar updraft tower (SUT) was built in Spain.\nThis part of Spain has little rainfall and is hot in summer months.\nThe SUT was used as a 50 kW electricity generator.\nThe diagram shows the component parts of the tower.\nThe cover allows visible light to pass through but traps infrared. Rows of blocks under the cover absorb thermal radiation.",
+   "figures": [
+    "assets/quiz-img/phys-energy-resources-q-p2-i0.jpeg"
+   ],
+   "parts": [
+    {
+     "id": "2a-i",
+     "ref": "(a)(i)",
+     "prompt": "Explain what happens to the air at A just under the cover.",
+     "marks": 3,
+     "type": "short",
+     "scheme": "Blocks heat the air; hot air rises and cool air is drawn in.",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "blocks heat air",
+        "alts": [
+         "blocks heat air",
+         "air is heated",
+         "air heated",
+         "heated by blocks"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "hot air rises",
+        "alts": [
+         "hot air rises",
+         "air rises",
+         "warm air rises",
+         "less dense"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "cool air drawn in",
+        "alts": [
+         "cool air drawn",
+         "cold air drawn",
+         "cool air drawn in",
+         "air drawn in"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "2a-ii",
+     "ref": "(a)(ii)",
+     "prompt": "On the diagram, mark the directions of the air movements over the blocks of material and through the turbine.",
+     "marks": 2,
+     "type": "selfmark",
+     "scheme": "(Drawn on diagram) Air moves in over the blocks towards the centre, then up through the turbine.",
+     "answer": {
+      "points": [
+       {
+        "label": "over blocks",
+        "alts": [
+         "arrows inward towards centre"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "through turbine",
+        "alts": [
+         "arrows upward through turbine"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "2a-iii",
+     "ref": "(a)(iii)",
+     "prompt": "State the name of this effect.",
+     "marks": 1,
+     "type": "short",
+     "scheme": "The greenhouse effect.",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "greenhouse",
+        "alts": [
+         "greenhouse effect",
+         "greenhouse"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "2b-i",
+     "ref": "(b)(i)",
+     "prompt": "Complete the energy transfer diagram for a SUT.\n\n ........ ��> ........ ��> electrical",
+     "marks": 2,
+     "type": "selfmark",
+     "scheme": "light (solar)\nthermal -> kinetic",
+     "answer": {
+      "points": [
+       {
+        "label": "first stage",
+        "alts": [
+         "light (solar)"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "second stage",
+        "alts": [
+         "thermal -> kinetic"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "2b-ii",
+     "ref": "(b)(ii)",
+     "prompt": "Describe how a SUT can be used to generate electricity.",
+     "marks": 2,
+     "type": "short",
+     "scheme": "Sun heats blocks and air; rising air spins turbine and generator.",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "sun heats",
+        "alts": [
+         "sun heats",
+         "sun heats blocks",
+         "heats air",
+         "blocks heat air"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "rising air spins turbine",
+        "alts": [
+         "rising air spins turbine",
+         "air turns turbine",
+         "air spins turbine",
+         "turbine generator",
+         "drives generator"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "2c-i",
+     "ref": "(c)(i)",
+     "prompt": "Suggest why the SUT generates most electricity during daylight hours.",
+     "marks": 1,
+     "type": "short",
+     "scheme": "No sunlight at night.",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "sunlight",
+        "alts": [
+         "no sunlight at night",
+         "sun only in day",
+         "need sunlight",
+         "sunlight needed",
+         "sun shines"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "2c-ii",
+     "ref": "(c)(ii)",
+     "prompt": "Suggest why there are blocks of material that absorb thermal radiation in the SUT.",
+     "marks": 1,
+     "type": "short",
+     "scheme": "Blocks absorb radiation and heat the air.",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "absorb heat air",
+        "alts": [
+         "absorb radiation heat air",
+         "absorb heat",
+         "heat the air",
+         "store heat"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "2c-iii",
+     "ref": "(c)(iii)",
+     "prompt": "Suggest an alternative to these blocks that would improve the total energy output of the SUT.",
+     "marks": 1,
+     "type": "short",
+     "scheme": "Use black surfaces / more area / water.",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "alternative",
+        "alts": [
+         "black surface",
+         "black surfaces",
+         "more area",
+         "larger area",
+         "water",
+         "dark colour"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Question 3",
+   "context": "Some energy resources are renewable and others are non-renewable.",
+   "parts": [
+    {
+     "id": "3a-i",
+     "ref": "(a)(i)",
+     "prompt": "Explain what is meant by the term non-renewable.",
+     "marks": 1,
+     "type": "short",
+     "scheme": "A resource that is being used up faster than it can be replaced.",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "used up",
+        "alts": [
+         "used up faster",
+         "cannot be replaced",
+         "running out",
+         "used up",
+         "not replaced",
+         "finite"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "3a-ii",
+     "ref": "(a)(ii)",
+     "prompt": "Give an example of a non-renewable energy source.",
+     "marks": 1,
+     "type": "short",
+     "scheme": "Coal (or oil / natural gas / nuclear fuel).",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "example",
+        "alts": [
+         "coal",
+         "oil",
+         "natural gas",
+         "gas",
+         "nuclear fuel",
+         "uranium"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    },
+    {
+     "id": "3b-i",
+     "ref": "(b)(i)",
+     "prompt": "The photograph shows a wind farm that generates electricity for the National Grid. Some wind farms are in remote areas.\n\nExplain how the electrical energy from a remote wind farm is transmitted to large cities.",
+     "marks": 3,
+     "type": "short",
+     "scheme": "A step-up transformer raises the voltage for transmission, reducing the current and so the heat lost in the cables; step-down transformers lower it for cities.",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "step-up transformer",
+        "alts": [
+         "step-up transformer",
+         "raises voltage",
+         "increases voltage",
+         "high voltage"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "lower current",
+        "alts": [
+         "reducing current",
+         "lower current",
+         "less current",
+         "reduce current"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "less heat loss",
+        "alts": [
+         "less heat lost",
+         "reduces heat loss",
+         "less energy lost",
+         "heat lost cables"
+        ],
+        "marks": 1
+       }
+      ]
+     },
+     "figures": []
+    },
+    {
+     "id": "3b-ii",
+     "ref": "(b)(ii)",
+     "prompt": "Some people think that wind farms are a good idea. Others disagree.\n\nDiscuss the advantages and disadvantages of building more wind farms.",
+     "marks": 6,
+     "type": "short",
+     "scheme": "Advantages: renewable, no fuel cost, no CO2. Disadvantages: intermittent, noisy/visual impact, high cost and remote locations.",
+     "answer": {
+      "mode": "all",
+      "points": [
+       {
+        "label": "renewable",
+        "alts": [
+         "renewable",
+         "wind is renewable"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "no fuel cost",
+        "alts": [
+         "no fuel cost",
+         "free fuel",
+         "free energy",
+         "no fuel needed"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "no CO2",
+        "alts": [
+         "no co2",
+         "no carbon dioxide",
+         "no emissions",
+         "no pollution",
+         "no greenhouse gas"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "intermittent",
+        "alts": [
+         "intermittent",
+         "not always windy",
+         "depends on wind",
+         "unreliable",
+         "wind not constant"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "noise/visual",
+        "alts": [
+         "noisy",
+         "noise",
+         "visual impact",
+         "eyesore",
+         "ugly",
+         "spoil view"
+        ],
+        "marks": 1
+       },
+       {
+        "label": "cost/remote",
+        "alts": [
+         "high cost",
+         "expensive",
+         "remote locations",
+         "remote",
+         "costly to build"
+        ],
+        "marks": 1
+       }
+      ]
+     }
+    }
+   ],
+   "figures": [
+    "assets/quiz-img/phys-energy-resources-q-p3-i2.jpeg"
+   ]
+  }
+ ]
+}

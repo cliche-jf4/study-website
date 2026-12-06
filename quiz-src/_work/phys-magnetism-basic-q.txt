@@ -1,0 +1,24 @@
+# PDF Magnetism Basic Worksheet.pdf  (4 pages)
+
+===== PAGE 1 =====
+[IMG assets/quiz-img/phys-magnetism-basic-q-p1-i0.png 522x89 @y=36]
+[IMG assets/quiz-img/phys-magnetism-basic-q-p1-i1.png 510x85 @y=134]
+[11|-|#000000] (i)
+[IMG assets/quiz-img/phys-magnetism-basic-q-p1-i2.png 325x275 @y=251]
+[11|-|#000000] (ii) Describe each mistake
+[11|-|#000000] (3)
+[IMG assets/quiz-img/phys-magnetism-basic-q-p1-i3.png 523x148 @y=648]
+
+===== PAGE 2 =====
+[IMG assets/quiz-img/phys-magnetism-basic-q-p2-i0.png 426x97 @y=36]
+[IMG assets/quiz-img/phys-magnetism-basic-q-p2-i1.png 289x175 @y=164]
+[IMG assets/quiz-img/phys-magnetism-basic-q-p2-i2.png 424x326 @y=393]
+[IMG assets/quiz-img/phys-magnetism-basic-q-p2-i3.png 394x67 @y=727]
+
+===== PAGE 3 =====
+[IMG assets/quiz-img/phys-magnetism-basic-q-p3-i0.png 443x73 @y=58]
+[IMG assets/quiz-img/phys-magnetism-basic-q-p3-i1.png 457x56 @y=321]
+[IMG assets/quiz-img/phys-magnetism-basic-q-p3-i2.png 458x345 @y=409]
+
+===== PAGE 4 =====
+[IMG assets/quiz-img/phys-magnetism-basic-q-p4-i0.jpeg 491x652 @y=36]

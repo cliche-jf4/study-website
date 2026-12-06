@@ -1,0 +1,44 @@
+# PDF Energy Resources_completed.pdf  (3 pages)
+
+===== PAGE 1 =====
+[12|-|#ff1418] ENERGY RESOURCE WORKSHEET
+[11|-|#000000] 1. The diagram shows a type of power station used to generate electricity
+[IMG assets/quiz-img/None 472x309 @y=81]
+[10|-|#0d268c] 1(a)(i) Geothermal energy (heat from hot rocks).
+[IMG assets/quiz-img/None 461x43 @y=399]
+[10|-|#0d268c] 1(a)(ii) Wind (or solar / hydroelectric / tidal).
+[IMG assets/quiz-img/None 496x76 @y=452]
+[9|-|#0d268c] 1(b) Thermal energy of rock -> water/steam -> turbine (kinetic) -> generator
+[9|-|#0d268c] (electrical) -> homes.
+[11|-|#000000] 2. An experimental solar updraft tower was built in Spain
+[IMG assets/quiz-img/None 440x106 @y=559]
+
+===== PAGE 2 =====
+[IMG assets/quiz-img/None 383x230 @y=36]
+[IMG assets/quiz-img/None 461x36 @y=275]
+[8|-|#0d268c] 2(a)(i) Blocks heat the air; hot air rises and cool air is drawn in.
+[IMG assets/quiz-img/None 476x88 @y=320]
+[8|-|#0d268c] 2(a)(iii) The greenhouse effect.
+[IMG assets/quiz-img/None 461x125 @y=417]
+[8|-|#0d268c] light (solar)
+[8|-|#0d268c] thermal -> kinetic
+[8|-|#0d268c] 2(b)(ii) Sun heats blocks and air; rising air spins turbine and generator.
+[IMG assets/quiz-img/None 464x44 @y=551]
+[8|-|#0d268c] 2(c)(i) No sunlight at night.
+[IMG assets/quiz-img/None 461x59 @y=611]
+[8|-|#0d268c] 2(c)(ii) Blocks absorb radiation and heat the air.
+[IMG assets/quiz-img/None 442x50 @y=678]
+[8|-|#0d268c] 2(c)(iii) Use black surfaces / more area / water.
+
+===== PAGE 3 =====
+[11|-|#000000] 3. Some energy resources are renewable and others are non-renewable
+[IMG assets/quiz-img/None 454x44 @y=58]
+[10|-|#0d268c] 3(a)(i) A resource that is being used up faster than it can be replaced.
+[IMG assets/quiz-img/None 463x37 @y=103]
+[IMG assets/quiz-img/None 471x274 @y=149]
+[10|-|#0d268c] 3(a)(ii) Coal (or oil / natural gas / nuclear fuel).
+[10|-|#0d268c] 3(b)(i) A step-up transformer raises the voltage for transmission, reducing the current
+[10|-|#0d268c] and so the heat lost in the cables; step-down transformers lower it for cities.
+[IMG assets/quiz-img/None 439x79 @y=432]
+[10|-|#0d268c] 3(b)(ii) Advantages: renewable, no fuel cost, no CO2. Disadvantages: intermittent,
+[10|-|#0d268c] noisy/visual impact, high cost and remote locations.

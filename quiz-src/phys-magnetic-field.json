@@ -1,0 +1,122 @@
+{
+  "id": "phys-magnetic-field",
+  "subject": "physics",
+  "title": "Magnetic Field 1",
+  "files": ["subjects/physics/blank-worksheets/PDF Magnetic field 1.pdf", "subjects/physics/solved-worksheets/PDF Magnetic field 1_completed.pdf"],
+  "source": "subjects/physics/solved-worksheets/PDF Magnetic field 1_completed.pdf",
+  "groups": [
+    {
+      "id": "1", "title": "Question 1",
+      "context": "A physics teacher uses the apparatus shown in a demonstration to her class.\nShe moves the metal rod upwards and the voltmeter briefly shows a small reading.",
+      "figures": ["assets/quiz-img/phys-magnetic-field-q-p1-i0.png"],
+      "declaredMarks": 5,
+      "parts": [
+        {"id": "1a", "ref": "(a)", "prompt": "Why does the voltmeter show a reading?", "marks": 3, "type": "short",
+         "scheme": "The rod cuts through magnetic field lines, inducing a potential difference across it. The circuit is complete, so a current flows and this is shown by the voltmeter.",
+         "answer": {"mode": "all", "points": [
+           {"label": "rod cuts field lines", "alts": ["cuts magnetic field", "cuts field lines", "moves through magnetic field", "cutting field lines"], "marks": 1},
+           {"label": "induces p.d.", "alts": ["induced potential difference", "induces potential difference", "induced voltage", "induces p.d.", "induced emf", "induces emf"], "marks": 1},
+           {"label": "circuit complete, current flows", "alts": ["circuit is complete", "complete circuit", "current flows"], "marks": 1}
+         ]}},
+        {"id": "1b", "ref": "(b)", "prompt": "Suggest two ways in which the teacher could use the same apparatus to produce a bigger reading on the voltmeter.", "marks": 2, "type": "short",
+         "scheme": "Move the rod faster; use stronger magnets.",
+         "answer": {"mode": "all", "points": [
+           {"label": "move rod faster", "alts": ["move rod faster", "faster movement", "increase speed", "move it faster"], "marks": 1},
+           {"label": "stronger magnets", "alts": ["stronger magnets", "stronger magnet", "stronger magnetic field", "more powerful magnets"], "marks": 1}
+         ]}}
+      ]
+    },
+    {
+      "id": "2", "title": "Question 2",
+      "context": "The diagram shows part of a simple electric motor. The motor is connected to a d.c. power supply.",
+      "figures": ["assets/quiz-img/phys-magnetic-field-q-p2-i0.jpeg"],
+      "declaredMarks": 7,
+      "parts": [
+        {"id": "2ai", "ref": "(a)(i)", "prompt": "A student predicts that, when the motor is switched on, the coil will turn in a clockwise direction. Name the rule which the student could use to make this prediction.", "marks": 1, "type": "short",
+         "scheme": "Fleming's left-hand rule.",
+         "answer": {"mode": "all", "points": [{"label": "Fleming's left-hand rule", "alts": ["fleming left hand rule", "fleming's left-hand rule", "left hand rule", "left-hand motor rule"], "reject": ["right hand"]}]}},
+        {"id": "2aii", "ref": "(a)(ii)", "prompt": "Explain how the rule shows that the coil will turn in a clockwise direction. You may add to the diagram to help you explain.", "marks": 2, "type": "short",
+         "scheme": "Field N -> S and the current direction given; applying the left-hand rule gives a force that turns the coil clockwise.",
+         "answer": {"mode": "all", "points": [
+           {"label": "field N to S and current direction", "alts": ["field north to south", "field n to s", "current direction", "field from n to s"], "marks": 1},
+           {"label": "rule gives force turning coil clockwise", "alts": ["force turns coil clockwise", "force clockwise", "gives force", "forces turn coil clockwise"], "marks": 1}
+         ]}},
+        {"id": "2aiii", "ref": "(a)(iii)", "prompt": "Suggest one change which would make the coil turn faster.", "marks": 1, "type": "short",
+         "scheme": "Increase the current (or use a stronger magnet / more turns).",
+         "answer": {"mode": "anyN", "n": 1, "points": [
+           {"label": "increase current", "alts": ["increase current", "larger current", "increase voltage", "more current"]},
+           {"label": "stronger magnet", "alts": ["stronger magnet", "stronger magnets", "stronger magnetic field"]},
+           {"label": "more turns", "alts": ["more turns", "more turns on coil", "increase turns"]}
+         ]}},
+        {"id": "2aiv", "ref": "(a)(iv)", "prompt": "Suggest one change which would make the coil turn in the opposite direction.", "marks": 1, "type": "short",
+         "scheme": "Reverse the current or swap the magnetic poles.",
+         "answer": {"mode": "anyN", "n": 1, "points": [
+           {"label": "reverse current", "alts": ["reverse current", "reverse the current", "swap battery connections", "reverse supply", "reverse polarity"]},
+           {"label": "swap magnetic poles", "alts": ["swap poles", "swap magnetic poles", "reverse magnets", "reverse magnetic field", "swap magnets"]}
+         ]}},
+        {"id": "2b", "ref": "(b)", "prompt": "The d.c. supply is now replaced with an a.c. supply. Explain what would happen to the motion of the coil.", "marks": 2, "type": "short",
+         "scheme": "The coil would oscillate back and forth: the force reverses each time the current reverses, so it does not keep turning in one direction.",
+         "answer": {"mode": "all", "points": [
+           {"label": "coil oscillates / vibrates", "alts": ["oscillate", "vibrate", "back and forth", "rock", "does not rotate continuously", "wouldn't keep turning"], "marks": 1},
+           {"label": "force reverses with current", "alts": ["force reverses", "current reverses", "direction of force changes", "current changes direction"], "marks": 1}
+         ]}}
+      ]
+    },
+    {
+      "id": "3", "title": "Question 3",
+      "context": "The diagram shows part of a transformer. There are 10 turns of insulated wire wrapped around the right side of the core.",
+      "figures": ["assets/quiz-img/phys-magnetic-field-q-p3-i0.png"],
+      "declaredMarks": 8,
+      "parts": [
+        {"id": "3a", "ref": "(a)", "prompt": "Draw 5 turns of wire around the left side of the core.", "marks": 2, "type": "draw",
+         "scheme": "(No written answer in the solved sheet.) 5 turns of insulated wire drawn around the left side of the core.",
+         "answer": {"points": [
+           {"label": "5 turns drawn on left side of core", "alts": ["5 turns on left side"], "marks": 1},
+           {"label": "turns wrapped around the core (as on the right side), with leads for connection", "alts": ["wrapped around core"], "marks": 1}
+         ]}},
+        {"id": "3b", "ref": "(b)", "prompt": "Below are the symbols for an alternating current (a.c.) supply and a 0–10 V a.c. voltmeter. Add these to the diagram to represent a step-up transformer from which the output voltage can be measured.", "marks": 2, "type": "draw",
+         "figures": ["assets/quiz-img/phys-magnetic-field-q-p3-i1.png"],
+         "scheme": "a.c. supply connected across the 5-turn (left) coil (primary) and the voltmeter connected across the 10-turn (right) coil (secondary).",
+         "answer": {"points": [
+           {"label": "a.c. supply connected to the 5-turn coil", "alts": ["supply on 5 turn coil"], "marks": 1},
+           {"label": "voltmeter connected to the 10-turn coil", "alts": ["voltmeter on 10 turn coil"], "marks": 1}
+         ]}},
+        {"id": "3c", "ref": "(c)", "prompt": "When a student uses the apparatus as a step-up transformer he gets the readings shown in the table. There is a gap in the table of readings. Explain why the student could not get a reading to fill this gap.", "marks": 2, "type": "short",
+         "figures": ["assets/quiz-img/phys-magnetic-field-q-p3-i2.png"],
+         "scheme": "Output would be 6.2 x (10/5) = 12.4 V, which is beyond the 0-10 V meter range. (The other readings are exactly double the supply.)",
+         "answer": {"mode": "all", "points": [
+           {"label": "output would be 12.4 V (double supply)", "alts": ["12.4 V", "double 6.2", "twice 6.2", "output is double"], "marks": 1},
+           {"label": "beyond voltmeter range", "alts": ["beyond 0-10 V", "greater than 10 V", "exceeds voltmeter range", "above meter range", "more than 10 V"], "marks": 1}
+         ]}},
+        {"id": "3d", "ref": "(d)", "prompt": "Suggest two reasons why the student did not use a 240 V a.c. supply with this equipment.", "marks": 2, "type": "short",
+         "scheme": "240 V is dangerous (could give a lethal shock) and would damage the equipment / coil insulation; the voltmeter range is only 0-10 V.",
+         "answer": {"mode": "anyN", "n": 2, "points": [
+           {"label": "dangerous", "alts": ["dangerous", "lethal shock", "electric shock", "unsafe"]},
+           {"label": "damage equipment / insulation", "alts": ["damage equipment", "damage insulation", "damage coil", "overheat", "damage apparatus"]},
+           {"label": "voltmeter range only 0-10 V", "alts": ["voltmeter range", "0-10 V", "meter range", "output too large for voltmeter"]}
+         ]}}
+      ]
+    },
+    {
+      "id": "4", "title": "Question 4",
+      "context": "A family has a diesel generator. The output from the generator is 120 V a.c. They also have a transformer which will reduce the voltage from the generator to 6 V a.c.",
+      "declaredMarks": 5,
+      "parts": [
+        {"id": "4ai", "ref": "(a)(i)", "prompt": "What do the letters a.c. stand for?", "marks": 1, "type": "short",
+         "scheme": "alternating current",
+         "answer": {"mode": "all", "points": [{"label": "alternating current", "alts": ["alternating current"]}]}},
+        {"id": "4aii", "ref": "(a)(ii)", "prompt": "Describe a.c.", "marks": 1, "type": "short",
+         "scheme": "Current repeatedly reverses direction.",
+         "answer": {"mode": "all", "points": [{"label": "current reverses direction", "alts": ["reverses direction", "changes direction", "direction keeps changing", "flows back and forth", "alternates direction"]}]}},
+        {"id": "4bi", "ref": "(b)(i)", "prompt": "Calculate the value of the output current, when the input current to the transformer is 1.5 A.", "marks": 2, "type": "numeric",
+         "scheme": "Vp/Vs = Np/Ns -> Is = Ip x Vp/Vs = 1.5 x 120/6 = 30 A (assuming no losses, Vp Ip = Vs Is)",
+         "answer": {"value": 30, "rtol": 0.01, "units": ["A", "amp", "amps"], "working": [
+           {"alts": ["120/6", "120 / 6", "VpIp = VsIs", "Vp Ip = Vs Is", "1.5 x 120", "1.5*120", "180"], "marks": 1}
+         ]}},
+        {"id": "4bii", "ref": "(b)(ii)", "prompt": "What assumption have you made in your calculation?", "marks": 1, "type": "short",
+         "scheme": "The transformer is 100% efficient (no energy losses).",
+         "answer": {"mode": "all", "points": [{"label": "100% efficient / no losses", "alts": ["100% efficient", "no energy losses", "no losses", "no energy loss", "perfectly efficient", "power in equals power out"]}]}}
+      ]
+    }
+  ]
+}

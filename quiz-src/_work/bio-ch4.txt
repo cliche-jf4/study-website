@@ -1,0 +1,355 @@
+# chapter-4-digestion-and-food-answer-key.pdf  (9 pages)
+
+===== PAGE 1 =====
+[8|B|#555555] CHAPTER 4: DIGESTION & FOOD — MERGED PRACTICE PAPER
+[8|B|#555555] SOLVED PRACTICE PAPER
+[20|B|#003366] CHAPTER 4: DIGESTION & FOOD
+[11|-|#555555] Merged Practice Paper & Complete Mark Scheme Solutions
+[14|B|#ffffff] SECTION A: CHAPTER 4 — DIGESTION PRACTICE PAPER
+[11|B|#003366] Question 1: Popcorn Energy Content Investigation
+[10|-|#222222] A student investigates how the time taken to transfer burning food affects the calculation of its energy content.
+[10|-|#222222] Burning popcorn under a beaker of water yields the following results:
+[9|B|#ffffff] Sample
+[9|B|#ffffff] Quick Transfer (J per g)
+[9|B|#ffffff] Slow Transfer (J per g)
+[8|-|#222222] 1
+[8|-|#222222] 7255
+[8|-|#222222] 4000
+[8|-|#222222] 2
+[8|-|#222222] 8400
+[8|-|#222222] 5040
+[10|B|#222222] (a) (i) Give the dependent variable in this investigation. (1 mark)
+[10|B|#222222] (ii) Explain how the student could improve the reliability of his results. (2 marks)
+[10|B|#222222] (iii) Explain why the time taken to transfer the burning popcorn affects the energy content calculated. (2 marks)
+[10|B|#222222] (iv) Give two ways that the student could modify the apparatus to improve accuracy. (2 marks)
+[10|B|#222222] (b) Complete the energy content formula: $\text{energy content} = \frac{\text{mass of water in g} \times
+[10|-|#222222] \text{temperature rise in }^\circ\text{C} \times 4.2}{\text{mass of food in g}}$. (3 marks)
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a)(i) Energy content (in J per g) / Temperature rise (°C). [1 mark]
+[9|-|#003366] • (a)(ii) Repeat the experiment multiple times for each sample, calculate a mean/average, and identify/discard anomalies.
+[9|-|#003366] [2 marks]
+[9|-|#003366] • (a)(iii) Heat/energy is lost to the surrounding air during transfer; slower transfer leads to greater heat loss, yielding a
+[9|-|#003366] lower calculated energy value. [2 marks]
+[9|-|#003366] • (a)(iv) Use a copper calorimeter or shield/insulate the beaker; supply pure oxygen gas for complete combustion; use a
+[9|-|#003366] lid/foil cover. [2 marks]
+[9|-|#003366] • (b) Formula: mass of water in g × temperature rise in °C × 4.2 ÷ mass of popcorn/food in g. [3 marks]
+[11|B|#003366] Question 2: Enzyme Types, Sites of Production & pH Optimum
+[10|-|#222222] Complete the table giving information about different digestive enzymes:
+[9|B|#ffffff] Type of Enzyme
+[9|B|#ffffff] Example
+[9|B|#ffffff] Site of Production
+[9|B|#ffffff] Optimum pH
+[8|-|#222222] amylase
+[8|-|#222222] salivary amylase
+[8|-|#222222] [ salivary glands ]
+[8|-|#222222] 7.0
+[8|-|#222222] [ protease / peptidase ]
+[8|-|#222222] pepsin
+[8|-|#222222] [ stomach ]
+[8|-|#222222] 1.5
+[8|-|#222222] lipase
+[8|-|#222222] pancreatic lipase
+[8|-|#222222] pancreas
+[8|-|#222222] [ 7.0 to 9.0 ]
+[10|B|#222222] (b) Explain why salivary amylase and pepsin have different optimum pH values. (3 marks)
+[8|-|#555555] Page 1
+
+===== PAGE 2 =====
+[8|B|#555555] CHAPTER 4: DIGESTION & FOOD — MERGED PRACTICE PAPER
+[8|B|#555555] SOLVED PRACTICE PAPER
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a) Table completed: Salivary glands [1], Protease/Peptidase [1], Stomach [1], pH 7.0–9.0 / alkaline [1]. [4 marks]
+[9|-|#003366] • (b) Salivary amylase works in the mouth which is neutral (pH 7.0), whereas pepsin works in the stomach which is acidic
+[9|-|#003366] (pH 1.5 due to HCl). Enzymes denature at unsuitable pH as their active site shape changes, preventing substrate binding.
+[9|-|#003366] [3 marks]
+[11|B|#003366] Question 3: Rabbit Alimentary Canal & Digestive Adaptation
+[10|-|#222222] The diagram shows parts of the alimentary canal of a rabbit (teeth, oesophagus, stomach, pancreas, small intestine,
+[10|-|#222222] large intestine, rectum).
+[10|B|#222222] (a) Match the descriptions to the correct parts: (3 marks)
+[9|B|#ffffff] Description
+[9|B|#ffffff] Part from Diagram
+[8|-|#222222] used to chew food
+[8|-|#222222] teeth
+[8|-|#222222] has most villi for absorption
+[8|-|#222222] [ small intestine ]
+[8|-|#222222] produces hydrochloric acid
+[8|-|#222222] [ stomach ]
+[8|-|#222222] stores faeces
+[8|-|#222222] [ rectum ]
+[10|B|#222222] (b) Explain how the liver helps digestion in the alimentary canal. (3 marks)
+[10|B|#222222] (c) (i) Give two structural differences between bacterial cells and plant cells. (2 marks)
+[10|B|#222222] (ii) Describe a test to show that rabbit faeces contain glucose. (3 marks)
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a) Small intestine [1], Stomach [1], Rectum [1]. [3 marks]
+[9|-|#003366] • (b) Produces bile; bile emulsifies lipids (breaks large fat droplets into small droplets to increase surface area for lipase);
+[9|-|#003366] bile is alkaline and neutralises stomach acid to create optimum pH for pancreatic enzymes. [3 marks]
+[9|-|#003366] • (c)(i) Bacteria have plasmids (no nucleus/circular DNA), murein/peptidoglycan cell wall (not cellulose), and lack
+[9|-|#003366] chloroplasts/mitochondria. [2 marks]
+[9|-|#003366] • (c)(ii) Add Benedict's solution to the sample; heat in a water bath at 70–80°C for 3–5 mins; color changes from blue to
+[9|-|#003366] green/yellow/orange/brick-red. [3 marks]
+[11|B|#003366] Question 4: Role of Enzymes & Temperature Effects
+[10|B|#222222] (a) Describe the role of enzymes in cells. (2 marks)
+[10|B|#222222] (b) Complete the table of enzymes, production site, and function: (5 marks)
+[9|B|#ffffff] Enzyme
+[9|B|#ffffff] Where Produced
+[9|B|#ffffff] Function
+[8|-|#222222] amylase
+[8|-|#222222] salivary gland
+[8|-|#222222] [ breaks down starch into maltose ]
+[8|-|#222222] protease
+[8|-|#222222] [ stomach / pancreas ]
+[8|-|#222222] [ breaks down protein into peptides/amino acids ]
+[8|-|#222222] [ restriction ]
+[8|-|#222222] bacteria
+[8|-|#222222] cutting DNA at certain points
+[8|-|#222222] ligase
+[8|-|#222222] cell nucleus
+[8|-|#222222] [ joining DNA / genes together ]
+[10|B|#222222] (c) Explain how changes in temperature affect the activity of an enzyme. (4 marks)
+[8|-|#555555] Page 2
+
+===== PAGE 3 =====
+[8|B|#555555] CHAPTER 4: DIGESTION & FOOD — MERGED PRACTICE PAPER
+[8|B|#555555] SOLVED PRACTICE PAPER
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a) Biological catalysts that speed up the rate of chemical/metabolic reactions without being used up by lowering
+[9|-|#003366] activation energy. [2 marks]
+[9|-|#003366] • (b) Amylase function: breaks starch to maltose [1]; Protease site: stomach/pancreas [1]; Protease function: breaks
+[9|-|#003366] protein to amino acids [1]; Restriction enzyme [1]; Ligase function: joins DNA/genes [1]. [5 marks]
+[9|-|#003366] • (c) Low temperatures reduce kinetic energy, causing fewer enzyme-substrate collisions. Increasing temperature
+[9|-|#003366] increases kinetic energy and collision frequency up to optimum. Above optimum temp, thermal energy breaks bonds in
+[9|-|#003366] enzyme structure, changing active site shape (denaturation) so substrate no longer fits. [4 marks]
+[11|B|#003366] Question 5: Lipid Digestion & Villus Structure
+[10|B|#222222] (a) (i) When solutions are added to an oil/water mixture: bile alone produces small droplets (A), bile + lipase clears
+[10|-|#222222] droplets completely (C), boiled lipase leaves large droplets (B). (3 marks)
+[10|B|#222222] (ii) Explain why no droplets are seen after bile and lipase solution is added. (4 marks)
+[10|B|#222222] (b) (i) Name the structure in the small intestine adapted for absorption: Villus (villi). (1 mark)
+[10|B|#222222] (ii) Explain how this structure is adapted to absorb glucose. (5 marks)
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a)(ii) Bile emulsifies oil into small droplets, increasing surface area. Active lipase digests lipids into soluble fatty acids
+[9|-|#003366] and glycerol, which dissolve in water so no insoluble oil droplets remain. [4 marks]
+[9|-|#003366] • (b)(ii) 1) Microvilli provide a huge surface area; 2) Wall is one cell thick for short diffusion distance; 3) Dense network of
+[9|-|#003366] blood capillaries maintains a steep concentration gradient; 4) Epithelial cells contain many mitochondria to produce ATP
+[9|-|#003366] for active transport of glucose. [5 marks]
+[11|B|#003366] Question 6: Rat Organ Systems & Excretory Processes
+[10|B|#222222] (a) (i) Define the term organ. (1 mark)
+[10|B|#222222] (ii) Name the organ shown that is part of the circulatory system: Heart. (1 mark)
+[10|B|#222222] (iii) Name 3 other organ systems shown: Nervous, Digestive, Respiratory, Urinary. (3 marks)
+[10|B|#222222] (iv) Name a system not shown in the diagram: Skeletal / Reproductive. (1 mark)
+[10|B|#222222] (b) Match the process to the correct organ: (5 marks)
+[9|B|#ffffff] Process
+[9|B|#ffffff] Organ
+[8|-|#222222] ultrafiltration
+[8|-|#222222] [ kidney ]
+[8|-|#222222] ventilation
+[8|-|#222222] [ lung ]
+[8|-|#222222] insulin secretion
+[8|-|#222222] [ pancreas ]
+[8|-|#222222] hydrochloric acid secretion
+[8|-|#222222] [ stomach ]
+[8|-|#222222] bile production
+[8|-|#222222] [ liver ]
+[8|-|#555555] Page 3
+
+===== PAGE 4 =====
+[8|B|#555555] CHAPTER 4: DIGESTION & FOOD — MERGED PRACTICE PAPER
+[8|B|#555555] SOLVED PRACTICE PAPER
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a)(i) An organ is a group of different tissues working together to perform a specific function. [1 mark]
+[9|-|#003366] • (b) Kidney [1], Lung [1], Pancreas [1], Stomach [1], Liver [1]. [5 marks]
+[11|B|#003366] Question 7 & 10: Bomb Calorimeter & Glucose Energy Calculation
+[IMG assets/quiz-img/bio-ch4-p4-i0.png 328x246 @y=175]
+[10|B|#222222] (a) (i) Suggest why oxygen gas is passed into the calorimeter. (1 mark)
+[10|B|#222222] (ii) Suggest why the waste gas pipe is coiled. (2 marks)
+[10|B|#222222] (iii) Suggest why stirring the water improves the data collected. (1 mark)
+[10|B|#222222] (b) (i) Use the graph to calculate the temperature increase for 1g of glucose ($200\text{ g}$ water). (1 mark)
+[10|B|#222222] (ii) Calculate the energy content of 1g of glucose using: $\text{Energy} = \frac{200 \times \Delta T \times 4.2}{1\text{
+[10|-|#222222] g}}$. (1 mark)
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a)(i) Ensures complete combustion of food sample so all energy is released. [1 mark]
+[9|-|#003366] • (a)(ii) Increases surface area and time for heat transfer from hot waste gases to the water. [2 marks]
+[9|-|#003366] • (a)(iii) Ensures heat is evenly distributed throughout the water for accurate temperature readings. [1 mark]
+[9|-|#003366] • (b)(i) Temperature rise $\Delta T = 23.8^\circ\text{C} - 16.0^\circ\text{C} = 7.8^\circ\text{C}$ (allow 7.6–7.8°C). [1 mark]
+[9|-|#003366] • (b)(ii) $\text{Energy content} = \frac{200 \text{ g} \times 7.8^\circ\text{C} \times 4.2}{1 \text{ g}} = \mathbf{6552 \text{ J
+[9|-|#003366] per g}}$ (or 6384 J/g for $\Delta T = 7.6^\circ\text{C}$). [1 mark]
+[11|B|#003366] Question 11: Human Digestive Anatomy & Health Issues
+[10|-|#222222] Anatomy diagram showing human digestive system (A: salivary gland, B: stomach, C: colon, D: rectum, E: anus, F:
+[10|-|#222222] small intestine, G: pancreas, H: liver, I: oesophagus, J: mouth).
+[8|-|#555555] Page 4
+
+===== PAGE 5 =====
+[8|B|#555555] CHAPTER 4: DIGESTION & FOOD — MERGED PRACTICE PAPER
+[8|B|#555555] SOLVED PRACTICE PAPER
+[10|B|#222222] (a) (i) Where is amylase made? A, G (salivary gland, pancreas). (1 mark)
+[10|B|#222222] (ii) Where are faeces stored? D (rectum). (1 mark)
+[10|B|#222222] (iii) Where is protein digested? B, F (stomach, small intestine). (1 mark)
+[10|B|#222222] (b) Describe and explain how the structure of the small intestine is adapted for absorbing digested food. (5 marks)
+[10|B|#222222] (c) (i) Consequences of a diet lacking fresh fruit and fibre: (2 marks)
+[10|B|#222222] (c) (ii) Consequences of a diet containing too much fat: (3 marks)
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (b) 1) Extremely long length provides extended time for absorption; 2) Folded inner wall with villi and microvilli creates
+[9|-|#003366] massive surface area; 3) Thin wall (one cell thick) for rapid diffusion; 4) Rich capillary network maintains high
+[9|-|#003366] concentration gradient for soluble nutrients; 5) Lacteals absorb fatty acids and glycerol into lymph. [5 marks]
+[9|-|#003366] • (c)(i) Lack of fibre causes constipation / bowel cancer due to slow peristalsis; lack of Vitamin C causes scurvy. [2 marks]
+[9|-|#003366] • (c)(ii) Excess fat leads to obesity, elevated blood cholesterol, atheroma/plaque in coronary arteries, leading to coronary
+[9|-|#003366] heart disease (CHD) and high blood pressure. [3 marks]
+[11|B|#003366] Question 12: Stomach Protein Digestion & Coeliac Disease
+[10|B|#222222] (a) Describe how food passes from mouth to stomach: Peristalsis (waves of muscular contraction along
+[10|-|#222222] oesophagus). (2 marks)
+[10|B|#222222] (b) Explain what happens to protein in the stomach. (4 marks)
+[10|B|#222222] (c) In coeliac disease, gluten damages villi, making them flattened/shortened. Suggest how coeliac disease affects a
+[10|-|#222222] child's growth. (4 marks)
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (b) Stomach wall secretes hydrochloric acid (pH 1.5–2.0) which kills bacteria and provides optimum acidic conditions for
+[9|-|#003366] pepsin (protease). Pepsin digests large insoluble proteins into smaller soluble peptides/amino acids. [4 marks]
+[9|-|#003366] • (c) Damaged/flattened villi drastically reduce surface area for absorption in small intestine. Less glucose and amino
+[9|-|#003366] acids are absorbed into blood. Less glucose means reduced respiration/ATP release, and less amino acids means
+[9|-|#003366] reduced protein synthesis for growth and muscle development. [4 marks]
+[11|B|#003366] Question 13: Liver Blood Vessels & Glucose Concentration Regulation
+[10|-|#222222] Blood vessels attached to liver: hepatic artery, hepatic vein, hepatic portal vein.
+[10|B|#222222] (b) How many transport deoxygenated blood away from liver? 1 (hepatic vein). (1 mark)
+[10|B|#222222] (c) (i) Explain why glucose concentration in hepatic portal vein (9.0 mmol/dm³) is higher than in hepatic vein (6.6
+[10|-|#222222] mmol/dm³) 1 hour after a meal. (3 marks)
+[10|B|#222222] (c) (ii) Explain why glucose concentration in hepatic vein (7.1 mmol/dm³) is higher than in hepatic portal vein (5.0
+[10|-|#222222] mmol/dm³) 5 hours after a meal. (2 marks)
+[8|-|#555555] Page 5
+
+===== PAGE 6 =====
+[8|B|#555555] CHAPTER 4: DIGESTION & FOOD — MERGED PRACTICE PAPER
+[8|B|#555555] SOLVED PRACTICE PAPER
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (c)(i) 1 hour after a meal, glucose is actively absorbed from small intestine into hepatic portal vein; insulin is secreted by
+[9|-|#003366] pancreas, causing liver cells to take up glucose and convert it into glycogen for storage, lowering glucose in hepatic vein.
+[9|-|#003366] [3 marks]
+[9|-|#003366] • (c)(ii) 5 hours after a meal, absorption from gut has ceased; glucagon stimulates liver to break down stored glycogen
+[9|-|#003366] into glucose, releasing it into the hepatic vein to maintain normal blood glucose level. [2 marks]
+[14|B|#ffffff] SECTION B: CHAPTER 4 — FOOD & NUTRITION PRACTICE PAPER
+[11|B|#003366] Question 1: Salmon Diet & Balanced Nutrition Components
+[10|B|#222222] (a) Which statement describes what happens to salmon protein in the human stomach? (1 mark)
+[10|B|#222222] A: It is digested into amino acids | B: Surface area increased by bile | C: pH raised by HCl | D: Absorbed by villi
+[10|B|#222222] (b) Complete the table listing components of a balanced diet and their functions: (3 marks)
+[9|B|#ffffff] Component
+[9|B|#ffffff] Function
+[8|-|#222222] lipid
+[8|-|#222222] store of energy
+[8|-|#222222] vitamin D
+[8|-|#222222] [ bone / teeth growth; calcium absorption; prevents rickets ]
+[8|-|#222222] iron
+[8|-|#222222] [ component of haemoglobin; helps make red blood cells ]
+[8|-|#222222] fibre
+[8|-|#222222] [ stimulates peristalsis; moves food along gut; prevents constipation ]
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a) Correct Option: A (it is digested into amino acids). [1 mark]
+[9|-|#003366] • (b) Vitamin D: bone/teeth growth / calcium absorption [1]; Iron: haemoglobin / red blood cells [1]; Fibre: peristalsis /
+[9|-|#003366] prevents constipation [1]. [3 marks]
+[11|B|#003366] Question 2: Fruit Juice Sugar Content & Health Risks
+[10|-|#222222] A student tests sugar content in 4 juices ($5\text{ cm}^3$ juice + $5\text{ cm}^3$ Benedict's at $70^\circ\text{C}$ for 3
+[10|-|#222222] mins): Juice A (blue), Juice B (brick red), Juice C (yellow), Juice D (green).
+[10|B|#222222] (a) (i) Give two variables controlled in this investigation. (2 marks)
+[10|B|#222222] (a) (ii) Order juices from highest to lowest sugar content: B $\rightarrow$ C $\rightarrow$ D $\rightarrow$ A. (2
+[10|-|#222222] marks)
+[10|B|#222222] (a) (iii) Explain how the student could use 1%, 5%, 10%, 20% sugar solutions to estimate exact sugar concentrations
+[10|-|#222222] in the juices. (3 marks)
+[10|B|#222222] (b) (i) Suggest why high sugar concentrations increase tooth decay. (2 marks)
+[10|B|#222222] (b) (ii) Explain another health risk to children drinking high-sugar juices. (2 marks)
+[8|-|#555555] Page 6
+
+===== PAGE 7 =====
+[8|B|#555555] CHAPTER 4: DIGESTION & FOOD — MERGED PRACTICE PAPER
+[8|B|#555555] SOLVED PRACTICE PAPER
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a)(i) Volume of fruit juice ($5\text{ cm}^3$), volume of Benedict's solution ($5\text{ cm}^3$), temperature
+[9|-|#003366] ($70^\circ\text{C}$), heating time (3 mins). [2 marks]
+[9|-|#003366] • (a)(ii) Order: B, C, D, A (Brick red > Yellow > Green > Blue). [2 marks]
+[9|-|#003366] • (a)(iii) Test each standard sugar solution (1%, 5%, 10%, 20%) with the same volume of Benedict's at $70^\circ\text{C}$
+[9|-|#003366] for 3 mins; compare juice color results against standard color scale to estimate concentration. [3 marks]
+[9|-|#003366] • (b)(i) Sugar provides food/substrate for bacteria in the mouth; bacteria respire sugar and produce acid which dissolves
+[9|-|#003366] tooth enamel. [2 marks]
+[9|-|#003366] • (b)(ii) Risk of obesity/weight gain (excess sugar stored as fat) or Type 2 diabetes / increased risk of cardiovascular
+[9|-|#003366] disease. [2 marks]
+[11|B|#003366] Question 3: Meal Food Components & Chemical Tests
+[10|B|#222222] (a) Complete table listing functions of food components: (4 marks)
+[9|B|#ffffff] Component
+[9|B|#ffffff] Function of Component
+[8|-|#222222] vitamin A
+[8|-|#222222] [ vision / sight in dim light; healthy skin / immune system ]
+[8|-|#222222] vitamin C
+[8|-|#222222] [ healthy skin / connective tissue; prevents scurvy; wound healing ]
+[8|-|#222222] vitamin D
+[8|-|#222222] bone growth
+[8|-|#222222] iron
+[8|-|#222222] [ haemoglobin synthesis; oxygen transport in red blood cells ]
+[8|-|#222222] dietary fibre
+[8|-|#222222] [ promotes peristalsis; reduces constipation / bowel risk ]
+[10|B|#222222] (b) Describe a chemical test to show that a meal contains glucose. (3 marks)
+[10|B|#222222] (c) (i) Give 3 chemical elements in lipids and proteins: Carbon, Hydrogen, Oxygen (C, H, O). (1 mark)
+[10|B|#222222] (c) (ii) Name organs producing bile and lipase: Bile: Liver | Lipase: Pancreas. (2 marks)
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a) Vitamin A: vision in dim light [1]; Vitamin C: skin/tissue health / prevents scurvy [1]; Iron: haemoglobin [1]; Fibre:
+[9|-|#003366] peristalsis [1]. [4 marks]
+[9|-|#003366] • (b) Add Benedict's solution to sample, heat in water bath ($70-80^\circ\text{C}$); color change from blue to
+[9|-|#003366] green/yellow/orange/brick-red indicates glucose. [3 marks]
+[11|B|#003366] Question 4: Carbohydrate Testing & Storage Molecules
+[10|B|#222222] (a) Describe the two chemical tests to identify glucose vs starch. (4 marks)
+[10|B|#222222] (b) Complete the table showing carbohydrate storage in different groups: (4 marks)
+[9|B|#ffffff] Group
+[9|B|#ffffff] Example from Group
+[9|B|#ffffff] Molecule Used to Store Carbohydrate
+[8|-|#222222] animals
+[8|-|#222222] cat
+[8|-|#222222] [ glycogen ]
+[8|-|#222222] plants
+[8|-|#222222] maize
+[8|-|#222222] [ starch / sucrose ]
+[8|-|#222222] fungi
+[8|-|#222222] [ mucor / yeast / mushroom ]
+[8|-|#222222] [ glycogen ]
+[8|-|#555555] Page 7
+
+===== PAGE 8 =====
+[8|B|#555555] CHAPTER 4: DIGESTION & FOOD — MERGED PRACTICE PAPER
+[8|B|#555555] SOLVED PRACTICE PAPER
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a) Starch test: add iodine solution, color turns blue-black [2 marks]. Glucose test: add Benedict's reagent and heat in
+[9|-|#003366] water bath, color turns brick-red/orange [2 marks]. [4 marks]
+[9|-|#003366] • (b) Animals store as glycogen [1]; Plants store as starch/sucrose [1]; Fungi example: yeast/mucor [1]; Fungi store as
+[9|-|#003366] glycogen [1]. [4 marks]
+[11|B|#003366] Question 5: Female Energy Requirements Graph & Analysis
+[IMG assets/quiz-img/bio-ch4-p8-i0.png 328x226 @y=200]
+[10|B|#222222] (a) Plot a line graph showing how age affects energy requirements at Sitting and Active levels. (5 marks)
+[10|B|#222222] (b) Describe how increasing age changes female energy requirements. (2 marks)
+[10|B|#222222] (c) Explain the effect that activity level has on energy requirements. (3 marks)
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a) Graph criteria: S (linear scales using >50% grid), L (straight lines joining points), A (axes labeled with units kJ & age),
+[9|-|#003366] P (points plotted accurately), K (clear key/legend). [5 marks]
+[9|-|#003366] • (b) Energy requirement increases with age from 3 up to 16–25 years, then decreases/levels off at older ages (41–55
+[9|-|#003366] years). [2 marks]
+[9|-|#003366] • (c) Active females require significantly more energy at all ages because physical activity requires more muscle
+[9|-|#003366] contraction, which demands higher rates of cellular respiration to produce ATP energy. [3 marks]
+[11|B|#003366] Question 6: Squirrel Nutrition & Ecosystem Population Dynamics
+[8|-|#555555] Page 8
+
+===== PAGE 9 =====
+[8|B|#555555] CHAPTER 4: DIGESTION & FOOD — MERGED PRACTICE PAPER
+[8|B|#555555] SOLVED PRACTICE PAPER
+[IMG assets/quiz-img/bio-ch4-p9-i0.png 378x204 @y=76]
+[10|B|#222222] (a) Describe a method to show that a nut contains fat. (3 marks)
+[10|B|#222222] (b) (i) Explain the role of fibre in the squirrel's diet. (2 marks)
+[10|B|#222222] (b) (ii) Explain which nut (Nut A: $0.05\text{ mg/g}$ iron, $150\text{ mg/g}$ protein vs Nut B: $0.03\text{ mg/g}$ iron,
+[10|-|#222222] $78\text{ mg/g}$ protein) is better for making red blood cells. (2 marks)
+[10|B|#222222] (b) (iii) Nut A has a mass of $28.0\text{ g}$. Calculate total mass of carbohydrate ($167\text{ mg/g} = 0.167\text{
+[10|-|#222222] g/g}$). (2 marks)
+[10|B|#222222] (c) Discuss possible reasons for the decrease in squirrel numbers from 2010 to 2018 using the population graphs. (5
+[10|-|#222222] marks)
+[10|B|#0066cc] Answer Key / Mark Scheme:
+[9|-|#003366] • (a) Ethanol emulsion test: crush/grind nut sample, dissolve in ethanol, filter, pour liquid into water; formation of a white
+[9|-|#003366] milky emulsion indicates fat. [3 marks]
+[9|-|#003366] • (b)(i) Fibre adds bulk to indigestible food material, stimulating peristalsis along intestine to move food and prevent
+[9|-|#003366] constipation. [2 marks]
+[9|-|#003366] • (b)(ii) Nut A is better because it contains more iron ($0.05\text{ mg/g}$) needed to synthesise haemoglobin, and more
+[9|-|#003366] protein ($150\text{ mg/g}$) for red blood cell production. [2 marks]
+[9|-|#003366] • (b)(iii) Calculation: $0.167 \text{ g/g} \times 28.0 \text{ g} = \mathbf{4.68 \text{ g}}$ (or $4.676 \text{ g}$). [2 marks]
+[9|-|#003366] • (c) 1) Fox population increased significantly (from 2.5 to 7 per km²), causing increased predation on squirrels; 2) Tree
+[9|-|#003366] density decreased slightly, reducing food supply (nuts) and nesting habitats; 3) Increased competition for food/space; 4)
+[9|-|#003366] Outbreak of disease/infection; 5) Harsh weather or human disturbance. [5 marks]
+[8|-|#555555] Page 9

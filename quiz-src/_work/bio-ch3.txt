@@ -1,0 +1,352 @@
+# chapter-3-breathing-and-gas-exchange-answer-key.pdf  (11 pages)
+
+===== PAGE 1 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[12|B|#2b6cb0] BIOLOGY PRACTICE PAPER & MARK SCHEME
+[20|B|#1a365d] CHAPTER 3: BREATHING & GAS EXCHANGE
+[11|B|#1a365d] Question 1: Ciliated & Goblet Cells in Airways
+[10|-|#2d3748] 1. The diagram shows ciliated cells and goblet cells lining the wall of the bronchioles in the lungs. The small
+[10|-|#2d3748] hairs on the surface of ciliated cells are called cilia. Goblet cells produce mucus.
+[10|-|#2d3748] (a) Suggest how ciliated cells and goblet cells protect the lungs from infection. (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Goblet cells: Produce mucus which traps bacteria, pathogens, and microorganisms, preventing them from
+[10|-|#2d3748] entering deeper into the lungs.
+[10|-|#2d3748] • Ciliated cells: Cilia beat synchronously to move/sweep mucus containing trapped pathogens upwards and out of
+[10|-|#2d3748] the respiratory tract.
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (b) Chemicals in cigarette smoke reduce the movement of cilia. Suggest why people who smoke cigarettes
+[10|-|#2d3748] often have to cough. (1 mark)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Cilia cannot sweep mucus away, leading to mucus accumulation and blockage in the airways. Coughing is a reflex
+[10|-|#2d3748] mechanism to manually clear the excess mucus.
+[9|B|#276749] [ Allocation: 1 mark ]
+[10|-|#2d3748] (c) A scientist investigates the effect of cigarette brands A and B on cilia movement using Paramecium as a
+[10|-|#2d3748] model organism.
+[10|-|#2d3748] (i) Describe the effects of the solutions on the movement of cilia. (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Both tobacco extracts (brand A and brand B) reduce the movement of cilia compared to the control solution.
+[10|-|#2d3748] 2. Brand B reduces cilia movement significantly more than brand A.
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (ii) What should the scientist use as a control solution? (1 mark)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Water (distilled water with no tobacco extract added).
+[9|B|#276749] [ Allocation: 1 mark ]
+[10|-|#2d3748] (iii) Give four reasons why the conclusion that smoking reduces cilia movement in human lungs may not be
+[10|-|#2d3748] valid based on this investigation. (4 marks)
+[8|-|#718096] Page 1
+
+===== PAGE 2 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Organism difference: Paramecium is a single-celled protozoan, not human lung tissue.
+[10|-|#2d3748] 2. Extract vs. Smoke: Water-soluble tobacco extract was used rather than actual inhaled smoke particles.
+[10|-|#2d3748] 3. Sample size / Repeats: Only one Paramecium was tested per solution with no reported repeats.
+[10|-|#2d3748] 4. Limited brands: Only 2 brands investigated; different tobaccos may vary in toxicity.
+[10|-|#2d3748] 5. Uncontrolled variables: Temperature, pH, light, and extract concentration were not strictly specified.
+[9|B|#276749] [ Allocation: 4 marks (max) ]
+[11|B|#1a365d] Question 2: Thorax Anatomy, Breathing Mechanics & Peak Flow
+[10|-|#2d3748] 2(a) The diagram shows part of the human thorax (P = bronchiole, Q = trachea, R = bronchus, S = diaphragm).
+[10|-|#2d3748] (i) Give the names of structures P, Q, and R. (3 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • P: Bronchiole
+[10|-|#2d3748] • Q: Trachea (windpipe)
+[10|-|#2d3748] • R: Bronchus (plural: bronchi)
+[9|B|#276749] [ Allocation: 3 marks ]
+[10|-|#2d3748] (ii) Explain the role of structure S (diaphragm) when a person breathes out. (3 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. The diaphragm relaxes and moves upwards, returning to a domed shape.
+[10|-|#2d3748] 2. This decreases the volume of the chest cavity (thoracic cavity).
+[10|-|#2d3748] 3. Pressure inside the chest cavity increases above atmospheric pressure, forcing air out of the lungs.
+[9|B|#276749] [ Allocation: 3 marks ]
+[10|-|#2d3748] (b) Peak flow testing for asthma management:
+[10|-|#2d3748] (i) Suggest the unit used to measure peak flow. (1 mark)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • cm³ per s, cm³ per min, dm³ per min, or litres per minute (L/min).
+[9|B|#276749] [ Allocation: 1 mark ]
+[10|-|#2d3748] (ii) Explain why setting the meter to zero, keeping fingers off the slider, and holding it horizontal are necessary.
+[10|-|#2d3748] (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Meter on zero: Ensures an accurate/true starting baseline so reading is not artificially elevated.
+[10|-|#2d3748] 2. Fingers off slider: Prevents friction/obstruction so the slider moves freely.
+[10|-|#2d3748] 3. Horizontal position: Eliminates gravity effects that could restrict slider movement.
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (iii) Explain why repeating the procedure three times is necessary. (2 marks)
+[8|-|#718096] Page 2
+
+===== PAGE 3 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Improves reliability of the measurements.
+[10|-|#2d3748] 2. Allows detection and exclusion of anomalous readings, enabling calculation of an accurate average.
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (c) Suggest how bronchodilator drugs improve peak flow in asthma patients. (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Bronchodilators cause the smooth muscles in the airway walls to relax, widening/dilating the bronchioles and
+[10|-|#2d3748] bronchi, which reduces resistance to airflow.
+[9|B|#276749] [ Allocation: 2 marks ]
+[11|B|#1a365d] Question 3: Breathing System Structure & Ventilation Mechanics
+[10|-|#2d3748] 3(a)(i) Name structures A (Trachea), B (Bronchus), and C (Bronchioles). (3 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • A: Trachea
+[10|-|#2d3748] • B: Bronchus
+[10|-|#2d3748] • C: Bronchioles
+[9|B|#276749] [ Allocation: 3 marks ]
+[10|-|#2d3748] (a)(ii) Suggest why the lung structure is referred to as a 'tree'. (1 mark)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Because the trachea divides into smaller branches (bronchi and bronchioles) resembling a tree branching out.
+[9|B|#276749] [ Allocation: 1 mark ]
+[10|-|#2d3748] (b) Describe how ventilation of the lungs occurs when a person breathes in. (4 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Diaphragm: Contracts and flattens (moves downwards).
+[10|-|#2d3748] 2. Intercostal muscles: External intercostal muscles contract, pulling the ribcage upwards and outwards.
+[10|-|#2d3748] 3. Volume: Volume of the thoracic cavity increases.
+[10|-|#2d3748] 4. Pressure & Airflow: Pressure inside thorax decreases below atmospheric pressure, drawing air into the lungs.
+[9|B|#276749] [ Allocation: 4 marks ]
+[10|-|#2d3748] (c)(i) Suggest why governments banned indoor public smoking. (3 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Protects non-smokers from passive smoking (second-hand smoke).
+[10|-|#2d3748] 2. Reduces exposure to carcinogens (reducing cancer risk) and carbon monoxide.
+[10|-|#2d3748] 3. Prevents respiratory illnesses (asthma, bronchitis, COPD) and heart disease (CVD).
+[9|B|#276749] [ Allocation: 3 marks ]
+[8|-|#718096] Page 3
+
+===== PAGE 4 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[10|-|#2d3748] (c)(ii) Suggest why children are particularly at risk from second-hand smoke. (1 mark)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Children's lungs and immune systems are smaller and still developing, making them more vulnerable to cellular
+[10|-|#2d3748] damage.
+[9|B|#276749] [ Allocation: 1 mark ]
+[11|B|#1a365d] Question 4: Adaptations of Gas Exchange Surfaces in Lungs & Leaves
+[10|-|#2d3748] (a) Explain, with reference to features shown in the diagram, how lung tissue enables efficient gas exchange. (4
+[10|-|#2d3748] marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Large Surface Area: Millions of alveoli provide a massive surface area for diffusion.
+[10|-|#2d3748] 2. Thin Diffusion Pathway: Alveolar wall and capillary wall are each only one cell thick, providing a short diffusion
+[10|-|#2d3748] distance.
+[10|-|#2d3748] 3. Concentration Gradient: Dense capillary network with continuous blood flow maintains a steep concentration
+[10|-|#2d3748] gradient for oxygen and CO2.
+[10|-|#2d3748] 4. Moisture: Moist alveolar lining allows gases to dissolve before diffusing.
+[9|B|#276749] [ Allocation: 4 marks ]
+[10|-|#2d3748] (b) Explain how the structure of a leaf is adapted for efficient gas exchange. (4 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Large Surface Area: Broad flat leaf shape maximizes exposure for gas absorption.
+[10|-|#2d3748] 2. Thin Structure: Short diffusion distance from atmosphere to inner cells.
+[10|-|#2d3748] 3. Stomata: Pores on lower epidermis allow CO2 and O2 to diffuse freely in and out.
+[10|-|#2d3748] 4. Spongy Mesophyll: Loose arrangement with air spaces increases internal surface area and permits rapid gas
+[10|-|#2d3748] movement.
+[9|B|#276749] [ Allocation: 4 marks ]
+[11|B|#1a365d] Question 5: Pneumoconiosis Disease & Dust Particle Mortality Data
+[10|-|#2d3748] (a) State what is meant by the term tissue. (1 mark)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • A group of similar, specialized cells working together to perform a specific function.
+[9|B|#276749] [ Allocation: 1 mark ]
+[10|-|#2d3748] (b) Suggest why pneumoconiosis reduces the ability of a person to exercise. (5 marks)
+[8|-|#718096] Page 4
+
+===== PAGE 5 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Coal dust particles cause fibrous tissue growth around alveoli, thickening alveolar walls and reducing total
+[10|-|#2d3748] surface area.
+[10|-|#2d3748] 2. Increases diffusion distance, reducing the rate of oxygen diffusion into blood capillaries.
+[10|-|#2d3748] 3. Less oxygen is transported to working skeletal muscles, reducing the rate of aerobic respiration.
+[10|-|#2d3748] 4. Muscles are forced into anaerobic respiration, accumulating lactic acid and creating an oxygen debt.
+[10|-|#2d3748] 5. Less ATP/energy is generated for muscle contraction, causing fatigue during exercise.
+[9|B|#276749] [ Allocation: 5 marks ]
+[10|-|#2d3748] (c)(i) Calculate deaths in UK (2013) caused by dust particles other than asbestos, coal, or silica (Total deaths =
+[10|-|#2d3748] 260,000). (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Named dust deaths from graph: Asbestos (25,000) + Coal (24,000) + Silica (46,000) = 95,000 deaths.
+[10|-|#2d3748] • Calculation: 260,000 − 95,000 = 165,000 deaths.
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (c)(ii) Give two conclusions that can be made from the graph data. (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Silica dust causes the highest number of deaths among the named dust types (46,000).
+[10|-|#2d3748] 2. Asbestos and coal dust cause a similar number of deaths (25,000 and 24,000 respectively).
+[10|-|#2d3748] 3. Unnamed/other dust particles cause the majority of total deaths (165,000 out of 260,000).
+[9|B|#276749] [ Allocation: 2 marks ]
+[11|B|#1a365d] Question 6: Effect of Exercise on Breathing Rate (Graph & Data)
+[10|-|#2d3748] Data Table: Breathing rate (breaths/min) for Persons P and Q over 30 minutes (exercise 0-20 min, recovery
+[10|-|#2d3748] 20-30 min).
+[10|-|#2d3748] (a)(i) Plot a line graph of the results for person P and person Q. (6 marks)
+[8|-|#718096] Page 5
+
+===== PAGE 6 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[IMG assets/quiz-img/bio-ch3-p6-i0.png 484x290 @y=75]
+[8|-|#718096] Figure 6.1: Plotted line graph showing breathing rate changes during 20 minutes of exercise and 10 minutes of recovery.
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|B|#2d3748] Mark Scheme Criteria for Graph Plotting (6 marks):
+[10|-|#2d3748] • S (Scale): Linear scales, filling over 50% of grid space.
+[10|-|#2d3748] • L (Lines): Straight lines joining plotted points accurately with ruler.
+[10|-|#2d3748] • A1 (Axes orientation): Time on x-axis (0-30 min), Breathing rate on y-axis.
+[10|-|#2d3748] • A2 (Axis Labels): 'Time in minutes' and 'Breathing rate in breaths per minute'.
+[10|-|#2d3748] • P (Plotting): All 14 data points plotted accurately within 1 small square.
+[10|-|#2d3748] • K (Key/Label): Clear differentiation between Person P and Person Q.
+[9|B|#276749] [ Allocation: 6 marks ]
+[10|-|#2d3748] (a)(ii) Explain the change in breathing rate during exercise. (3 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Breathing rate increases during exercise.
+[10|-|#2d3748] 2. Provides additional oxygen for increased rate of aerobic respiration in active muscle cells.
+[10|-|#2d3748] 3. Removes excess carbon dioxide produced by respiration to maintain blood pH.
+[9|B|#276749] [ Allocation: 3 marks ]
+[10|-|#2d3748] (a)(iii) Explain why breathing rates remain high for five minutes after exercise ends. (2 marks)
+[8|-|#718096] Page 6
+
+===== PAGE 7 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Extra oxygen is required to pay off the oxygen debt (EPOC).
+[10|-|#2d3748] 2. Oxygen breaks down lactic acid produced during anaerobic respiration in muscles into carbon dioxide and water.
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (b) Comment on the validity of concluding that Person P is much fitter than Person Q. (4 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Evidence supporting P is fitter: Person P has a lower resting breathing rate (12 vs 15 bpm) and recovers faster
+[10|-|#2d3748] after exercise.
+[10|-|#2d3748] • Evidence against: Both persons return to baseline breathing rate by 30 minutes; P's breathing rate rose more
+[10|-|#2d3748] sharply during exercise.
+[10|-|#2d3748] • Limitations of study: Only one test per person (no repeats); no data on age, sex, body mass, or lung volume;
+[10|-|#2d3748] exercise intensity was not standardized.
+[9|B|#276749] [ Allocation: 4 marks ]
+[11|B|#1a365d] Question 7: Alveolar Surface Area Cubes Model
+[10|-|#2d3748] (a)(i) Complete the table for small cubes (side length 1cm, same total volume of 8000 cm³). (2 marks)
+[9|B|#ffffff] Side length
+[9|B|#ffffff] Volume of 1 cube
+[9|B|#ffffff] SA of 1 cube (cm²)
+[9|B|#ffffff] Total SA (cm²)
+[9|B|#ffffff] Total volume (cm³)
+[9|B|#ffffff] (cm)
+[9|B|#ffffff] (cm³)
+[8|-|#2d3748] 20
+[8|-|#2d3748] 2400
+[8|-|#2d3748] 2400
+[8|-|#2d3748] 8000
+[8|-|#2d3748] 8000
+[8|-|#2d3748] 1
+[8|B|#2d3748] 6
+[8|B|#2d3748] 48 000
+[8|-|#2d3748] 1
+[8|-|#2d3748] 8000
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • SA of 1 small cube: 6 × (1 × 1) = 6 cm²
+[10|-|#2d3748] • Total SA (8000 cubes): 8000 × 6 = 48,000 cm²
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (a)(ii) Calculate the ratio of total SA of small cubes to SA of large cube. (1 mark)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Calculation: 48,000 : 2,400 = 20 : 1
+[9|B|#276749] [ Allocation: 1 mark ]
+[10|-|#2d3748] (b) Evaluate the student's model as a representation of lungs. (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Strength: Demonstrates that dividing a large volume into many smaller units greatly increases total surface area
+[10|-|#2d3748] to volume ratio.
+[10|-|#2d3748] • Limitation: Alveoli are spherical/round (not cubic), alveoli walls touch each other (not all surfaces exposed), and
+[10|-|#2d3748] the model lacks blood capillaries and airways.
+[9|B|#276749] [ Allocation: 2 marks ]
+[8|-|#718096] Page 7
+
+===== PAGE 8 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[10|-|#2d3748] (c) Explain three other ways alveoli are adapted to maximize gas exchange. (3 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Thin alveolar walls: Single layer of flattened epithelial cells provides a short diffusion pathway.
+[10|-|#2d3748] 2. Moist lining: Allows oxygen to dissolve before diffusing across cell membranes.
+[10|-|#2d3748] 3. Dense capillary network: Maintains continuous blood flow and a steep concentration gradient.
+[9|B|#276749] [ Allocation: 3 marks ]
+[11|B|#1a365d] Question 8: Respiration Equation & Locust Respirometer Investigation
+[10|-|#2d3748] (a) Which of these is the balanced chemical symbol equation for aerobic respiration? (1 mark)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • D: CIHIIOI + 6OI III 6COI + 6HIO
+[9|B|#276749] [ Allocation: 1 mark ]
+[10|-|#2d3748] (b)(i) Explain why the coloured water drop moves during the investigation. (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. The locust consumes OI during aerobic respiration, decreasing internal gas volume.
+[10|-|#2d3748] 2. The COI produced by the locust is absorbed by the chemical (KOH / filter paper), reducing gas pressure in the
+[10|-|#2d3748] flask and drawing the coloured water drop left towards the locust.
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (b)(ii) Explain three other variables that the student needs to control. (6 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Mass/size of locust: Larger locusts have more cells and higher respiration rates.
+[10|-|#2d3748] 2. Temperature: Temperature affects respiratory enzyme activity.
+[10|-|#2d3748] 3. Volume/concentration of KOH solution: Ensures consistent rate of COI absorption.
+[10|-|#2d3748] 4. Time duration: Ensures respiration rates are measured over identical time intervals.
+[9|B|#276749] [ Allocation: 6 marks ]
+[10|-|#2d3748] (c)(i) Complete table by calculating mean distance for females (Trials: 5.4, 5.2, 5.2 mm). (1 mark)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Calculation: (5.4 + 5.2 + 5.2) / 3 = 15.8 / 3 = 5.27 mm (or 5.3 mm)
+[9|B|#276749] [ Allocation: 1 mark ]
+[10|-|#2d3748] (c)(ii) Comment on the reliability of the data in the table. (3 marks)
+[8|-|#718096] Page 8
+
+===== PAGE 9 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Small sample size (only 3 trials per sex), so reliability is low.
+[10|-|#2d3748] 2. Trial 3 for males (2.0 mm) is an anomaly compared to trials 1 (5.0) and 2 (4.9).
+[10|-|#2d3748] 3. Repeating with more locusts would increase reliability.
+[9|B|#276749] [ Allocation: 3 marks ]
+[11|B|#1a365d] Question 9: Richard Doll Cancer Death Data & Smoking Effects
+[10|-|#2d3748] (a)(i) Plot a bar chart showing deaths from lung cancer and other cancers for each group. (5 marks)
+[IMG assets/quiz-img/bio-ch3-p9-i0.png 484x266 @y=220]
+[8|-|#718096] Figure 9.1: Bar chart displaying lung cancer vs. other cancer deaths across non-smokers, light, medium, and heavy smokers.
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|B|#2d3748] Mark Scheme Criteria for Bar Chart (5 marks):
+[10|-|#2d3748] • Linear y-axis scale filling >50% of grid.
+[10|-|#2d3748] • Correctly labelled y-axis ('Number of deaths').
+[10|-|#2d3748] • Accurately plotted bars for both cancer categories.
+[10|-|#2d3748] • Clear key/legend distinguishing lung cancer from other cancers.
+[10|-|#2d3748] • Correctly labelled x-axis groups (Non-smokers, Light, Medium, Heavy).
+[9|B|#276749] [ Allocation: 5 marks ]
+[10|-|#2d3748] (a)(ii) Calculate the difference in percentage of all deaths caused by lung cancer in heavy smokers vs. light
+[10|-|#2d3748] smokers. (3 marks)
+[8|-|#718096] Page 9
+
+===== PAGE 10 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Heavy smokers: (13 / 157) × 100 = 8.28%
+[10|-|#2d3748] • Light smokers: (12 / 345) × 100 = 3.48%
+[10|-|#2d3748] • Difference: 8.28% − 3.48% = 4.8%
+[9|B|#276749] [ Allocation: 3 marks ]
+[10|-|#2d3748] (b) Suggest why age may affect the likelihood of dying from lung cancer. (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Older individuals have had a longer duration of smoking exposure.
+[10|-|#2d3748] 2. Cells accumulate more DNA mutations over time, increasing cancer risk alongside a weakened immune system.
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (c) Explain one effect, other than lung cancer, that smoking has on health. (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Coronary Heart Disease (CHD): Nicotine and toxins cause damage and fatty deposit accumulation in coronary
+[10|-|#2d3748] arteries, narrowing them and increasing heart attack risk.
+[10|-|#2d3748] • Alternative: Emphysema: Damage to alveolar walls reduces surface area for gas exchange.
+[9|B|#276749] [ Allocation: 2 marks ]
+[11|B|#1a365d] Question 10: Inhaled vs. Exhaled Air Limewater Experiment
+[10|-|#2d3748] (a)(i) Explain which flask exhaled air passes through. (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Exhaled air passes through Flask B.
+[10|-|#2d3748] 2. The tube connected to the mouthpiece extends deep into the limewater in Flask B, so exhaling bubbles air
+[10|-|#2d3748] directly through the solution.
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (a)(ii) Explain the changes that will happen in the limewater in Flask A and Flask B. (2 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Limewater in Flask B turns cloudy/milky rapidly because exhaled air contains a higher concentration of COI
+[10|-|#2d3748] from aerobic respiration.
+[10|-|#2d3748] 2. Limewater in Flask A stays relatively clear because inhaled atmospheric air contains much lower COI
+[10|-|#2d3748] concentration.
+[9|B|#276749] [ Allocation: 2 marks ]
+[10|-|#2d3748] (a)(iii) Suggest an alternative substance that could be used instead of limewater. (1 mark)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] • Hydrogen-carbonate indicator (or sodium bicarbonate solution).
+[9|B|#276749] [ Allocation: 1 mark ]
+[8|-|#718096] Page 10
+
+===== PAGE 11 =====
+[8|B|#718096] CHAPTER 3: BREATHING & GAS EXCHANGE — PRACTICE PAPER & ANSWER KEY
+[10|-|#2d3748] (b) Describe the role of the diaphragm and intercostal muscles in inhalation. (4 marks)
+[9|B|#3182ce] MARK SCHEME SOLUTION & DESIGNATED ANSWER:
+[10|-|#2d3748] 1. Diaphragm: Contracts and flattens, moving downwards.
+[10|-|#2d3748] 2. External intercostal muscles: Contract, lifting the ribcage upwards and outwards.
+[10|-|#2d3748] 3. Volume & Pressure: Thoracic volume increases, causing pressure inside lungs to drop below atmospheric
+[10|-|#2d3748] pressure.
+[10|-|#2d3748] 4. Air is drawn down the pressure gradient into the lungs.
+[9|B|#276749] [ Allocation: 4 marks ]
+[8|-|#718096] Page 11

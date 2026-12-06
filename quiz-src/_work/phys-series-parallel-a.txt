@@ -1,0 +1,41 @@
+# PDF Series and Parallel Calculations_completed.pdf  (2 pages)
+
+===== PAGE 1 =====
+[11|-|#000000] SERIES CALCULATION
+[12|-|#242021] The diagram shows an electric circuit
+[IMG assets/quiz-img/None 204x122 @y=81]
+[12|-|#242021] When the thermistor is in hot water, its resistance is 490 Ω.
+[12|-|#242021] Show that the resistance of the fixed resistor is about 400 Ω.
+[12|-|#242021] (5)
+[10|-|#0d268c] Total resistance R = V/I = 6.0 / 0.0068 = 882 ohm. Fixed resistor = 882 - 490 = 392 ohm,
+[10|-|#0d268c] which is about 400 ohm.
+[12|-|#242021] PARALLEL CIRCUITS
+[11|-|#000000] The diagram shows an electric circuit with two resistors, R and S
+[IMG assets/quiz-img/None 184x123 @y=479]
+[11|-|#000000] (a)  R has a resistance of 15 ohms. Calculate the potential difference across R
+[11|-|#000000] (2)
+[10|-|#0d268c] (a) Current in S = 0.60 - 0.40 = 0.20 A. V across R = 0.40 x 15 = 6.0 V;
+[10|-|#0d268c] parallel branches have the same p.d., so V across the cell = 6.0 V.
+[11|-|#000000] (2)
+[11|-|#000000] (b) Calculate the resistance of resistor S.
+[10|-|#0d268c] (b) R = V/I = 6.0 / 0.20 = 30 ohm.
+
+===== PAGE 2 =====
+[11|-|#000000] MATHEMATICAL AND THEORETICAL
+[12|-|#242021] Diagram 1 shows a light-emitting diode (LED) and a resistor in series with a cell and
+[12|-|#242021] an ammeter.
+[IMG assets/quiz-img/None 159x116 @y=96]
+[12|-|#242021] (a) The voltage across the LED is 0.63V.
+[12|-|#242021] Calculate the current in the circuit.
+[12|-|#242021] Give your answer in milliamps.
+[12|B|#a8a9ad] (4)
+[10|-|#0d268c] Voltage across resistor = 1.5 - 0.63 = 0.87 V.
+[10|-|#0d268c] I = V/R = 0.87/95 = 0.00916 A = 9.2 mA.
+[12|-|#242021] (b) Diagram 2 shows a second LED and an extra resistor connected in parallel with the cell.
+[IMG assets/quiz-img/None 164x148 @y=284]
+[12|-|#242021] The resistor and the LED are the same as the components used in diagram 1.
+[12|-|#242021] The two resistors are identical and the two LEDs are identical.
+[12|-|#242021] Explain how the ammeter reading will change.
+[12|B|#a8a9ad] (4)
+[10|-|#0d268c] (b) Each branch still has 1.5 V, so each carries the same current as before. The currents
+[10|-|#0d268c] add at the ammeter, so the reading doubles (about 18 mA).

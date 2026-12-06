@@ -1,0 +1,1711 @@
+{
+  "id": "bio-ch3",
+  "subject": "biology",
+  "title": "Chapter 3 · Breathing & Gas Exchange",
+  "files": [
+    "subjects/biology/blank-worksheets/chapter-3-breathing-and-gas-exchange-practice-paper-and-ms.pdf",
+    "subjects/biology/solved-worksheets/chapter-3-breathing-and-gas-exchange-answer-key.pdf"
+  ],
+  "source": "subjects/biology/solved-worksheets/chapter-3-breathing-and-gas-exchange-answer-key.pdf",
+  "groups": [
+    {
+      "id": "1",
+      "title": "Question 1",
+      "context": "The diagram shows some ciliated cells and goblet cells lining the wall of the bronchioles in the lungs. The small hairs on the surface of the ciliated cells are called cilia. The goblet cells produce mucus. This mucus is moved by the cilia.",
+      "declaredMarks": 10,
+      "parts": [
+        {
+          "id": "1a",
+          "ref": "(a)",
+          "prompt": "Suggest how ciliated cells and goblet cells protect the lungs from infection.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "goblet cells / mucus traps pathogens",
+                "alts": [
+                  "mucus traps bacteria",
+                  "mucus traps pathogens",
+                  "mucus traps microorganisms",
+                  "goblet cells produce mucus",
+                  "traps dust and bacteria",
+                  "traps microbes"
+                ]
+              },
+              {
+                "label": "cilia sweep mucus out",
+                "alts": [
+                  "cilia move mucus",
+                  "cilia sweep mucus",
+                  "cilia beat",
+                  "sweep mucus upwards",
+                  "out of respiratory tract",
+                  "away from lungs"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Goblet cells: Produce mucus which traps bacteria, pathogens, and microorganisms, preventing them from entering deeper into the lungs. (1 mark)\n• Ciliated cells: Cilia beat synchronously to move/sweep mucus containing trapped pathogens upwards and out of the respiratory tract. (1 mark)"
+        },
+        {
+          "id": "1b",
+          "ref": "(b)",
+          "prompt": "Chemicals in cigarette smoke reduce the movement of the cilia. Suggest why people who smoke cigarettes often have to cough.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "clear excess mucus",
+                "alts": [
+                  "clear excess mucus",
+                  "remove mucus",
+                  "mucus builds up",
+                  "mucus accumulates",
+                  "cilia cannot sweep mucus",
+                  "clear airways"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Cilia cannot sweep mucus away, leading to mucus accumulation and blockage in the airways. Coughing is a reflex mechanism to manually clear the excess mucus. (1 mark)"
+        },
+        {
+          "id": "1c-i",
+          "ref": "(c)(i)",
+          "prompt": "A scientist investigates the effect of two brands of cigarette, brand A and brand B, on the movement of cilia using Paramecium (a single-celled organism with cilia). He places Paramecium in tobacco extract from brand A, brand B, and a control solution. Results (movement of Paramecium in arbitrary units): brand A = 9, brand B = 3, control = 11. Describe the effects of the solutions on the movement of the cilia.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "both reduce movement vs control",
+                "alts": [
+                  "both reduce movement",
+                  "both decrease movement",
+                  "reduce cilia movement compared to control",
+                  "slower than control",
+                  "less movement than control"
+                ]
+              },
+              {
+                "label": "brand B reduces more than brand A",
+                "alts": [
+                  "brand b reduces more",
+                  "brand b more than brand a",
+                  "brand b slower than brand a",
+                  "brand b lower than brand a"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Both tobacco extracts (brand A and brand B) reduce the movement of cilia compared to the control solution. (1 mark)\n2. Brand B reduces cilia movement significantly more than brand A. (1 mark)"
+        },
+        {
+          "id": "1c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "What should the scientist use as a control solution?",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "water / distilled water",
+                "alts": [
+                  "water",
+                  "distilled water",
+                  "pure water",
+                  "water without tobacco"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Water (distilled water with no tobacco extract added). (1 mark)"
+        },
+        {
+          "id": "1c-iii",
+          "ref": "(c)(iii)",
+          "prompt": "The scientist concludes that smoking reduces the movement of cilia in human lungs. Another scientist suggests this may not be a valid conclusion. Give four reasons why this conclusion may not be valid.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 4,
+            "points": [
+              {
+                "label": "Paramecium vs human cells",
+                "alts": [
+                  "paramecium not human",
+                  "single celled organism",
+                  "protozoan not lung",
+                  "different organism",
+                  "not human lung tissue"
+                ]
+              },
+              {
+                "label": "extract/solution vs inhaled smoke",
+                "alts": [
+                  "solution not smoke",
+                  "extract not smoke",
+                  "dissolved in water",
+                  "not inhaled smoke",
+                  "water soluble chemicals"
+                ]
+              },
+              {
+                "label": "small sample / no repeats",
+                "alts": [
+                  "only one paramecium",
+                  "no repeats",
+                  "small sample size",
+                  "not repeated"
+                ]
+              },
+              {
+                "label": "only 2 brands tested",
+                "alts": [
+                  "only 2 brands",
+                  "only two brands",
+                  "limited brands",
+                  "different brands vary"
+                ]
+              },
+              {
+                "label": "uncontrolled variables",
+                "alts": [
+                  "temperature not controlled",
+                  "concentration not controlled",
+                  "ph not controlled",
+                  "uncontrolled variables",
+                  "other variables not controlled"
+                ]
+              }
+            ]
+          },
+          "scheme": "Any 4 of (max 4 marks):\n1. Organism difference: Paramecium is a single-celled protozoan, not human lung tissue.\n2. Extract vs. Smoke: Water-soluble tobacco extract was used rather than actual inhaled smoke particles.\n3. Sample size / Repeats: Only one Paramecium was tested per solution with no reported repeats.\n4. Limited brands: Only 2 brands investigated; different tobaccos may vary in toxicity.\n5. Uncontrolled variables: Temperature, pH, light, and extract concentration were not strictly specified."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Question 2",
+      "context": "(a) The diagram shows part of the human thorax with structures P, Q, R and S (S is the muscular sheet at the base of the thorax).\n(b) Asthma is a disease that narrows the airways in the lungs. A peak flow test measures how fast you can blow air out of your lungs using a peak flow meter with a slider. Instructions:\nStep 1: Sit or stand still\nStep 2: Set the meter to zero, make sure your fingers are not touching the slider and that the meter is horizontal\nStep 3: Breathe in as deeply as you can, then breathe out as quickly and as hard as you can into the peak flow meter\nStep 4: Record the measurement when you have finished breathing out\nStep 5: Repeat the procedure three times",
+      "declaredMarks": 13,
+      "parts": [
+        {
+          "id": "2a-i",
+          "ref": "(a)(i)",
+          "prompt": "Give the names of structures P, Q and R.",
+          "marks": 3,
+          "type": "table",
+          "table": {
+            "headers": [
+              "Label",
+              "Structure name"
+            ],
+            "rows": [
+              [
+                "P (fine branching airway inside the lung)",
+                {
+                  "input": true,
+                  "answer": [
+                    "bronchiole",
+                    "bronchioles"
+                  ]
+                }
+              ],
+              [
+                "Q (windpipe / main airway from throat)",
+                {
+                  "input": true,
+                  "answer": [
+                    "trachea",
+                    "windpipe"
+                  ]
+                }
+              ],
+              [
+                "R (main branch from trachea into lung)",
+                {
+                  "input": true,
+                  "answer": [
+                    "bronchus",
+                    "bronchi"
+                  ]
+                }
+              ]
+            ]
+          },
+          "scheme": "• P: Bronchiole (1 mark)\n• Q: Trachea (windpipe) (1 mark)\n• R: Bronchus (plural: bronchi) (1 mark)"
+        },
+        {
+          "id": "2a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Explain the role of structure S when a person breathes out.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "diaphragm relaxes and moves up",
+                "alts": [
+                  "diaphragm relaxes",
+                  "moves upwards",
+                  "domed shape",
+                  "becomes dome shaped",
+                  "relaxes moves up"
+                ]
+              },
+              {
+                "label": "thorax volume decreases",
+                "alts": [
+                  "decreases volume",
+                  "volume decreases",
+                  "chest volume decreases",
+                  "thoracic volume decreases"
+                ]
+              },
+              {
+                "label": "pressure increases / air forced out",
+                "alts": [
+                  "pressure increases",
+                  "pressure above atmospheric",
+                  "forces air out",
+                  "pushes air out"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. The diaphragm relaxes and moves upwards, returning to a domed shape. (1 mark)\n2. This decreases the volume of the chest cavity (thoracic cavity). (1 mark)\n3. Pressure inside the chest cavity increases above atmospheric pressure, forcing air out of the lungs. (1 mark)"
+        },
+        {
+          "id": "2b-i",
+          "ref": "(b)(i)",
+          "prompt": "Suggest the unit that is used to measure peak flow.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "volume per unit time",
+                "alts": [
+                  "litres per minute",
+                  "liters per minute",
+                  "l/min",
+                  "dm3 per min",
+                  "dm3/min",
+                  "cm3 per s",
+                  "cm3/s",
+                  "cm3 per min",
+                  "ml per s"
+                ]
+              }
+            ]
+          },
+          "scheme": "• cm³ per s, cm³ per min, dm³ per min, or litres per minute (L/min). (1 mark)"
+        },
+        {
+          "id": "2b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Explain why the instructions in step 2 (setting meter to zero, fingers off slider, holding horizontal) are necessary.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              {
+                "label": "meter on zero for accurate baseline",
+                "alts": [
+                  "zero accurate reading",
+                  "starting baseline",
+                  "not artificially elevated",
+                  "true reading",
+                  "accurate measurement"
+                ]
+              },
+              {
+                "label": "fingers off slider to prevent friction/obstruction",
+                "alts": [
+                  "prevents friction",
+                  "slider moves freely",
+                  "not obstruct slider",
+                  "not stop slider",
+                  "does not block slider"
+                ]
+              },
+              {
+                "label": "horizontal eliminates gravity effect",
+                "alts": [
+                  "eliminates gravity",
+                  "gravity effect",
+                  "gravity not affect slider",
+                  "slider not slide down"
+                ]
+              }
+            ]
+          },
+          "scheme": "Any 2 of (max 2 marks):\n1. Meter on zero: Ensures an accurate/true starting baseline so reading is not artificially elevated.\n2. Fingers off slider: Prevents friction/obstruction so the slider moves freely.\n3. Horizontal position: Eliminates gravity effects that could restrict slider movement."
+        },
+        {
+          "id": "2b-iii",
+          "ref": "(b)(iii)",
+          "prompt": "Explain why the instructions in step 5 (repeating three times) are necessary.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "improves reliability",
+                "alts": [
+                  "improves reliability",
+                  "more reliable",
+                  "increase reliability",
+                  "reliable results"
+                ]
+              },
+              {
+                "label": "spot anomalies / calculate mean",
+                "alts": [
+                  "identify anomalies",
+                  "exclude anomalous readings",
+                  "calculate average",
+                  "calculate mean",
+                  "accurate average"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Improves reliability of the measurements. (1 mark)\n2. Allows detection and exclusion of anomalous readings, enabling calculation of an accurate average. (1 mark)"
+        },
+        {
+          "id": "2c",
+          "ref": "(c)",
+          "prompt": "Bronchodilators are drugs that reduce the symptoms of asthma. Suggest how bronchodilators might improve the peak flow of a person with asthma.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "smooth muscles relax / airways widen",
+                "alts": [
+                  "muscles relax",
+                  "smooth muscles relax",
+                  "widen airways",
+                  "dilate bronchioles",
+                  "dilate bronchi",
+                  "open airways"
+                ]
+              },
+              {
+                "label": "less resistance / more airflow",
+                "alts": [
+                  "reduces resistance",
+                  "less resistance to airflow",
+                  "more air flows",
+                  "air leaves faster",
+                  "easier airflow"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Bronchodilators cause the smooth muscles in the airway walls to relax, widening/dilating the bronchioles and bronchi (1 mark), which reduces resistance to airflow (1 mark)."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Question 3",
+      "context": "The diagram shows part of the human breathing system with structures A, B and C.",
+      "declaredMarks": 12,
+      "parts": [
+        {
+          "id": "3a-i",
+          "ref": "(a)(i)",
+          "prompt": "Name the structures labelled A, B, and C.",
+          "marks": 3,
+          "type": "table",
+          "table": {
+            "headers": [
+              "Label",
+              "Structure name"
+            ],
+            "rows": [
+              [
+                "A (main tube with cartilage rings)",
+                {
+                  "input": true,
+                  "answer": [
+                    "trachea",
+                    "windpipe"
+                  ]
+                }
+              ],
+              [
+                "B (one of the two main branches into a lung)",
+                {
+                  "input": true,
+                  "answer": [
+                    "bronchus",
+                    "bronchi"
+                  ]
+                }
+              ],
+              [
+                "C (smaller branching tubes inside the lung)",
+                {
+                  "input": true,
+                  "answer": [
+                    "bronchioles",
+                    "bronchiole"
+                  ]
+                }
+              ]
+            ]
+          },
+          "scheme": "• A: Trachea (1 mark)\n• B: Bronchus (1 mark)\n• C: Bronchioles (1 mark)"
+        },
+        {
+          "id": "3a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Suggest why the lung structure is sometimes referred to as a tree.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "branches into smaller tubes",
+                "alts": [
+                  "divides into smaller branches",
+                  "branches out",
+                  "branching structure",
+                  "branches into bronchi and bronchioles"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Because the trachea divides into smaller branches (bronchi and bronchioles) resembling a tree branching out. (1 mark)"
+        },
+        {
+          "id": "3b",
+          "ref": "(b)",
+          "prompt": "Describe how ventilation of the lungs occurs when a person breathes in.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "diaphragm contracts and flattens",
+                "alts": [
+                  "diaphragm contracts",
+                  "diaphragm flattens",
+                  "diaphragm moves down"
+                ]
+              },
+              {
+                "label": "external intercostal muscles contract / ribs up and out",
+                "alts": [
+                  "external intercostal muscles contract",
+                  "intercostal muscles contract",
+                  "ribcage upwards and outwards",
+                  "ribs up and out"
+                ]
+              },
+              {
+                "label": "thorax volume increases",
+                "alts": [
+                  "volume increases",
+                  "thoracic volume increases",
+                  "chest volume increases"
+                ]
+              },
+              {
+                "label": "pressure decreases / air drawn in",
+                "alts": [
+                  "pressure decreases",
+                  "pressure drops below atmospheric",
+                  "air drawn into lungs",
+                  "air enters lungs"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Diaphragm: Contracts and flattens (moves downwards). (1 mark)\n2. Intercostal muscles: External intercostal muscles contract, pulling the ribcage upwards and outwards. (1 mark)\n3. Volume: Volume of the thoracic cavity increases. (1 mark)\n4. Pressure & Airflow: Pressure inside thorax decreases below atmospheric pressure, drawing air into the lungs. (1 mark)"
+        },
+        {
+          "id": "3c-i",
+          "ref": "(c)(i)",
+          "prompt": "Smoking cigarettes inside public buildings has been banned in many countries. Suggest why governments have banned smoking cigarettes inside public buildings.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "protects from passive smoking",
+                "alts": [
+                  "passive smoking",
+                  "second hand smoke",
+                  "protects non smokers",
+                  "protects others"
+                ]
+              },
+              {
+                "label": "reduces carcinogens / carbon monoxide",
+                "alts": [
+                  "reduces carcinogens",
+                  "reduces cancer",
+                  "lung cancer",
+                  "carbon monoxide",
+                  "toxic chemicals"
+                ]
+              },
+              {
+                "label": "prevents respiratory/heart disease",
+                "alts": [
+                  "respiratory disease",
+                  "asthma",
+                  "bronchitis",
+                  "copd",
+                  "heart disease",
+                  "cvd"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Protects non-smokers from passive smoking (second-hand smoke). (1 mark)\n2. Reduces exposure to carcinogens (reducing cancer risk) and carbon monoxide. (1 mark)\n3. Prevents respiratory illnesses (asthma, bronchitis, COPD) and heart disease (CVD). (1 mark)"
+        },
+        {
+          "id": "3c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Suggest why children are particularly at risk from breathing in smoke from other people’s cigarettes.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "lungs/immune system still developing",
+                "alts": [
+                  "lungs still developing",
+                  "immune system developing",
+                  "smaller lungs",
+                  "more vulnerable to damage"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Children's lungs and immune systems are smaller and still developing, making them more vulnerable to cellular damage. (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Question 4",
+      "context": "Human lungs and plant leaves both contain gas exchange surfaces. These gas exchange surfaces have a number of features in common.",
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "4a",
+          "ref": "(a)",
+          "prompt": "Explain, with reference to features shown in the diagram of human lung tissue, how lung tissue enables efficient gas exchange.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "large surface area (many alveoli)",
+                "alts": [
+                  "large surface area",
+                  "millions of alveoli",
+                  "many alveoli"
+                ]
+              },
+              {
+                "label": "thin wall / short diffusion distance",
+                "alts": [
+                  "one cell thick",
+                  "thin wall",
+                  "short diffusion distance",
+                  "short diffusion pathway"
+                ]
+              },
+              {
+                "label": "good blood supply / concentration gradient",
+                "alts": [
+                  "capillary network",
+                  "continuous blood flow",
+                  "steep concentration gradient",
+                  "maintains concentration gradient"
+                ]
+              },
+              {
+                "label": "moist lining",
+                "alts": [
+                  "moist lining",
+                  "moist surface",
+                  "gases dissolve"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Large Surface Area: Millions of alveoli provide a massive surface area for diffusion. (1 mark)\n2. Thin Diffusion Pathway: Alveolar wall and capillary wall are each only one cell thick, providing a short diffusion distance. (1 mark)\n3. Concentration Gradient: Dense capillary network with continuous blood flow maintains a steep concentration gradient for oxygen and CO2. (1 mark)\n4. Moisture: Moist alveolar lining allows gases to dissolve before diffusing. (1 mark)"
+        },
+        {
+          "id": "4b",
+          "ref": "(b)",
+          "prompt": "Explain how the structure of a leaf is adapted for efficient gas exchange.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "large surface area (broad/flat)",
+                "alts": [
+                  "large surface area",
+                  "broad flat shape",
+                  "broad leaf"
+                ]
+              },
+              {
+                "label": "thin (short diffusion distance)",
+                "alts": [
+                  "thin",
+                  "short diffusion distance",
+                  "short diffusion pathway"
+                ]
+              },
+              {
+                "label": "stomata allow gas diffusion",
+                "alts": [
+                  "stomata",
+                  "pores on lower epidermis",
+                  "gases diffuse through stomata"
+                ]
+              },
+              {
+                "label": "spongy mesophyll / air spaces",
+                "alts": [
+                  "spongy mesophyll",
+                  "air spaces",
+                  "internal surface area"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Large Surface Area: Broad flat leaf shape maximizes exposure for gas absorption. (1 mark)\n2. Thin Structure: Short diffusion distance from atmosphere to inner cells. (1 mark)\n3. Stomata: Pores on lower epidermis allow CO2 and O2 to diffuse freely in and out. (1 mark)\n4. Spongy Mesophyll: Loose arrangement with air spaces increases internal surface area and permits rapid gas movement. (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Question 5",
+      "context": "Pneumoconiosis is a lung disease caused by breathing in coal dust particles. Coal dust particles collect in the alveoli and cannot be removed. Cells grow around these coal dust particles, forming tissue that traps the particles.\n(c) In the UK, in 2013, breathing in dust particles resulted in diseases that caused 260 000 deaths. The graph shows the number of these deaths caused by breathing in dust particles of asbestos (25 000), coal (24 000), and silica (46 000).",
+      "declaredMarks": 10,
+      "parts": [
+        {
+          "id": "5a",
+          "ref": "(a)",
+          "prompt": "State what is meant by the term tissue.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "group of similar cells with specific function",
+                "alts": [
+                  "group of similar cells",
+                  "cells working together",
+                  "specific function",
+                  "specialized cells same function"
+                ]
+              }
+            ]
+          },
+          "scheme": "• A group of similar, specialized cells working together to perform a specific function. (1 mark)"
+        },
+        {
+          "id": "5b",
+          "ref": "(b)",
+          "prompt": "Suggest why pneumoconiosis reduces the ability of a person to exercise.",
+          "marks": 5,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "thickened alveoli / reduced surface area",
+                "alts": [
+                  "thickened alveolar walls",
+                  "fibrous tissue",
+                  "reduced surface area",
+                  "smaller surface area"
+                ]
+              },
+              {
+                "label": "longer diffusion distance / less O2 diffusion",
+                "alts": [
+                  "increases diffusion distance",
+                  "longer diffusion distance",
+                  "less oxygen diffusion",
+                  "slower diffusion"
+                ]
+              },
+              {
+                "label": "less O2 to muscles / less aerobic respiration",
+                "alts": [
+                  "less oxygen to muscles",
+                  "reduced aerobic respiration",
+                  "less aerobic respiration"
+                ]
+              },
+              {
+                "label": "anaerobic respiration / lactic acid",
+                "alts": [
+                  "anaerobic respiration",
+                  "lactic acid",
+                  "oxygen debt"
+                ]
+              },
+              {
+                "label": "less ATP / energy / fatigue",
+                "alts": [
+                  "less atp",
+                  "less energy",
+                  "muscle contraction",
+                  "fatigue"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Coal dust particles cause fibrous tissue growth around alveoli, thickening alveolar walls and reducing total surface area. (1 mark)\n2. Increases diffusion distance, reducing the rate of oxygen diffusion into blood capillaries. (1 mark)\n3. Less oxygen is transported to working skeletal muscles, reducing the rate of aerobic respiration. (1 mark)\n4. Muscles are forced into anaerobic respiration, accumulating lactic acid and creating an oxygen debt. (1 mark)\n5. Less ATP/energy is generated for muscle contraction, causing fatigue during exercise. (1 mark)"
+        },
+        {
+          "id": "5c-i",
+          "ref": "(c)(i)",
+          "prompt": "Calculate the number of deaths in the UK, in 2013, caused by breathing in dust particles other than asbestos, coal or silica.",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 165000,
+            "tol": 0,
+            "working": [
+              {
+                "label": "sum of named dusts = 95000",
+                "alts": [
+                  "95000",
+                  "95 000",
+                  "25000 + 24000 + 46000"
+                ]
+              },
+              {
+                "label": "subtract from 260000",
+                "alts": [
+                  "260000 - 95000",
+                  "260 000 - 95 000"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Named dust deaths from graph: Asbestos (25,000) + Coal (24,000) + Silica (46,000) = 95,000 deaths. (1 mark)\n• Calculation: 260,000 − 95,000 = 165,000 deaths. (1 mark)"
+        },
+        {
+          "id": "5c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Give two conclusions that can be made from the data in the graph.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              {
+                "label": "silica causes highest deaths among named",
+                "alts": [
+                  "silica causes highest",
+                  "silica most deaths",
+                  "silica highest number"
+                ]
+              },
+              {
+                "label": "asbestos and coal similar deaths",
+                "alts": [
+                  "asbestos and coal similar",
+                  "asbestos and coal almost same",
+                  "coal lowest"
+                ]
+              },
+              {
+                "label": "other/unnamed dust causes majority",
+                "alts": [
+                  "other dust causes majority",
+                  "other particles cause most",
+                  "majority from other dust"
+                ]
+              }
+            ]
+          },
+          "scheme": "Any 2 of (max 2 marks):\n1. Silica dust causes the highest number of deaths among the named dust types (46,000).\n2. Asbestos and coal dust cause a similar number of deaths (25,000 and 24,000 respectively).\n3. Unnamed/other dust particles cause the majority of total deaths (165,000 out of 260,000)."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Question 6",
+      "context": "A scientist investigates the effect of exercise on breathing rate. She measures the breathing rate in breaths per minute of two people, P and Q, every 5 minutes for 30 minutes (exercise 0–20 min, recovery 20–30 min).\n\nResults:\nTime (min) | Person P (breaths/min) | Person Q (breaths/min)\n0 | 12 | 15\n5 | 20 | 24\n10 | 22 | 24\n15 | 25 | 23\n20 | 24 | 20\n25 | 16 | 19\n30 | 12 | 15",
+      "declaredMarks": 15,
+      "parts": [
+        {
+          "id": "6a-i",
+          "ref": "(a)(i)",
+          "prompt": "Plot a line graph of the results for person P and person Q. Use a ruler to join your points with straight lines.",
+          "marks": 6,
+          "type": "draw",
+          "answer": {
+            "points": [
+              {
+                "label": "S (Scale): Linear scales, filling over 50% of grid space",
+                "alts": [
+                  "linear scale over 50%"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "L (Lines): Straight lines joining plotted points accurately with ruler",
+                "alts": [
+                  "straight lines with ruler"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "A1 (Axes orientation): Time on x-axis (0–30 min), Breathing rate on y-axis",
+                "alts": [
+                  "time on x axis breathing rate on y axis"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "A2 (Axis labels): 'Time in minutes' and 'Breathing rate in breaths per minute'",
+                "alts": [
+                  "axes labelled with units"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "P (Plotting): All 14 data points plotted accurately within 1 small square",
+                "alts": [
+                  "all 14 points plotted accurately"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "K (Key/Label): Clear differentiation between Person P and Person Q",
+                "alts": [
+                  "key or labels for P and Q"
+                ],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "Mark Scheme Criteria for Graph Plotting (6 marks):\n• S (Scale): Linear scales, filling over 50% of grid space.\n• L (Lines): Straight lines joining plotted points accurately with ruler.\n• A1 (Axes orientation): Time on x-axis (0-30 min), Breathing rate on y-axis.\n• A2 (Axis Labels): 'Time in minutes' and 'Breathing rate in breaths per minute'.\n• P (Plotting): All 14 data points plotted accurately within 1 small square.\n• K (Key/Label): Clear differentiation between Person P and Person Q."
+        },
+        {
+          "id": "6a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Explain the change in breathing rate during exercise.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "breathing rate increases",
+                "alts": [
+                  "breathing rate increases",
+                  "increases during exercise",
+                  "rises"
+                ]
+              },
+              {
+                "label": "more oxygen for aerobic respiration",
+                "alts": [
+                  "more oxygen",
+                  "increased aerobic respiration",
+                  "aerobic respiration in muscles",
+                  "supply oxygen to muscles"
+                ]
+              },
+              {
+                "label": "remove excess carbon dioxide",
+                "alts": [
+                  "remove carbon dioxide",
+                  "excrete carbon dioxide",
+                  "excess carbon dioxide",
+                  "maintain blood ph"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Breathing rate increases during exercise. (1 mark)\n2. Provides additional oxygen for increased rate of aerobic respiration in active muscle cells. (1 mark)\n3. Removes excess carbon dioxide produced by respiration to maintain blood pH. (1 mark)"
+        },
+        {
+          "id": "6a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Explain why the breathing rates of persons P and Q remain high for five minutes after they have finished exercising.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "oxygen debt",
+                "alts": [
+                  "oxygen debt",
+                  "pay off oxygen debt",
+                  "epoc",
+                  "extra oxygen"
+                ]
+              },
+              {
+                "label": "break down lactic acid",
+                "alts": [
+                  "break down lactic acid",
+                  "oxidise lactic acid",
+                  "oxidize lactic acid",
+                  "remove lactic acid",
+                  "lactic acid from anaerobic respiration"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Extra oxygen is required to pay off the oxygen debt (EPOC). (1 mark)\n2. Oxygen breaks down lactic acid produced during anaerobic respiration in muscles into carbon dioxide and water. (1 mark)"
+        },
+        {
+          "id": "6b",
+          "ref": "(b)",
+          "prompt": "The time taken to recover from exercise is often a good measure of fitness. The scientist concluded that person P is much fitter than person Q. Comment on the validity of this conclusion.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 4,
+            "points": [
+              {
+                "label": "P has lower resting rate / recovers faster",
+                "alts": [
+                  "lower resting breathing rate",
+                  "recovers faster",
+                  "p recovers faster",
+                  "returns to resting faster"
+                ]
+              },
+              {
+                "label": "both return to baseline by 30 min / P rose higher",
+                "alts": [
+                  "both recover by 30",
+                  "return to baseline",
+                  "p rose higher",
+                  "p reached 25",
+                  "p increased more"
+                ]
+              },
+              {
+                "label": "only one test / no repeats",
+                "alts": [
+                  "no repeats",
+                  "only one test",
+                  "one trial",
+                  "sample size"
+                ]
+              },
+              {
+                "label": "other variables not controlled (age/sex/mass/intensity)",
+                "alts": [
+                  "age sex",
+                  "body mass",
+                  "exercise intensity",
+                  "not standardized",
+                  "lung volume",
+                  "variables not controlled"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Evidence supporting P is fitter: Person P has a lower resting breathing rate (12 vs 15 bpm) and recovers faster after exercise. (up to 2 marks)\n• Evidence against: Both persons return to baseline breathing rate by 30 minutes; P's breathing rate rose more sharply during exercise. (up to 2 marks)\n• Limitations of study: Only one test per person (no repeats); no data on age, sex, body mass, or lung volume; exercise intensity was not standardized. (up to 2 marks)"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Question 7",
+      "context": "The surface area of a lung is increased because there are many small alveoli rather than one large one. A student uses cubes as a model to estimate the additional surface area gained by having many small alveoli: a large cube of side length 20 cm vs small cubes of side length 1 cm with the same total volume (8000 cm³), assuming the small cubes are not touching.",
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "7a-i",
+          "ref": "(a)(i)",
+          "prompt": "Complete the table by giving the missing information.",
+          "marks": 2,
+          "type": "table",
+          "table": {
+            "headers": [
+              "Side length in cm",
+              "Surface area of one cube in cm²",
+              "Total surface area in cm²",
+              "Volume of one cube in cm³",
+              "Total volume in cm³"
+            ],
+            "rows": [
+              [
+                "20",
+                "2400",
+                "2400",
+                "8000",
+                "8000"
+              ],
+              [
+                "1",
+                {
+                  "input": true,
+                  "answer": [
+                    "6",
+                    "6 cm2",
+                    "6 cm²"
+                  ]
+                },
+                {
+                  "input": true,
+                  "answer": [
+                    "48000",
+                    "48 000",
+                    "48,000"
+                  ]
+                },
+                "1",
+                "8000"
+              ]
+            ]
+          },
+          "scheme": "• SA of 1 small cube: 6 × (1 × 1) = 6 cm² (1 mark)\n• Total SA (8000 cubes): 8000 × 6 = 48,000 cm² (1 mark)"
+        },
+        {
+          "id": "7a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Calculate the ratio of the total surface area of the small cubes to the surface area of the large cube.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "20:1",
+                "alts": [
+                  "20:1",
+                  "20 : 1",
+                  "20 to 1"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Calculation: 48,000 : 2,400 = 20 : 1 (1 mark)"
+        },
+        {
+          "id": "7b",
+          "ref": "(b)",
+          "prompt": "Evaluate the student’s model as a representation of the lungs.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "strength: shows smaller units increase SA:V",
+                "alts": [
+                  "increases surface area",
+                  "surface area to volume ratio",
+                  "many small units",
+                  "shows larger surface area"
+                ]
+              },
+              {
+                "label": "limitation: shape/touching/no capillaries or airways",
+                "alts": [
+                  "alveoli are spherical",
+                  "not cubes",
+                  "alveoli touch",
+                  "not all surfaces exposed",
+                  "no blood capillaries",
+                  "no airways"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Strength: Demonstrates that dividing a large volume into many smaller units greatly increases total surface area to volume ratio. (1 mark)\n• Limitation: Alveoli are spherical/round (not cubic), alveoli walls touch each other (not all surfaces exposed), and the model lacks blood capillaries and airways. (1 mark)"
+        },
+        {
+          "id": "7c",
+          "ref": "(c)",
+          "prompt": "The results show that many alveoli increase the surface area, which will increase the rate of diffusion. Explain three other ways that alveoli are adapted to maximise gas exchange.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "thin alveolar walls",
+                "alts": [
+                  "thin walls",
+                  "one cell thick",
+                  "short diffusion distance",
+                  "short diffusion pathway"
+                ]
+              },
+              {
+                "label": "moist lining",
+                "alts": [
+                  "moist lining",
+                  "moist surface",
+                  "gases dissolve"
+                ]
+              },
+              {
+                "label": "dense capillary network / blood supply",
+                "alts": [
+                  "capillary network",
+                  "good blood supply",
+                  "blood flow",
+                  "steep concentration gradient"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Thin alveolar walls: Single layer of flattened epithelial cells provides a short diffusion pathway. (1 mark)\n2. Moist lining: Allows oxygen to dissolve before diffusing across cell membranes. (1 mark)\n3. Dense capillary network: Maintains continuous blood flow and a steep concentration gradient. (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Question 8",
+      "context": "Aerobic respiration is a process in living organisms.\n(b) A student uses a respirometer to investigate aerobic respiration in a locust: the locust sits in a conical flask containing filter paper soaked in a liquid to absorb CO₂ (KOH), connected to a capillary tube with a coloured water drop.\n(c) Distance moved by coloured water drop in mm:\nTrial 1: male = 5.0, female = 5.4\nTrial 2: male = 4.9, female = 5.2\nTrial 3: male = 2.0, female = 5.2\nMean: male = 5.0, female = (missing)",
+      "declaredMarks": 13,
+      "parts": [
+        {
+          "id": "8a",
+          "ref": "(a)",
+          "prompt": "Which of these is the balanced chemical symbol equation for aerobic respiration?",
+          "marks": 1,
+          "type": "mcq",
+          "options": [
+            {
+              "key": "A",
+              "text": "C₆H₁₂O₆ + 6O₂ → 6CO₂"
+            },
+            {
+              "key": "B",
+              "text": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂"
+            },
+            {
+              "key": "C",
+              "text": "C₆H₁₂O₆ + 6CO₂ → 6O₂ + 6H₂O"
+            },
+            {
+              "key": "D",
+              "text": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O"
+            }
+          ],
+          "answer": {
+            "key": "D"
+          },
+          "scheme": "• D: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O (1 mark)"
+        },
+        {
+          "id": "8b-i",
+          "ref": "(b)(i)",
+          "prompt": "The coloured water drop moves during the investigation. Explain why the coloured water drop moves during the investigation.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "locust uses oxygen",
+                "alts": [
+                  "consumes oxygen",
+                  "uses oxygen",
+                  "takes in oxygen",
+                  "oxygen used in respiration"
+                ]
+              },
+              {
+                "label": "CO2 absorbed / pressure decreases",
+                "alts": [
+                  "carbon dioxide absorbed",
+                  "co2 absorbed",
+                  "pressure decreases",
+                  "volume decreases",
+                  "draws drop towards locust"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. The locust consumes O₂ during aerobic respiration, decreasing internal gas volume. (1 mark)\n2. The CO₂ produced by the locust is absorbed by the chemical (KOH / filter paper), reducing gas pressure in the flask and drawing the coloured water drop left towards the locust. (1 mark)"
+        },
+        {
+          "id": "8b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "The student compares the aerobic respiration of male and female locusts. He uses three male locusts and three female locusts of the same age and the same species. Explain three other variables that the student needs to control.",
+          "marks": 6,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 6,
+            "points": [
+              {
+                "label": "mass/size of locust",
+                "alts": [
+                  "mass of locust",
+                  "size of locust",
+                  "weight of locust"
+                ]
+              },
+              {
+                "label": "explain mass/size",
+                "alts": [
+                  "more cells",
+                  "larger locusts respire more",
+                  "higher respiration rate"
+                ]
+              },
+              {
+                "label": "temperature",
+                "alts": [
+                  "temperature",
+                  "same temperature"
+                ]
+              },
+              {
+                "label": "explain temperature",
+                "alts": [
+                  "enzyme activity",
+                  "affects enzymes",
+                  "rate of respiration",
+                  "gas expansion"
+                ]
+              },
+              {
+                "label": "volume/concentration of KOH",
+                "alts": [
+                  "volume of koh",
+                  "concentration of koh",
+                  "amount of liquid",
+                  "filter paper size"
+                ]
+              },
+              {
+                "label": "explain KOH control",
+                "alts": [
+                  "consistent absorption",
+                  "absorb all carbon dioxide",
+                  "rate of co2 absorption"
+                ]
+              },
+              {
+                "label": "time duration",
+                "alts": [
+                  "time",
+                  "duration",
+                  "same time"
+                ]
+              },
+              {
+                "label": "explain time control",
+                "alts": [
+                  "identical time intervals",
+                  "compare rates",
+                  "fair comparison"
+                ]
+              }
+            ]
+          },
+          "scheme": "Any 3 variables with explanations (2 marks each, max 6 marks):\n1. Mass/size of locust: Larger locusts have more cells and higher respiration rates.\n2. Temperature: Temperature affects respiratory enzyme activity.\n3. Volume/concentration of KOH solution: Ensures consistent rate of CO₂ absorption.\n4. Time duration: Ensures respiration rates are measured over identical time intervals."
+        },
+        {
+          "id": "8c-i",
+          "ref": "(c)(i)",
+          "prompt": "Complete the table by giving the missing mean value for females (Trials: 5.4, 5.2, 5.2 mm).",
+          "marks": 1,
+          "type": "numeric",
+          "answer": {
+            "value": 5.27,
+            "tol": 0.05,
+            "alts": [
+              5.3
+            ],
+            "units": [
+              "mm"
+            ]
+          },
+          "scheme": "• Calculation: (5.4 + 5.2 + 5.2) / 3 = 15.8 / 3 = 5.27 mm (or 5.3 mm) (1 mark)"
+        },
+        {
+          "id": "8c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Comment on the reliability of the data in the table.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "small sample size / low reliability",
+                "alts": [
+                  "small sample",
+                  "only 3 trials",
+                  "only three",
+                  "low reliability",
+                  "not reliable"
+                ]
+              },
+              {
+                "label": "male trial 3 (2.0) is anomalous",
+                "alts": [
+                  "2.0 is anomaly",
+                  "trial 3 anomaly",
+                  "anomalous result",
+                  "outlier"
+                ]
+              },
+              {
+                "label": "repeat with more locusts",
+                "alts": [
+                  "repeat",
+                  "more locusts",
+                  "larger sample"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Small sample size (only 3 trials per sex), so reliability is low. (1 mark)\n2. Trial 3 for males (2.0 mm) is an anomaly compared to trials 1 (5.0) and 2 (4.9). (1 mark)\n3. Repeating with more locusts would increase reliability. (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Question 9",
+      "context": "The scientist, Richard Doll, collected data about deaths from cancer in the 1950s. The table shows data for four groups (Number of deaths):\nCause of death | Non-smokers | Light smokers | Medium smokers | Heavy smokers | Total\nlung cancer | 0 | 12 | 11 | 13 | 36\nother cancers | 15 | 35 | 24 | 18 | 92\nall deaths | 82 | 345 | 206 | 157 | 790",
+      "declaredMarks": 12,
+      "parts": [
+        {
+          "id": "9a-i",
+          "ref": "(a)(i)",
+          "prompt": "Plot a bar chart to show the number of deaths from lung cancer and from other cancers for each of the four groups.",
+          "marks": 5,
+          "type": "draw",
+          "answer": {
+            "points": [
+              {
+                "label": "Linear y-axis scale filling >50% of grid",
+                "alts": [
+                  "linear y axis over 50%"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "Correctly labelled y-axis ('Number of deaths')",
+                "alts": [
+                  "y axis labelled number of deaths"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "Accurately plotted bars for both cancer categories",
+                "alts": [
+                  "bars plotted accurately"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "Clear key/legend distinguishing lung cancer from other cancers",
+                "alts": [
+                  "key distinguishing categories"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "Correctly labelled x-axis groups (Non-smokers, Light, Medium, Heavy)",
+                "alts": [
+                  "x axis groups labelled"
+                ],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "Mark Scheme Criteria for Bar Chart (5 marks):\n• Linear y-axis scale filling >50% of grid.\n• Correctly labelled y-axis ('Number of deaths').\n• Accurately plotted bars for both cancer categories.\n• Clear key/legend distinguishing lung cancer from other cancers.\n• Correctly labelled x-axis groups (Non-smokers, Light, Medium, Heavy)."
+        },
+        {
+          "id": "9a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Calculate the difference in the percentage of all deaths caused by lung cancer in heavy smokers compared to the percentage of all deaths caused by lung cancer in light smokers.",
+          "marks": 3,
+          "type": "numeric",
+          "answer": {
+            "value": 4.8,
+            "tol": 0.1,
+            "units": [
+              "%"
+            ],
+            "working": [
+              {
+                "label": "heavy smokers = 8.28%",
+                "alts": [
+                  "8.28",
+                  "13 / 157",
+                  "13/157"
+                ]
+              },
+              {
+                "label": "light smokers = 3.48%",
+                "alts": [
+                  "3.48",
+                  "12 / 345",
+                  "12/345"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Heavy smokers: (13 / 157) × 100 = 8.28% (1 mark)\n• Light smokers: (12 / 345) × 100 = 3.48% (1 mark)\n• Difference: 8.28% − 3.48% = 4.8% (1 mark)"
+        },
+        {
+          "id": "9b",
+          "ref": "(b)",
+          "prompt": "This table gives no information about the age of the people who died. Suggest why age may affect the likelihood of dying from lung cancer.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "longer duration of smoking",
+                "alts": [
+                  "longer duration",
+                  "smoked for longer",
+                  "longer exposure",
+                  "more years smoking"
+                ]
+              },
+              {
+                "label": "more DNA mutations / weaker immune system",
+                "alts": [
+                  "dna mutations",
+                  "more mutations",
+                  "weakened immune system",
+                  "immune system weaker"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Older individuals have had a longer duration of smoking exposure. (1 mark)\n2. Cells accumulate more DNA mutations over time, increasing cancer risk alongside a weakened immune system. (1 mark)"
+        },
+        {
+          "id": "9c",
+          "ref": "(c)",
+          "prompt": "Explain one effect, other than lung cancer, that smoking has on health.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              {
+                "label": "coronary heart disease / narrowed arteries",
+                "alts": [
+                  "coronary heart disease",
+                  "chd",
+                  "heart attack",
+                  "fatty deposits",
+                  "narrowed arteries"
+                ]
+              },
+              {
+                "label": "less blood/oxygen to heart",
+                "alts": [
+                  "damage coronary arteries",
+                  "less blood to heart",
+                  "high blood pressure",
+                  "nicotine narrows"
+                ]
+              },
+              {
+                "label": "emphysema / alveolar damage",
+                "alts": [
+                  "emphysema",
+                  "damage alveoli",
+                  "alveolar walls damaged"
+                ]
+              },
+              {
+                "label": "reduced surface area for gas exchange",
+                "alts": [
+                  "reduced surface area",
+                  "less gas exchange"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Coronary Heart Disease (CHD): Nicotine and toxins cause damage and fatty deposit accumulation in coronary arteries, narrowing them and increasing heart attack risk. (2 marks)\n• Alternative: Emphysema: Damage to alveolar walls reduces surface area for gas exchange. (2 marks)"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Question 10",
+      "context": "(a) The diagram shows apparatus a student uses to compare inhaled and exhaled air. A mouthpiece with rubber tubing splits via a T-junction into two conical flasks containing limewater (flask A on the left, flask B on the right). In flask A, the tube from the mouthpiece ends above the limewater while the open-air tube dips into the limewater. In flask B, the tube from the mouthpiece extends deep into the limewater while the open-air tube ends above the limewater. The student breathes into and out of the mouthpiece for one minute.",
+      "declaredMarks": 9,
+      "parts": [
+        {
+          "id": "10a-i",
+          "ref": "(a)(i)",
+          "prompt": "Explain which flask exhaled air passes through.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "flask B",
+                "alts": [
+                  "flask b",
+                  "b"
+                ]
+              },
+              {
+                "label": "tube extends into limewater / bubbles through",
+                "alts": [
+                  "tube extends into limewater",
+                  "tube in limewater",
+                  "bubbles through",
+                  "submerged in limewater"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Exhaled air passes through Flask B. (1 mark)\n2. The tube connected to the mouthpiece extends deep into the limewater in Flask B, so exhaling bubbles air directly through the solution. (1 mark)"
+        },
+        {
+          "id": "10a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Explain the changes that will happen in the limewater in flask A and in flask B.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "flask B turns cloudy/milky (more CO2)",
+                "alts": [
+                  "flask b turns cloudy",
+                  "flask b turns milky",
+                  "higher carbon dioxide",
+                  "more co2 in exhaled"
+                ]
+              },
+              {
+                "label": "flask A stays clear (less CO2)",
+                "alts": [
+                  "flask a stays clear",
+                  "a remains clear",
+                  "lower carbon dioxide",
+                  "less co2 in inhaled"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Limewater in Flask B turns cloudy/milky rapidly because exhaled air contains a higher concentration of CO₂ from aerobic respiration. (1 mark)\n2. Limewater in Flask A stays relatively clear because inhaled atmospheric air contains much lower CO₂ concentration. (1 mark)"
+        },
+        {
+          "id": "10a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Suggest an alternative substance that they could use instead of limewater.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "hydrogen-carbonate indicator",
+                "alts": [
+                  "hydrogen carbonate indicator",
+                  "hydrogencarbonate indicator",
+                  "bicarbonate indicator",
+                  "sodium bicarbonate"
+                ]
+              }
+            ]
+          },
+          "scheme": "• Hydrogen-carbonate indicator (or sodium bicarbonate solution). (1 mark)"
+        },
+        {
+          "id": "10b",
+          "ref": "(b)",
+          "prompt": "Describe the role of the diaphragm and the intercostal muscles in inhalation.",
+          "marks": 4,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "diaphragm contracts and flattens",
+                "alts": [
+                  "diaphragm contracts",
+                  "diaphragm flattens",
+                  "moves downwards"
+                ]
+              },
+              {
+                "label": "external intercostal muscles contract / ribs up and out",
+                "alts": [
+                  "external intercostal muscles contract",
+                  "intercostal muscles contract",
+                  "ribcage upwards and outwards",
+                  "ribs up and out"
+                ]
+              },
+              {
+                "label": "thorax volume increases / pressure drops",
+                "alts": [
+                  "volume increases",
+                  "pressure drops",
+                  "pressure decreases",
+                  "below atmospheric"
+                ]
+              },
+              {
+                "label": "air drawn into lungs",
+                "alts": [
+                  "air drawn into lungs",
+                  "air enters lungs",
+                  "pressure gradient"
+                ]
+              }
+            ]
+          },
+          "scheme": "1. Diaphragm: Contracts and flattens, moving downwards. (1 mark)\n2. External intercostal muscles: Contract, lifting the ribcage upwards and outwards. (1 mark)\n3. Volume & Pressure: Thoracic volume increases, causing pressure inside lungs to drop below atmospheric pressure. (1 mark)\n4. Air is drawn down the pressure gradient into the lungs. (1 mark)"
+        }
+      ]
+    }
+  ]
+}

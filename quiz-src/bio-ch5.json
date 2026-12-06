@@ -1,0 +1,1515 @@
+{
+  "id": "bio-ch5",
+  "subject": "biology",
+  "title": "Chapter 5 · Blood, Vessels & Heart",
+  "files": [
+    "subjects/biology/blank-worksheets/chapter-5-blood-practice-paper-and-ms.pdf",
+    "subjects/biology/blank-worksheets/chapter-5-blood-vessels-and-heart-practice-paper-and-ms.pdf",
+    "subjects/biology/solved-worksheets/chapter-5-blood-and-blood-vessels-answer-key.pdf"
+  ],
+  "source": "subjects/biology/solved-worksheets/chapter-5-blood-and-blood-vessels-answer-key.pdf",
+  "groups": [
+    {
+      "id": "A1",
+      "title": "Section A · Question 1",
+      "context": "Human blood contains red blood cells and white blood cells. Different situations can cause changes in the numbers of these blood cells. The table shows some of these changes:\n• Having poor diet: Red blood cells decreases | White blood cells stays the same\n• Living at high altitude: Red blood cells increases | White blood cells stays the same\n• Receiving therapy for cancer: Red blood cells decreases | White blood cells decreases",
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "A1a",
+          "ref": "(a)",
+          "prompt": "Explain why poor diet can cause a change in the number of red blood cells.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Lack of iron in the diet;\n2. Iron is needed to produce haemoglobin (which is contained in red blood cells); [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Lack of iron in diet",
+                "alts": ["lack of iron", "not enough iron", "iron deficiency", "low iron"]
+              },
+              {
+                "label": "Iron needed to produce haemoglobin",
+                "alts": ["iron needed for haemoglobin", "produce haemoglobin", "make haemoglobin", "form haemoglobin"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "A1b",
+          "ref": "(b)",
+          "prompt": "Suggest why athletes often live at high altitude before competing in a long distance race.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Increases red blood cell count / haemoglobin level;\n2. Allows more oxygen transport to muscles for aerobic respiration (producing more ATP / less lactic acid); [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Increases red blood cells / haemoglobin",
+                "alts": ["increases red blood cells", "more red blood cells", "increases haemoglobin", "more haemoglobin"]
+              },
+              {
+                "label": "More oxygen transport for aerobic respiration",
+                "alts": ["more oxygen to muscles", "more oxygen transport", "more aerobic respiration", "more atp", "less lactic acid"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "A1c",
+          "ref": "(c)",
+          "prompt": "Explain how the change in the number of white blood cells during therapy for cancer could be a risk to the patient.",
+          "marks": 4,
+          "type": "short",
+          "scheme": "1. Increased risk of disease / infection;\n2. Fewer lymphocytes, resulting in less antibody production;\n3. Fewer phagocytes, leading to reduced phagocytosis (engulfing/ingestion of pathogens); [4 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Increased risk of disease / infection",
+                "alts": ["increased risk of infection", "increased risk of disease", "more likely to get infected", "catch diseases easily"]
+              },
+              {
+                "label": "Fewer lymphocytes",
+                "alts": ["fewer lymphocytes", "less lymphocytes", "reduced lymphocytes"]
+              },
+              {
+                "label": "Less antibody production",
+                "alts": ["less antibody production", "fewer antibodies", "less antibodies produced"]
+              },
+              {
+                "label": "Fewer phagocytes / reduced phagocytosis",
+                "alts": ["fewer phagocytes", "reduced phagocytosis", "less engulfing pathogens", "less ingestion of bacteria"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "Section A · Question 2",
+      "context": "Components of blood have different functions.",
+      "declaredMarks": 7,
+      "parts": [
+        {
+          "id": "A2a",
+          "ref": "(a)",
+          "prompt": "Complete the table by giving the missing information.",
+          "marks": 4,
+          "type": "table",
+          "scheme": "Red blood cells: Transport oxygen / O2 (as oxyhaemoglobin)\nWhite blood cells / Phagocytes: Engulf bacteria / phagocytosis\nPlatelets: Blood clotting / sealing wounds\nPlasma: Transport vitamins, minerals, glucose, urea & CO2 [4 marks]",
+          "table": {
+            "headers": ["Component", "Function"],
+            "rows": [
+              [
+                "Red blood cells",
+                {
+                  "input": true,
+                  "marks": 1,
+                  "label": "Transport oxygen",
+                  "answer": ["transport oxygen", "carry oxygen", "oxyhaemoglobin"]
+                }
+              ],
+              [
+                {
+                  "input": true,
+                  "marks": 1,
+                  "label": "White blood cells / Phagocytes",
+                  "answer": ["white blood cells", "phagocytes", "phagocyte", "wbc"]
+                },
+                "Engulf bacteria / phagocytosis"
+              ],
+              [
+                "Platelets",
+                {
+                  "input": true,
+                  "marks": 1,
+                  "label": "Blood clotting / sealing wounds",
+                  "answer": ["blood clotting", "clot blood", "clotting", "seal wounds", "sealing wounds"]
+                }
+              ],
+              [
+                {
+                  "input": true,
+                  "marks": 1,
+                  "label": "Plasma",
+                  "answer": ["plasma", "blood plasma"]
+                },
+                "Transport vitamins, minerals, glucose, urea & CO₂"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "A2b",
+          "ref": "(b)",
+          "prompt": "When a person is vaccinated, their immune system produces memory cells. Describe the role of memory cells.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "1. Recognize / remember specific antigens or pathogens;\n2. Lead to a faster and greater secondary immune response upon re-infection;\n3. Antibodies are produced much quicker and in larger quantities; [3 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Recognize specific antigens / pathogens",
+                "alts": ["recognize antigens", "remember antigens", "recognize pathogens", "remember pathogens"]
+              },
+              {
+                "label": "Faster and greater secondary response",
+                "alts": ["faster secondary response", "greater immune response", "faster response on re-infection", "quicker immune response"]
+              },
+              {
+                "label": "Antibodies produced quicker and in larger quantities",
+                "alts": ["antibodies produced quicker", "more antibodies produced", "larger quantities of antibodies", "faster antibody production"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "title": "Section A · Question 3",
+      "context": "Chemotherapy kills cancer cells but may affect haemoglobin production. Scientists investigated the effect of a drug called EPO (which increases haemoglobin production) on cancer patients after chemotherapy.\nResults — Time after EPO injection (months) vs Average Haemoglobin (g/100 cm³):\n0 mo: 5.0 | 1 mo: 7.6 | 2 mo: 8.2 | 3 mo: 9.3 | 4 mo: 9.8 | 5 mo: 10.2",
+      "declaredMarks": 17,
+      "parts": [
+        {
+          "id": "A3a",
+          "ref": "(a)",
+          "prompt": "Plot a line graph to show the relationship between time and average haemoglobin level.",
+          "marks": 5,
+          "type": "graph",
+          "scheme": "S - Linear scale taking up over half grid;\nL - Straight line joining points accurately;\nA1 - Time on x-axis, Haemoglobin level on y-axis;\nA2 - Correct units (months, g per 100 cm³);\nP - All points plotted accurately; [5 marks]",
+          "graph": {
+            "x": { "label": "Time after EPO injection (months)" },
+            "y": { "label": "Average haemoglobin level (g per 100 cm³)" },
+            "expected": [
+              [0, 5.0],
+              [1, 7.6],
+              [2, 8.2],
+              [3, 9.3],
+              [4, 9.8],
+              [5, 10.2]
+            ],
+            "tol": { "x": 0.2, "y": 0.3 },
+            "checks": [
+              {
+                "id": "S",
+                "type": "scale",
+                "marks": 1,
+                "label": "Linear scale taking up over half grid"
+              },
+              {
+                "id": "A",
+                "type": "axes",
+                "marks": 2,
+                "splitMarks": true,
+                "xAny": ["time", "month", "epo"],
+                "yAny": ["haemoglobin", "hemoglobin", "g/100", "100 cm"],
+                "label": "Axes labelled with units"
+              },
+              {
+                "id": "P",
+                "type": "points",
+                "marks": 1,
+                "label": "All points plotted accurately"
+              },
+              {
+                "id": "L",
+                "type": "line",
+                "mode": "join",
+                "marks": 1,
+                "label": "Straight line joining points"
+              }
+            ]
+          }
+        },
+        {
+          "id": "A3b-i",
+          "ref": "(b)(i)",
+          "prompt": "Name the dependent variable in this investigation.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Average haemoglobin level (in g per 100 cm³); [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Average haemoglobin level",
+                "alts": ["average haemoglobin level", "haemoglobin level", "haemoglobin concentration", "haemoglobin"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "A3b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Explain how the scientists made sure their results were reliable.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Tested multiple patients (sample size > 1);\n2. Calculated a mean / average value and checked for anomalies; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Tested multiple patients",
+                "alts": ["multiple patients", "many patients", "large sample size", "repeated investigation"]
+              },
+              {
+                "label": "Calculated a mean / checked for anomalies",
+                "alts": ["calculated a mean", "calculated average", "checked for anomalies", "remove anomalies"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "A3b-iii",
+          "ref": "(b)(iii)",
+          "prompt": "Name two biotic (living) factors that the scientists should have controlled.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Age of patients;\n2. Gender / sex;\n3. Body mass;\n4. Stage / severity of cancer; [2 marks]",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              {
+                "label": "Age of patients",
+                "alts": ["age", "age of patients"]
+              },
+              {
+                "label": "Gender / sex",
+                "alts": ["gender", "sex"]
+              },
+              {
+                "label": "Body mass",
+                "alts": ["body mass", "weight", "mass"]
+              },
+              {
+                "label": "Stage / severity of cancer",
+                "alts": ["stage of cancer", "severity of cancer", "type of cancer"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "A3c",
+          "ref": "(c)",
+          "prompt": "Explain how EPO helps to reduce tiredness in chemotherapy patients.",
+          "marks": 4,
+          "type": "short",
+          "scheme": "1. Increases red blood cell count and haemoglobin concentration;\n2. More oxygen is transported to body cells/muscles;\n3. Increases the rate of aerobic respiration, yielding more ATP/energy;\n4. Reduces anaerobic respiration and lactic acid buildup; [4 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Increases red blood cells / haemoglobin",
+                "alts": ["increases red blood cells", "more red blood cells", "increases haemoglobin", "more haemoglobin"]
+              },
+              {
+                "label": "More oxygen transported to cells/muscles",
+                "alts": ["more oxygen transported", "more oxygen to muscles", "more oxygen to cells"]
+              },
+              {
+                "label": "Increases aerobic respiration / more ATP",
+                "alts": ["increases aerobic respiration", "more aerobic respiration", "more atp", "more energy released"]
+              },
+              {
+                "label": "Reduces anaerobic respiration / lactic acid",
+                "alts": ["less anaerobic respiration", "reduces lactic acid", "less lactic acid"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "A3d",
+          "ref": "(d)",
+          "prompt": "Explain which type of blood vessel scientists should use to obtain blood samples using a syringe.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "1. Vein;\n2. Lower blood pressure (won't spurt out / safer);\n3. Wider lumen and thinner muscular wall (easier to penetrate);\n4. Located near skin surface (easy to see and access); [3 marks]",
+          "answer": {
+            "mode": "anyN",
+            "n": 3,
+            "points": [
+              {
+                "label": "Vein",
+                "alts": ["vein", "veins"]
+              },
+              {
+                "label": "Lower blood pressure",
+                "alts": ["lower blood pressure", "low pressure", "won't spurt", "safer"]
+              },
+              {
+                "label": "Wider lumen and thinner wall",
+                "alts": ["wider lumen", "thinner wall", "thinner muscular wall", "easier to penetrate"]
+              },
+              {
+                "label": "Near skin surface",
+                "alts": ["near skin surface", "close to surface", "easy to see", "easy to access"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "title": "Section A · Question 4",
+      "declaredMarks": 5,
+      "parts": [
+        {
+          "id": "A4a",
+          "ref": "(a)",
+          "prompt": "Name two structures found in a bacterium that are not found in a virus.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "Any two from: Cell wall, Cell membrane, Cytoplasm, Plasmids, Circular chromosome / Nucleoid, Ribosomes, Flagellum. [2 marks]",
+          "answer": {
+            "mode": "anyN",
+            "n": 2,
+            "points": [
+              { "label": "Cell wall", "alts": ["cell wall"] },
+              { "label": "Cell membrane", "alts": ["cell membrane", "plasma membrane"] },
+              { "label": "Cytoplasm", "alts": ["cytoplasm"] },
+              { "label": "Plasmids", "alts": ["plasmid", "plasmids"] },
+              { "label": "Circular chromosome / Nucleoid", "alts": ["circular chromosome", "nucleoid", "circular dna"] },
+              { "label": "Ribosomes", "alts": ["ribosome", "ribosomes"] },
+              { "label": "Flagellum", "alts": ["flagellum", "flagella"] }
+            ]
+          }
+        },
+        {
+          "id": "A4b",
+          "ref": "(b)",
+          "prompt": "Explain how a white blood cell (phagocyte) helps to prevent bacteria from causing disease.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "1. Phagocyte ingests / engulfs / surrounds the pathogenic bacteria (phagocytosis);\n2. Produces digestive enzymes (lysozymes);\n3. Digests and breaks down the bacterial cell components; [3 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Ingests / engulfs bacteria",
+                "alts": ["engulfs bacteria", "ingests bacteria", "surrounds bacteria", "phagocytosis"]
+              },
+              {
+                "label": "Produces digestive enzymes",
+                "alts": ["digestive enzymes", "produces enzymes", "lysozymes", "secretes enzymes"]
+              },
+              {
+                "label": "Digests / breaks down bacteria",
+                "alts": ["digests bacteria", "breaks down bacteria", "breaks down bacterial cell"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "title": "Section A · Question 5",
+      "declaredMarks": 6,
+      "parts": [
+        {
+          "id": "A5a",
+          "ref": "(a)",
+          "prompt": "Complete the passage by writing a suitable word in each blank space:\n\"The body uses white blood cells to combat infection. One type of blood cell ingests invading bacteria and are called ___(1)___. After ingesting bacteria they produce ___(2)___ that digest the bacteria breaking them down. Other white blood cells are called ___(3)___ and they release specific molecules that bind to antigens on the surface of the pathogen. Other components of the blood are also involved in helping wounds to heal. Small cell fragments called platelets help the blood to ___(4)___. This seals the wound to prevent further ___(5)___ and prevent entry of ___(6)___.\"",
+          "marks": 6,
+          "type": "table",
+          "scheme": "1. phagocytes\n2. enzymes\n3. lymphocytes\n4. clot\n5. bleeding / blood loss\n6. bacteria / pathogens [6 marks]",
+          "table": {
+            "headers": ["Blank", "Word / Phrase"],
+            "rows": [
+              [
+                "(1)",
+                { "input": true, "marks": 1, "label": "phagocytes", "answer": ["phagocytes", "phagocyte"] }
+              ],
+              [
+                "(2)",
+                { "input": true, "marks": 1, "label": "enzymes", "answer": ["enzymes", "enzyme", "digestive enzymes", "lysozymes"] }
+              ],
+              [
+                "(3)",
+                { "input": true, "marks": 1, "label": "lymphocytes", "answer": ["lymphocytes", "lymphocyte"] }
+              ],
+              [
+                "(4)",
+                { "input": true, "marks": 1, "label": "clot", "answer": ["clot", "coagulate"] }
+              ],
+              [
+                "(5)",
+                { "input": true, "marks": 1, "label": "bleeding / blood loss", "answer": ["bleeding", "blood loss", "loss of blood"] }
+              ],
+              [
+                "(6)",
+                { "input": true, "marks": 1, "label": "bacteria / pathogens", "answer": ["bacteria", "pathogens", "microorganisms", "microbes"] }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "title": "Section B · Question 1",
+      "declaredMarks": 9,
+      "parts": [
+        {
+          "id": "B1a",
+          "ref": "(a)",
+          "prompt": "Complete the table by matching each blood vessel with its correct letter (A to N).",
+          "marks": 4,
+          "type": "table",
+          "scheme": "aorta: C (given)\nhepatic vein: K\npulmonary artery: M\nrenal artery: F\nvena cava: L or N [4 marks]",
+          "table": {
+            "headers": ["Blood Vessel", "Letter"],
+            "rows": [
+              ["aorta", "C"],
+              [
+                "hepatic vein",
+                { "input": true, "marks": 1, "label": "K", "answer": ["K"] }
+              ],
+              [
+                "pulmonary artery",
+                { "input": true, "marks": 1, "label": "M", "answer": ["M"] }
+              ],
+              [
+                "renal artery",
+                { "input": true, "marks": 1, "label": "F", "answer": ["F"] }
+              ],
+              [
+                "vena cava",
+                { "input": true, "marks": 1, "label": "L or N", "answer": ["L", "N", "L or N"] }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "B1b-i",
+          "ref": "(b)(i)",
+          "prompt": "Use letters from the diagram to answer: Which vessel contains blood with highest O₂ concentration?",
+          "marks": 1,
+          "type": "short",
+          "scheme": "B (Pulmonary vein leaving lungs); [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "B", "alts": ["B", "pulmonary vein"] }
+            ]
+          }
+        },
+        {
+          "id": "B1b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Which vessel carries blood at highest pressure?",
+          "marks": 1,
+          "type": "short",
+          "scheme": "C (Aorta from left ventricle); [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "C", "alts": ["C", "aorta"] }
+            ]
+          }
+        },
+        {
+          "id": "B1b-iii",
+          "ref": "(b)(iii)",
+          "prompt": "Which vessel is an artery carrying high CO₂ concentration?",
+          "marks": 1,
+          "type": "short",
+          "scheme": "M (Pulmonary artery to lungs); [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "M", "alts": ["M", "pulmonary artery"] }
+            ]
+          }
+        },
+        {
+          "id": "B1c",
+          "ref": "(c)",
+          "prompt": "State two properties synthetic material should have to replace damaged arteries.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Elastic / expandable to withstand high pressure;\n2. Biocompatible / non-immunogenic (does not cause immune rejection or blood clotting); [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Elastic / withstands high pressure",
+                "alts": ["elastic", "expandable", "flexible", "withstand high pressure", "strong"]
+              },
+              {
+                "label": "Biocompatible / no rejection or clotting",
+                "alts": ["biocompatible", "non-immunogenic", "no immune rejection", "no blood clotting", "non-toxic"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "title": "Section B · Question 2",
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "B2a-i",
+          "ref": "(a)(i)",
+          "prompt": "Give the letter for the vena cava.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "C; [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "C", "alts": ["C"] }
+            ]
+          }
+        },
+        {
+          "id": "B2a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Give the letters for the chambers with oxygenated blood.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "E and F (Left atrium and left ventricle); [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "E and F", "alts": ["E and F", "E F", "E, F", "left atrium and left ventricle"] }
+            ]
+          }
+        },
+        {
+          "id": "B2b",
+          "ref": "(b)",
+          "prompt": "Describe how the structure of the aorta is adapted for its role.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Thick wall containing elastic fibres and smooth muscle tissue;\n2. Allows aorta to expand and recoil to withstand high blood pressure pumped from left ventricle; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Thick wall with elastic fibres and smooth muscle",
+                "alts": ["thick wall", "elastic fibres", "smooth muscle", "muscular wall"]
+              },
+              {
+                "label": "Expands and recoils to withstand high pressure",
+                "alts": ["expand and recoil", "withstand high pressure", "high blood pressure"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B2c-i",
+          "ref": "(c)(i)",
+          "prompt": "Blood speed table: Aorta (40.00 cm/s), Lung capillary (0.03 cm/s), Vena cava (15.00 cm/s). Distance = 20 cm to renal artery. Calculate the time taken.",
+          "marks": 2,
+          "type": "numeric",
+          "scheme": "Time = Distance / Speed = 20 cm / 40.00 cm/s = 0.5 s; [2 marks]",
+          "answer": {
+            "value": 0.5,
+            "tol": 0.01,
+            "units": ["s", "sec", "seconds"],
+            "working": [
+              {
+                "label": "Time = 20 / 40.00",
+                "alts": ["20 / 40", "distance / speed", "20 / 40.00"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B2c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Explain how slow speed in a lung capillary affects gas exchange.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Slow blood flow provides more time for gas exchange / diffusion;\n2. Allows maximum oxygen uptake into blood and carbon dioxide release into alveoli; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "More time for gas exchange / diffusion",
+                "alts": ["more time for diffusion", "more time for gas exchange", "longer time for exchange"]
+              },
+              {
+                "label": "Maximum oxygen uptake and CO2 release",
+                "alts": ["more oxygen uptake", "maximum oxygen", "carbon dioxide release", "more gas diffused"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "title": "Section B · Question 3",
+      "context": "Investigation into the effect of exercise on heart rate in 20 children.",
+      "declaredMarks": 11,
+      "parts": [
+        {
+          "id": "B3a-i",
+          "ref": "(a)(i)",
+          "prompt": "Calculate the average heart rate after exercise (total = 2722 for 20 children).",
+          "marks": 2,
+          "type": "numeric",
+          "scheme": "Mean = 2722 / 20 = 136.1 beats per minute; [2 marks]",
+          "answer": {
+            "value": 136.1,
+            "tol": 0.1,
+            "units": ["beats per minute", "bpm"],
+            "working": [
+              {
+                "label": "2722 / 20",
+                "alts": ["2722 / 20", "2722 divided by 20"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B3a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Name the child with an anomalous result just before exercise.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Thomas (Heart rate dropped from 98 at rest to 76 just before exercise); [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Thomas", "alts": ["Thomas"] }
+            ]
+          }
+        },
+        {
+          "id": "B3a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Suggest why mean heart rate before exercise is higher than at rest.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Anticipation of exercise causes nervousness / excitement;\n2. Triggers release of adrenaline hormone, increasing heart rate; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Anticipation / nervousness / excitement",
+                "alts": ["anticipation", "nervousness", "excitement", "nervous", "excited"]
+              },
+              {
+                "label": "Release of adrenaline increases heart rate",
+                "alts": ["adrenaline", "adrenaline released", "hormone adrenaline"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B3a-iv",
+          "ref": "(a)(iv)",
+          "prompt": "Name two controlled variables.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Intensity / duration of exercise;\n2. Fitness level / age / diet of subjects; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Intensity / duration of exercise",
+                "alts": ["intensity of exercise", "duration of exercise", "type of exercise", "same exercise"]
+              },
+              {
+                "label": "Fitness level / age / diet",
+                "alts": ["fitness level", "age", "diet", "gender"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B3b",
+          "ref": "(b)",
+          "prompt": "Suggest why long distance runners develop a lower resting heart rate.",
+          "marks": 4,
+          "type": "short",
+          "scheme": "1. Regular exercise causes heart muscle to grow larger and stronger (hypertrophy);\n2. Heart pumps a larger volume of blood per beat (higher stroke volume);\n3. Fewer beats per minute needed to deliver required oxygen for resting aerobic respiration; [4 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Heart muscle grows larger / stronger",
+                "alts": ["heart muscle stronger", "heart muscle larger", "hypertrophy", "thicker heart wall"]
+              },
+              {
+                "label": "Larger volume pumped per beat",
+                "alts": ["larger stroke volume", "more blood per beat", "larger volume per beat", "higher stroke volume"]
+              },
+              {
+                "label": "Fewer beats per minute needed",
+                "alts": ["fewer beats per minute", "fewer beats needed", "less beats needed"]
+              },
+              {
+                "label": "Delivers required oxygen for respiration",
+                "alts": ["deliver required oxygen", "enough oxygen for aerobic respiration", "same oxygen supply"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "title": "Section B · Question 4",
+      "context": "Fish vs Human Circulation:",
+      "declaredMarks": 11,
+      "parts": [
+        {
+          "id": "B4a-i",
+          "ref": "(a)(i)",
+          "prompt": "Give the type of vessel A.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Artery / Pulmonary Artery; [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Artery / Pulmonary Artery", "alts": ["artery", "pulmonary artery"] }
+            ]
+          }
+        },
+        {
+          "id": "B4a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Give the type of chamber Y.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Atrium; [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Atrium", "alts": ["atrium", "auricle"] }
+            ]
+          }
+        },
+        {
+          "id": "B4a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Describe how fish heart structure differs from human heart.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "1. Fish heart has only 2 chambers (1 atrium, 1 ventricle) vs 4 in humans;\n2. No separation between left and right sides (no septum);\n3. Operates a single circulatory system; [3 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "2 chambers vs 4 in humans",
+                "alts": ["2 chambers", "two chambers", "one atrium one ventricle"]
+              },
+              {
+                "label": "No septum / no left-right separation",
+                "alts": ["no septum", "no separation", "not divided into left and right"]
+              },
+              {
+                "label": "Single circulatory system",
+                "alts": ["single circulatory system", "single circulation"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B4b",
+          "ref": "(b)",
+          "prompt": "Explain the gas concentration differences leaving the fish heart vs the human aorta.",
+          "marks": 4,
+          "type": "short",
+          "scheme": "1. Fish heart pumps deoxygenated blood (lower O2, higher CO2) returned from body respiration;\n2. Human aorta carries oxygenated blood (higher O2, lower CO2) received from lungs; [4 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Fish heart pumps deoxygenated blood",
+                "alts": ["fish deoxygenated blood", "fish blood deoxygenated"]
+              },
+              {
+                "label": "Fish has lower O2 and higher CO2",
+                "alts": ["fish lower oxygen", "fish higher carbon dioxide", "less oxygen more carbon dioxide"]
+              },
+              {
+                "label": "Human aorta carries oxygenated blood",
+                "alts": ["human oxygenated blood", "aorta oxygenated blood"]
+              },
+              {
+                "label": "Human has higher O2 and lower CO2",
+                "alts": ["human higher oxygen", "human lower carbon dioxide", "more oxygen less carbon dioxide"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B4c",
+          "ref": "(c)",
+          "prompt": "Explain why returning blood pressure in fish is lower than in the human heart.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Single circulation passes through two capillary beds (gills then body), reducing pressure;\n2. Fish heart is smaller with thinner muscular walls; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Passes through two capillary beds",
+                "alts": ["two capillary beds", "gills then body", "passes through gills", "loses pressure in capillaries"]
+              },
+              {
+                "label": "Fish heart smaller / thinner walls",
+                "alts": ["smaller heart", "thinner muscular walls", "less muscular wall"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B5",
+      "title": "Section B · Question 5",
+      "declaredMarks": 9,
+      "parts": [
+        {
+          "id": "B5a",
+          "ref": "(a)",
+          "prompt": "Describe two ways artery structure differs from vein structure.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Thicker muscular and elastic wall;\n2. Narrower lumen (and no valves along its length); [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Thicker muscular and elastic wall",
+                "alts": ["thicker wall", "more muscle", "more elastic tissue"]
+              },
+              {
+                "label": "Narrower lumen / no valves",
+                "alts": ["narrower lumen", "smaller lumen", "no valves"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B5b-i",
+          "ref": "(b)(i)",
+          "prompt": "Match the blood vessels with their letters.",
+          "marks": 4,
+          "type": "table",
+          "scheme": "aorta: C\npulmonary vein: B\nhepatic artery: D\nrenal vein: I [4 marks]",
+          "table": {
+            "headers": ["Blood Vessel", "Letter"],
+            "rows": [
+              [
+                "aorta",
+                { "input": true, "marks": 1, "label": "C", "answer": ["C"] }
+              ],
+              [
+                "pulmonary vein",
+                { "input": true, "marks": 1, "label": "B", "answer": ["B"] }
+              ],
+              [
+                "hepatic artery",
+                { "input": true, "marks": 1, "label": "D", "answer": ["D"] }
+              ],
+              [
+                "renal vein",
+                { "input": true, "marks": 1, "label": "I", "answer": ["I"] }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "B5b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Match the contents with the blood vessel letter.",
+          "marks": 3,
+          "type": "table",
+          "scheme": "contains the most glucose after a meal: J (Hepatic portal vein)\ncontains the least urea: I (Renal vein)\ncontains the least oxygen: M (Pulmonary artery) [3 marks]",
+          "table": {
+            "headers": ["Contents of Blood Vessel", "Letter"],
+            "rows": [
+              [
+                "contains the most glucose after a meal",
+                { "input": true, "marks": 1, "label": "J", "answer": ["J", "hepatic portal vein"] }
+              ],
+              [
+                "contains the least urea",
+                { "input": true, "marks": 1, "label": "I", "answer": ["I", "renal vein"] }
+              ],
+              [
+                "contains the least oxygen",
+                { "input": true, "marks": 1, "label": "M", "answer": ["M", "pulmonary artery"] }
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B6",
+      "title": "Section B · Question 6",
+      "context": "Investigation into the effect of altitude on average haemoglobin mass in blood:\nAltitude (m): 0, 500, 1000, 1500, 2000, 2500, 3000\nAverage mass of haemoglobin (g per litre): 121, 121, 121, 125, 128, 133, 140",
+      "declaredMarks": 15,
+      "parts": [
+        {
+          "id": "B6a-i",
+          "ref": "(a)(i)",
+          "prompt": "Plot a graph of Altitude vs Average mass of haemoglobin.",
+          "marks": 5,
+          "type": "graph",
+          "scheme": "S - Linear scale taking up over half grid;\nL - Points connected with straight lines;\nA1 - Altitude on x-axis, Haemoglobin on y-axis;\nA2 - Correct units (m, g per litre);\nP - All 7 points plotted accurately; [5 marks]",
+          "graph": {
+            "x": { "label": "Altitude (m)" },
+            "y": { "label": "Average mass of haemoglobin (g per litre)" },
+            "expected": [
+              [0, 121],
+              [500, 121],
+              [1000, 121],
+              [1500, 125],
+              [2000, 128],
+              [2500, 133],
+              [3000, 140]
+            ],
+            "tol": { "x": 50, "y": 1 },
+            "checks": [
+              {
+                "id": "S",
+                "type": "scale",
+                "marks": 1,
+                "label": "Linear scale taking up over half grid"
+              },
+              {
+                "id": "A",
+                "type": "axes",
+                "marks": 2,
+                "splitMarks": true,
+                "xAny": ["altitude", "m"],
+                "yAny": ["haemoglobin", "hemoglobin", "mass", "g/l", "litre", "liter"],
+                "label": "Axes labelled with units"
+              },
+              {
+                "id": "P",
+                "type": "points",
+                "marks": 1,
+                "label": "All 7 points plotted accurately"
+              },
+              {
+                "id": "L",
+                "type": "line",
+                "mode": "join",
+                "marks": 1,
+                "label": "Points connected with straight lines"
+              }
+            ]
+          }
+        },
+        {
+          "id": "B6a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Use the graph to describe the effect of altitude on haemoglobin.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. From 0 to 1000 m, haemoglobin remains constant at 121 g/L;\n2. Above 1000 m, haemoglobin mass increases with altitude (reaching 140 g/L at 3000 m); [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Constant at 121 g/L from 0 to 1000 m",
+                "alts": ["constant at 121", "stays same 0 to 1000", "no change up to 1000"]
+              },
+              {
+                "label": "Increases above 1000 m",
+                "alts": ["increases above 1000", "increases after 1000", "rises to 140"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B6a-iii",
+          "ref": "(a)(iii)",
+          "prompt": "Explain why an athlete training at high altitude has better performance.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "1. Higher haemoglobin mass means more oxygen carried in blood;\n2. Increased aerobic respiration and ATP production in muscles;\n3. Delayed onset of fatigue and less lactic acid production; [3 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "More oxygen carried in blood",
+                "alts": ["more oxygen carried", "more oxygen transported", "more oxygen in blood"]
+              },
+              {
+                "label": "Increased aerobic respiration and ATP",
+                "alts": ["more aerobic respiration", "increased aerobic respiration", "more atp", "more energy"]
+              },
+              {
+                "label": "Delayed fatigue / less lactic acid",
+                "alts": ["delayed fatigue", "less fatigue", "less lactic acid"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B6b-i",
+          "ref": "(b)(i)",
+          "prompt": "Give two reasons for taking blood from a vein rather than an artery.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Lower blood pressure (less risk of profuse bleeding);\n2. Located closer to skin surface and has a wider lumen; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Lower blood pressure",
+                "alts": ["lower blood pressure", "low pressure", "less bleeding"]
+              },
+              {
+                "label": "Closer to skin surface / wider lumen",
+                "alts": ["closer to skin", "near surface", "wider lumen", "thinner wall"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B6b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Explain why a blood sample cannot be taken from a capillary.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Capillaries are too small / narrow for needle insertion; [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Too small / narrow for needle",
+                "alts": ["too small", "too narrow", "needle too big"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B6b-iii",
+          "ref": "(b)(iii)",
+          "prompt": "Explain why the needle must be sterile.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Prevent introducing pathogens / bacteria into bloodstream;\n2. Avoid risk of infection or disease; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Prevent introducing pathogens / bacteria",
+                "alts": ["prevent pathogens", "no bacteria", "stop pathogens entering blood"]
+              },
+              {
+                "label": "Avoid infection or disease",
+                "alts": ["avoid infection", "prevent disease", "prevent infection"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B7",
+      "title": "Section B · Question 7",
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "B7a-i",
+          "ref": "(a)(i)",
+          "prompt": "Name the organ vessel X (pulmonary artery) transports blood to.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Lungs; [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              { "label": "Lungs", "alts": ["lungs", "lung"] }
+            ]
+          }
+        },
+        {
+          "id": "B7a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Describe two changes to blood in the lungs.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Gains oxygen / becomes oxygenated;\n2. Loses carbon dioxide; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Gains oxygen / becomes oxygenated",
+                "alts": ["gains oxygen", "becomes oxygenated", "more oxygen"]
+              },
+              {
+                "label": "Loses carbon dioxide",
+                "alts": ["loses carbon dioxide", "less carbon dioxide", "removes carbon dioxide"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B7b",
+          "ref": "(b)",
+          "prompt": "State the function of valve Y.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "Prevents backflow of blood from ventricle into atrium; [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Prevents backflow of blood",
+                "alts": ["prevents backflow", "stops blood flowing back", "prevent backflow into atrium"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B7c-i",
+          "ref": "(c)(i)",
+          "prompt": "Using the cardiac cycle grid (0.1 s per square), find the ventricle contraction duration per heartbeat.",
+          "marks": 1,
+          "type": "numeric",
+          "figures": ["assets/quiz-img/bio-ch5-p10-i0.png"],
+          "scheme": "3 squares × 0.1 s = 0.3 seconds; [1 mark]",
+          "answer": {
+            "value": 0.3,
+            "tol": 0.01,
+            "units": ["s", "sec", "seconds"]
+          }
+        },
+        {
+          "id": "B7c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "State the number of heartbeats shown.",
+          "marks": 1,
+          "type": "numeric",
+          "scheme": "3 heartbeats; [1 mark]",
+          "answer": {
+            "value": 3,
+            "tol": 0
+          }
+        },
+        {
+          "id": "B7c-iii",
+          "ref": "(c)(iii)",
+          "prompt": "Calculate the heart rate in beats per minute.",
+          "marks": 2,
+          "type": "numeric",
+          "scheme": "1 heartbeat = 8 squares = 0.8 s. Heart rate = 60 / 0.8 = 75 beats per minute; [2 marks]",
+          "answer": {
+            "value": 75,
+            "tol": 0.5,
+            "units": ["bpm", "beats per minute"],
+            "working": [
+              {
+                "label": "60 / 0.8",
+                "alts": ["0.8 s", "8 squares", "60 / 0.8"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B8",
+      "title": "Section B · Question 8",
+      "context": "Capillary density study: 437 capillaries/mm² before training, 460 capillaries/mm² after training.",
+      "declaredMarks": 11,
+      "parts": [
+        {
+          "id": "B8a-i",
+          "ref": "(a)(i)",
+          "prompt": "Explain how training affects athletic performance using the data.",
+          "marks": 5,
+          "type": "short",
+          "scheme": "1. Training increases capillary density (from 437 to 460 per mm²);\n2. Improves oxygen and glucose supply to working muscle tissue;\n3. Increases rate of aerobic respiration and ATP generation;\n4. Enhances muscle contraction endurance;\n5. Accelerates lactic acid removal, allowing athlete to train longer; [5 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Increases capillary density (437 to 460)",
+                "alts": ["increases capillary density", "more capillaries", "437 to 460"]
+              },
+              {
+                "label": "Improves oxygen and glucose supply",
+                "alts": ["more oxygen and glucose", "improves oxygen supply", "more glucose to muscles"]
+              },
+              {
+                "label": "Increases aerobic respiration and ATP",
+                "alts": ["increases aerobic respiration", "more aerobic respiration", "more atp", "more energy"]
+              },
+              {
+                "label": "Enhances muscle endurance",
+                "alts": ["muscle endurance", "muscle contraction", "train longer"]
+              },
+              {
+                "label": "Accelerates lactic acid removal",
+                "alts": ["lactic acid removal", "removes lactic acid", "less lactic acid"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B8a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "Suggest two ways the study could be improved.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Test more subjects / repeat with a larger sample size;\n2. Extend training duration beyond 6 weeks / test different age groups; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Larger sample size / more subjects",
+                "alts": ["larger sample size", "more subjects", "more people", "repeat investigation"]
+              },
+              {
+                "label": "Longer training / different age groups",
+                "alts": ["longer duration", "extend training", "different age groups", "control diet"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B8b-i",
+          "ref": "(b)(i)",
+          "prompt": "Capillary diameter = 8.0 µm, Aorta diameter = 25.0 mm. Calculate the ratio (aorta : capillary, as N : 1).",
+          "marks": 2,
+          "type": "numeric",
+          "scheme": "8.0 µm = 0.008 mm. Ratio = 25.0 / 0.008 = 3125 : 1 (or 3100 : 1 to 2 s.f.); [2 marks]",
+          "answer": {
+            "value": 3125,
+            "alts": [3100],
+            "tol": 25,
+            "working": [
+              {
+                "label": "8.0 µm = 0.008 mm",
+                "alts": ["0.008", "25 / 0.008", "25000 / 8"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B8b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Explain why the aorta has a thicker wall than a capillary.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Aorta wall contains thick muscle and elastic tissue to withstand high pressure directly from heart;\n2. Capillary wall is only one cell thick to allow rapid diffusion of substances; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Aorta withstands high pressure",
+                "alts": ["aorta withstand high pressure", "muscle and elastic tissue", "high blood pressure"]
+              },
+              {
+                "label": "Capillary one cell thick for diffusion",
+                "alts": ["one cell thick", "rapid diffusion", "short diffusion distance"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B9",
+      "title": "Section B · Question 9",
+      "declaredMarks": 12,
+      "parts": [
+        {
+          "id": "B9a-i",
+          "ref": "(a)(i)",
+          "prompt": "Match each statement with the correct blood vessel letter.",
+          "marks": 5,
+          "type": "table",
+          "scheme": "contains the least carbon dioxide: A (Pulmonary vein)\ncontains the most glucose after a meal: G (Hepatic portal vein)\ncontains the least oxygen: J (Pulmonary artery)\ncontains the least urea: F (Renal vein)\ncontains blood at the highest pressure: B (Aorta) [5 marks]",
+          "table": {
+            "headers": ["Statement", "Letter"],
+            "rows": [
+              [
+                "contains the least carbon dioxide",
+                { "input": true, "marks": 1, "label": "A", "answer": ["A", "pulmonary vein"] }
+              ],
+              [
+                "contains the most glucose after a meal",
+                { "input": true, "marks": 1, "label": "G", "answer": ["G", "hepatic portal vein"] }
+              ],
+              [
+                "contains the least oxygen",
+                { "input": true, "marks": 1, "label": "J", "answer": ["J", "pulmonary artery"] }
+              ],
+              [
+                "contains the least urea",
+                { "input": true, "marks": 1, "label": "F", "answer": ["F", "renal vein"] }
+              ],
+              [
+                "contains blood at the highest pressure",
+                { "input": true, "marks": 1, "label": "B", "answer": ["B", "aorta"] }
+              ]
+            ]
+          }
+        },
+        {
+          "id": "B9a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "State two ways the structure of vessel A differs from vessel J.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Vessel A (vein) has thinner wall / less muscle & elastic tissue than vessel J (artery);\n2. Vessel A has a wider lumen and contains valves; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Thinner wall / less muscle and elastic tissue",
+                "alts": ["thinner wall", "less muscle", "less elastic tissue"]
+              },
+              {
+                "label": "Wider lumen and contains valves",
+                "alts": ["wider lumen", "has valves", "contains valves"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B9b",
+          "ref": "(b)",
+          "prompt": "Discuss the conclusion that training improves performance (313 vs 349 capillaries/mm²).",
+          "marks": 5,
+          "type": "short",
+          "scheme": "1. Capillary density increased, improving O2/glucose delivery for aerobic respiration;\n2. However, study only sampled leg muscle in one person (small sample size);\n3. Type of performance (sprint vs endurance) was not specified;\n4. Other factors like lung capacity, stroke volume, and diet also affect performance; [5 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Capillary density increased (313 to 349)",
+                "alts": ["capillary density increased", "more capillaries", "313 to 349"]
+              },
+              {
+                "label": "Improves O2/glucose delivery for aerobic respiration",
+                "alts": ["more oxygen and glucose", "aerobic respiration", "more atp"]
+              },
+              {
+                "label": "Small sample size (one person / leg muscle only)",
+                "alts": ["one person", "small sample size", "only leg muscle", "not representative"]
+              },
+              {
+                "label": "Type of performance not specified",
+                "alts": ["type of performance", "sprint vs endurance", "performance not measured"]
+              },
+              {
+                "label": "Other factors affect performance",
+                "alts": ["other factors", "lung capacity", "stroke volume", "diet"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "title": "Section B · Question 10",
+      "figures": ["assets/quiz-img/bio-ch5-p12-i0.png"],
+      "declaredMarks": 8,
+      "parts": [
+        {
+          "id": "B10a",
+          "ref": "(a)",
+          "prompt": "State why the left ventricle wall is thicker than the right ventricle wall.",
+          "marks": 1,
+          "type": "short",
+          "scheme": "A - The left ventricle wall is thick because it has to pump blood to the whole body; [1 mark]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Pumps blood to the whole body",
+                "alts": ["pump blood to whole body", "pump around the body", "higher pressure to body"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B10b",
+          "ref": "(b)",
+          "prompt": "Explain the cause of the change in appearance of muscle tissue in diagram 2.",
+          "marks": 3,
+          "type": "short",
+          "scheme": "1. Blockage in coronary artery reduces blood supply to heart muscle;\n2. Less oxygen and glucose delivered to cardiac muscle cells;\n3. Reduced rate of aerobic respiration leads to cell death / tissue damage; [3 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Blockage in coronary artery reduces blood supply",
+                "alts": ["blocked coronary artery", "coronary artery blockage", "reduced blood supply"]
+              },
+              {
+                "label": "Less oxygen and glucose delivered",
+                "alts": ["less oxygen", "less glucose", "lack of oxygen and glucose"]
+              },
+              {
+                "label": "Reduced aerobic respiration leads to cell death",
+                "alts": ["reduced aerobic respiration", "less respiration", "cell death", "tissue damage"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B10c-i",
+          "ref": "(c)(i)",
+          "prompt": "Explain why stem cells could repair a damaged heart.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Stem cells are unspecialized / undifferentiated cells;\n2. Can differentiate into cardiac muscle cells and divide by mitosis to replace dead tissue; [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Unspecialized / undifferentiated cells",
+                "alts": ["unspecialized", "undifferentiated"]
+              },
+              {
+                "label": "Differentiate into heart muscle / divide by mitosis",
+                "alts": ["differentiate into cardiac muscle", "specialize into heart cells", "divide by mitosis", "replace dead tissue"]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B10c-ii",
+          "ref": "(c)(ii)",
+          "prompt": "Explain why using stem cells from the same person is better than from another person.",
+          "marks": 2,
+          "type": "short",
+          "scheme": "1. Cells have identical DNA / antigens;\n2. No risk of immune rejection (no need for immunosuppressant drugs); [2 marks]",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Identical DNA / antigens",
+                "alts": ["identical dna", "same dna", "same antigens", "genetically identical"]
+              },
+              {
+                "label": "No immune rejection",
+                "alts": ["no immune rejection", "not rejected", "no immunosuppressant drugs"]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

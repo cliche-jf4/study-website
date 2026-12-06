@@ -1,0 +1,424 @@
+{
+  "id": "phys-momentum-moment",
+  "subject": "physics",
+  "title": "Momentum and Moment",
+  "files": [
+    "subjects/physics/blank-worksheets/PDF Momentum and Moment.pdf",
+    "subjects/physics/solved-worksheets/PDF Momentum and Moment_completed.pdf"
+  ],
+  "source": "subjects/physics/solved-worksheets/PDF Momentum and Moment_completed.pdf",
+  "groups": [
+    {
+      "id": "1",
+      "title": "Question 1",
+      "context": "Photograph C shows how a student can use a claw hammer to pull a nail from a piece of wood.\n(a) The mass of the hammer is 0.454 kg.",
+      "figures": [
+        "assets/quiz-img/phys-momentum-moment-q-p1-i1.jpeg"
+      ],
+      "parts": [
+        {
+          "id": "1a-i",
+          "ref": "(a)(i)",
+          "prompt": "Calculate the weight of the hammer.",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 4.45,
+            "tol": 0.1,
+            "alts": [
+              4.5,
+              4.4492
+            ],
+            "units": [
+              "N"
+            ],
+            "working": [
+              {
+                "label": "W = m g (0.454 x 9.8)",
+                "alts": [
+                  "w = m g",
+                  "weight = mass x g",
+                  "0.454 x 9.8",
+                  "0.454 x 10"
+                ]
+              }
+            ]
+          },
+          "scheme": "1(a)(i) W = m g = 0.454 x 9.8 = 4.45 N (about 4.5 N)"
+        },
+        {
+          "id": "1a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "From what point does this weight act?",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Centre of gravity / centre of mass",
+                "alts": [
+                  "centre of gravity",
+                  "centre of mass",
+                  "center of gravity",
+                  "center of mass"
+                ]
+              }
+            ]
+          },
+          "scheme": "1(a)(ii) At its centre of gravity (centre of mass)."
+        },
+        {
+          "id": "1b-i",
+          "ref": "(b)(i)",
+          "prompt": "Photograph D shows the directions of two other forces on the hammer. Draw an arrow on photograph D to show the force on the nail from the hammer.",
+          "marks": 2,
+          "type": "draw",
+          "figures": [
+            "assets/quiz-img/phys-momentum-moment-q-p1-i1.jpeg"
+          ],
+          "answer": {
+            "points": [
+              {
+                "label": "Arrow drawn at the claw acting on the nail",
+                "alts": [
+                  "arrow at claw"
+                ],
+                "marks": 1
+              },
+              {
+                "label": "Arrow pointing upwards (opposite to F2)",
+                "alts": [
+                  "upwards"
+                ],
+                "marks": 1
+              }
+            ]
+          },
+          "scheme": "1(b)(i) Upward force on the nail from the hammer drawn at the claw (Newton's third law)."
+        },
+        {
+          "id": "1b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Suggest two ways that the student could increase the moment on the hammer.",
+          "marks": 2,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Apply a larger force / push harder",
+                "alts": [
+                  "push harder",
+                  "larger force",
+                  "increase force",
+                  "greater force"
+                ]
+              },
+              {
+                "label": "Increase perpendicular distance from pivot",
+                "alts": [
+                  "further from pivot",
+                  "larger distance",
+                  "longer handle",
+                  "hold handle further",
+                  "increase distance"
+                ]
+              }
+            ]
+          },
+          "scheme": "1(b)(ii) 1 Push harder on the handle (larger force).\n2 Hold/use the handle further from the pivot (larger perpendicular distance)."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Question 2",
+      "context": "A picture in the student's textbook shows two fishermen using a pole to carry some fish.",
+      "figures": [
+        "assets/quiz-img/phys-momentum-moment-q-p2-i3.png"
+      ],
+      "parts": [
+        {
+          "id": "2",
+          "ref": "2",
+          "prompt": "Fisherman A and fisherman B feel different forces on their shoulders. Use ideas about moments to explain why fisherman A feels the larger force.",
+          "marks": 3,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Fish hangs closer to A (larger distance from B)",
+                "alts": [
+                  "closer to A",
+                  "smaller distance from A",
+                  "larger distance from B",
+                  "larger moment arm"
+                ]
+              },
+              {
+                "label": "Taking moments about B, moments must balance",
+                "alts": [
+                  "moments about B",
+                  "balance moments",
+                  "clockwise equals anticlockwise",
+                  "total moment zero"
+                ]
+              },
+              {
+                "label": "A provides a larger upward force / B supports less weight",
+                "alts": [
+                  "A larger upward force",
+                  "A larger force",
+                  "B supports less"
+                ]
+              }
+            ]
+          },
+          "scheme": "2. The fish hangs closer to A than to B. Taking moments about B, the weight of the fish has a larger moment arm, so A must provide a larger upward force to balance it; B therefore supports less of the weight."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Question 3",
+      "context": "(a) A boy of mass 43.2 kg runs and jumps onto a stationary skateboard. The boy lands on the skateboard with a horizontal velocity of 4.10 m/s.",
+      "figures": [
+        "assets/quiz-img/phys-momentum-moment-q-p2-i5.png"
+      ],
+      "parts": [
+        {
+          "id": "3a-i",
+          "ref": "(a)(i)",
+          "prompt": "State the relationship between momentum, mass and velocity.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "momentum = mass x velocity",
+                "alts": [
+                  "momentum = mass x velocity",
+                  "momentum equals mass times velocity",
+                  "p = m v",
+                  "p = mv"
+                ]
+              }
+            ]
+          },
+          "scheme": "3(a)(i) momentum = mass x velocity  (p = m v)"
+        },
+        {
+          "id": "3a-ii",
+          "ref": "(a)(ii)",
+          "prompt": "The skateboard has a mass of 2.50 kg. Using ideas about conservation of momentum, calculate the combined velocity of the boy and skateboard just after the boy lands on it.",
+          "marks": 4,
+          "type": "numeric",
+          "answer": {
+            "value": 3.88,
+            "tol": 0.05,
+            "alts": [
+              3.875
+            ],
+            "units": [
+              "m/s"
+            ],
+            "working": [
+              {
+                "label": "m v = (m + M) V",
+                "alts": [
+                  "m v = m + M",
+                  "conservation of momentum",
+                  "43.2 x 4.10"
+                ]
+              },
+              {
+                "label": "Initial momentum 177.1 kg m/s",
+                "alts": [
+                  "177.1",
+                  "177.12"
+                ]
+              },
+              {
+                "label": "Combined mass 45.7 kg",
+                "alts": [
+                  "45.7",
+                  "43.2 + 2.5"
+                ]
+              }
+            ]
+          },
+          "scheme": "3(a)(ii) m v = (m + M) V\nV = (43.2 x 4.10) / (43.2 + 2.50) = 177.1 / 45.7 = 3.88 m/s"
+        },
+        {
+          "id": "3b",
+          "ref": "(b)",
+          "prompt": "The boy holds a heavy ball as he stands on a stationary skateboard. The boy throws the ball forwards while still standing on the skateboard. Explain what happens to the boy and the skateboard.",
+          "marks": 2,
+          "type": "short",
+          "figures": [
+            "assets/quiz-img/phys-momentum-moment-q-p3-i2.jpeg"
+          ],
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "Equal backward momentum by conservation of momentum",
+                "alts": [
+                  "equal backward momentum",
+                  "conservation of momentum",
+                  "opposite momentum"
+                ]
+              },
+              {
+                "label": "Boy and skateboard move backwards",
+                "alts": [
+                  "move backwards",
+                  "recoil backwards",
+                  "roll backwards"
+                ]
+              }
+            ]
+          },
+          "scheme": "3(b) The ball gains forward momentum; by conservation of momentum the boy and skateboard gain equal backward momentum, so they move backwards."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Question 4",
+      "context": "A man uses a uniform plank to lift a block. He holds the plank horizontal. The arrows on the diagram represent three forces on the plank.",
+      "figures": [
+        "assets/quiz-img/phys-momentum-moment-q-p4-i2.png"
+      ],
+      "parts": [
+        {
+          "id": "4a",
+          "ref": "(a)",
+          "prompt": "Complete the table to identify the missing force.",
+          "marks": 1,
+          "type": "table",
+          "table": {
+            "headers": [
+              "Force",
+              "Name of force"
+            ],
+            "rows": [
+              [
+                "F",
+                "force of man pushing down on the plank"
+              ],
+              [
+                "1200 N",
+                "weight of block"
+              ],
+              [
+                "200 N",
+                {
+                  "input": true,
+                  "label": "weight of plank",
+                  "answer": [
+                    "weight of plank",
+                    "weight of the plank"
+                  ]
+                }
+              ]
+            ]
+          },
+          "scheme": "4(a) 200 N = weight of plank"
+        },
+        {
+          "id": "4b-i",
+          "ref": "(b)(i)",
+          "prompt": "State the equation linking moment, force and perpendicular distance from the pivot.",
+          "marks": 1,
+          "type": "short",
+          "answer": {
+            "mode": "all",
+            "points": [
+              {
+                "label": "moment = force x perpendicular distance",
+                "alts": [
+                  "moment = force x perpendicular distance",
+                  "moment = force x distance",
+                  "moment equals force times distance"
+                ]
+              }
+            ]
+          },
+          "scheme": "4(b)(i) moment = force x perpendicular distance from pivot"
+        },
+        {
+          "id": "4b-ii",
+          "ref": "(b)(ii)",
+          "prompt": "Calculate the clockwise moment of the block about the pivot.",
+          "marks": 2,
+          "type": "numeric",
+          "answer": {
+            "value": 900,
+            "tol": 5,
+            "units": [
+              "N m",
+              "Nm"
+            ],
+            "working": [
+              {
+                "label": "1200 x 0.75",
+                "alts": [
+                  "1200 x 0.75",
+                  "force x distance"
+                ]
+              }
+            ]
+          },
+          "scheme": "4(b)(ii) clockwise moment = 1200 x 0.75 = 900 N m"
+        },
+        {
+          "id": "4c",
+          "ref": "(c)",
+          "prompt": "Calculate the force of the man pushing down on the plank.",
+          "marks": 4,
+          "type": "numeric",
+          "answer": {
+            "value": 333,
+            "tol": 10,
+            "alts": [
+              330,
+              333.3
+            ],
+            "units": [
+              "N"
+            ],
+            "working": [
+              {
+                "label": "F x 2.25 + 200 x 0.75",
+                "alts": [
+                  "2.25",
+                  "200 x 0.75",
+                  "150"
+                ]
+              },
+              {
+                "label": "Equates clockwise and anticlockwise moments (= 900)",
+                "alts": [
+                  "900",
+                  "clockwise = anticlockwise"
+                ]
+              },
+              {
+                "label": "750 / 2.25",
+                "alts": [
+                  "750 / 2.25",
+                  "750"
+                ]
+              }
+            ]
+          },
+          "scheme": "4(c) F x 2.25 + 200 x 0.75 = 1200 x 0.75  -> F = 750/2.25 = 333 N (about 330 N)"
+        }
+      ]
+    }
+  ]
+}

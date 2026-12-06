@@ -1,0 +1,447 @@
+# chapter-1-cells-and-substances-answer-key.pdf  (15 pages)
+
+===== PAGE 1 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[20|B|#1a365d] Edexcel IGCSE Biology — Chapter 1 Practice Paper
+[11|-|#718096] Topic: Cells, Organelles, Movement of Substances & Enzymes (Fully Solved with Mark Scheme)
+[8|-|#718096] Page 1
+
+===== PAGE 2 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[14|B|#1a365d] Question 1: Plant Cell Structure & Organelle Functions [CHPTER-1
+[14|B|#1a365d] PRACTICE PAPER & MS]
+[10|-|#2d3748] A 3-dimensional diagram represents a plant cell showing key internal organelles labeled A, B, C, D, and E
+[10|-|#2d3748] (chloroplast).
+[10|B|#2d3748] (a) Name the structures labelled A, B, C, and D. [4 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] A: Vacuole (large central vacuole containing cell sap)
+[10|B|#1a365d] B: Nucleus (contains genetic material/DNA)
+[10|B|#1a365d] C: Cell wall (made of cellulose, provides structural support)
+[10|B|#1a365d] D: Cell membrane (selectively permeable, controls movement of substances in/out)
+[10|B|#c53030] Mark Allocation: [4 marks: 1 mark for each correctly identified organelle]
+[10|B|#2d3748] (b)(i) Give the letter of another structure shown in the diagram but not found in animal cells. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Letter C (Cell wall) OR Letter A (Vacuole).
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (b)(ii) Explain why some plant cells contain many chloroplasts, some plant cells contain few
+[10|B|#2d3748] chloroplasts, and some plant cells contain no chloroplasts. [3 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] • Chloroplasts contain chlorophyll to absorb light for photosynthesis.
+[10|-|#1a365d] • Many chloroplasts: Found in palisade mesophyll cells near the upper leaf surface, which receive high light
+[10|-|#1a365d] intensity.
+[10|-|#1a365d] • Few chloroplasts: Found in spongy mesophyll or guard cells, which receive less light.
+[10|-|#1a365d] • No chloroplasts: Found in root cells (grow underground where there is no sunlight) or upper epidermal cells
+[10|-|#1a365d] (transparent to let light pass through).
+[10|B|#c53030] Mark Allocation: [3 marks: max 3 for referencing photosynthesis/light requirement + distribution across
+[10|B|#c53030] palisade, spongy, and root cells]
+[10|B|#2d3748] (c) Ribosomes are found in plant cells and in animal cells. Name the process that occurs at the
+[10|B|#2d3748] ribosomes. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Protein synthesis (or translation).
+[10|B|#c53030] Mark Allocation: [1 mark]
+[8|-|#718096] Page 2
+
+===== PAGE 3 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[14|B|#1a365d] Question 2: Diffusion of Food Dye in Agar Jelly [JUNE-2019 PAPER-1B
+[14|B|#1a365d] Q1]
+[10|-|#2d3748] A student investigated the effect of concentration on the rate of diffusion. Different concentrations of coloured
+[10|-|#2d3748] food dye (0.1%, 0.2%, 0.3%, 0.4%, 0.5%) were placed into 5 wells cut in agar plates. The diameter of the
+[10|-|#2d3748] coloured circle was measured after 24 hours across 3 separate plates.
+[10|B|#2d3748] (a) Describe what is meant by the term diffusion. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] Net movement of particles (molecules/ions) from a region of higher concentration to a region of lower
+[10|B|#1a365d] concentration down a concentration gradient.
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (b)(i) Calculate the average diameter for 0.2% concentration of food dye. [2 marks]
+[10|B|#2d3748] Results for 0.2%: Plate 1 = 1.5 cm, Plate 2 = 1.4 cm, Plate 3 = 1.4 cm.
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Working: Average = (1.5 + 1.4 + 1.4) ÷ 3 = 4.3 ÷ 3 = 1.43 cm (or 1.4 cm).
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for correct working (4.3 ÷ 3), 1 mark for final answer 1.43/1.4]
+[10|B|#2d3748] (b)(ii) Describe the effect of food dye concentration on diffusion. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] 1. As food dye concentration increases, the diameter of the diffusion circle / diffusion rate increases.
+[10|-|#1a365d] 2. The rate of increase slows down / levels off at higher concentrations (e.g. between 0.4% and 0.5%, diameter
+[10|-|#1a365d] remains at ~1.9–2.0 cm).
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for general trend, 1 mark for levelling off/non-linear relationship]
+[10|B|#2d3748] (b)(iii) Explain the relationship between food dye concentration and diffusion. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] Higher food dye concentration contains more dye molecules/particles per unit volume, creating a steeper
+[10|B|#1a365d] concentration gradient between the well and the agar jelly, which drives faster net movement of particles.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for more particles/molecules, 1 mark for steeper concentration gradient]
+[10|B|#2d3748] (c) State two variables that the student should control in this experiment to ensure that the results are
+[10|B|#2d3748] valid. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] • Volume of food dye solution added to each well.
+[10|-|#1a365d] • Depth / thickness / concentration of the agar jelly.
+[10|-|#1a365d] • Size / diameter / depth of the wells.
+[10|-|#1a365d] • Temperature of the room/incubator.
+[10|-|#1a365d] • Time left before measuring (24 hours).
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for each valid controlled variable]
+[8|-|#718096] Page 3
+
+===== PAGE 4 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[14|B|#1a365d] Question 3: Surface Area to Volume Ratio and Diffusion in Agar Cubes
+[14|B|#1a365d] [JAN-2017 PAPER-1B Q9]
+[10|-|#2d3748] A student investigated the effect of cube size on diffusion rate. Three agar jelly cubes (Cube A: 2×2×2 cm,
+[10|-|#2d3748] Cube B: 1×1×1 cm, Cube C: 0.5×0.5×0.5 cm) were placed in a red dye solution for 5 minutes, removed, cut in
+[10|-|#2d3748] half, and examined.
+[10|B|#2d3748] (a) Why should the student wear safety glasses during this experiment? [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] To protect eyes from chemical splash / prevent blindness / eye damage from acid/dye.
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (b) Name the process by which the red dye enters the agar cubes. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Diffusion: Red dye particles move from an area of high concentration in solution to low concentration inside the
+[10|-|#1a365d] agar cube.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for diffusion, 1 mark for high to low concentration]
+[10|B|#2d3748] (c) State the distance the red dye entered each cube in 5 minutes. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] 1 mm (or 0.1 cm).
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (d)(i) Calculate the surface area of Cube A (2×2×2 cm). [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Working: Cube A has 6 sides. Each side area = 2 cm × 2 cm = 4 cm².
+[10|-|#1a365d] Total Surface Area = 6 × 4 cm² = 24 cm² (or 2400 mm²).
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for correct number 24, 1 mark for correct unit cm² or mm²]
+[10|B|#2d3748] (d)(ii) Calculate the volume of Cube A. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Working: Volume = 2 cm × 2 cm × 2 cm = 8 cm³ (or 8000 mm³).
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for number 8, 1 mark for unit cm³ or mm³]
+[10|B|#2d3748] (e) Complete the table by putting one tick in each row for Cube A, B, or C. [3 marks]
+[9|B|#ffffff] Statement
+[9|B|#ffffff] Cube A
+[9|B|#ffffff] Cube B
+[9|B|#ffffff] Cube C
+[9|-|#2d3748] Largest surface area
+[9|-|#2d3748] 
+[9|-|#2d3748] Largest surface area to volume ratio
+[9|-|#2d3748] 
+[9|-|#2d3748] Greatest proportion of cube coloured red
+[9|-|#2d3748] 
+[8|-|#718096] Page 4
+
+===== PAGE 5 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] See table above.
+[10|B|#c53030] Mark Allocation: [3 marks: 1 mark for each correct tick]
+[10|B|#2d3748] (f) Explain how this experiment can be used to understand the need for transport systems in larger
+[10|B|#2d3748] organisms such as humans. [3 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] 1. Larger organisms (like humans) have a much smaller surface area to volume ratio than smaller organisms.
+[10|-|#1a365d] 2. Simple diffusion across the body surface is too slow and inefficient to reach deep internal cells.
+[10|-|#1a365d] 3. Therefore, large organisms require specialized internal transport systems (e.g. circulatory system / mass flow) to
+[10|-|#1a365d] transport oxygen and nutrients rapidly to all body tissues.
+[10|B|#c53030] Mark Allocation: [3 marks: 1 mark for smaller SA:Vol ratio in large organisms, 1 mark for diffusion being too
+[10|B|#c53030] slow, 1 mark for need for circulatory system/mass flow]
+[8|-|#718096] Page 5
+
+===== PAGE 6 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[14|B|#1a365d] Question 4: Osmosis in Onion Epidermal Cells & Red Blood Cells
+[14|B|#1a365d] [JAN-2014 PAPER-1B Q8]
+[10|-|#2d3748] Onion epidermal cells were photographed in distilled water, and then in concentrated salt solution.
+[10|B|#2d3748] (a) Describe the differences in the appearance of the cells in concentrated salt solution compared with
+[10|B|#2d3748] distilled water. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] • Cells in salt solution are flaccid / plasmolysed / shrunken.
+[10|-|#1a365d] • The cytoplasm and cell membrane pull away from the rigid cell wall, leaving clear gaps.
+[10|-|#1a365d] • In distilled water, cells are turgid with cytoplasm pressing firmly against the cell wall.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for shrunken/plasmolysed, 1 mark for cytoplasm pulling away from cell
+[10|B|#c53030] wall]
+[10|B|#2d3748] (b) What is meant by the term osmosis? [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] Net movement of water molecules from a dilute solution (higher water potential) to a concentrated solution (lower
+[10|-|#1a365d] water potential) across a selectively permeable membrane.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for water movement down water potential gradient, 1 mark for selectively
+[10|B|#c53030] permeable membrane]
+[10|B|#2d3748] (c) Explain what happens to the cells in concentrated salt solution to change their appearance. [3
+[10|B|#2d3748] marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] 1. Water leaves the vacuole/cytoplasm by osmosis.
+[10|-|#1a365d] 2. Water moves down the water potential gradient from high water concentration inside the cell to low water
+[10|-|#1a365d] concentration outside.
+[10|-|#1a365d] 3. Loss of water decreases cell volume, causing the cell membrane to shrink away from the cell wall (plasmolysis).
+[10|B|#c53030] Mark Allocation: [3 marks: max 3 for water leaves cell + osmosis down gradient + plasmolysis/membrane
+[10|B|#c53030] shrinks away]
+[10|B|#2d3748] (d)(i) Describe and explain what red blood cells would look like in distilled water. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Appearance & Explanation: The red blood cells will swell and burst (lyse). Water enters the cell by osmosis down
+[10|-|#1a365d] a water potential gradient, and because animal cells lack a cell wall, they cannot withstand the turgor pressure and
+[10|-|#1a365d] burst.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for cells burst, 1 mark for water enters / no cell wall]
+[10|B|#2d3748] (d)(ii) Describe and explain what red blood cells would look like in concentrated salt solution. [2 marks]
+[8|-|#718096] Page 6
+
+===== PAGE 7 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Appearance & Explanation: The red blood cells will shrink and become crenated / buckled. Water leaves the
+[10|-|#1a365d] cell cytoplasm by osmosis into the surrounding concentrated salt solution.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for shrunken/crenated, 1 mark for water leaves cell]
+[14|B|#1a365d] Question 5: Levels of Organisation in Living Organisms [JAN-2014
+[14|B|#1a365d] PAPER-2B Q5]
+[10|B|#2d3748] (a) Complete the table below to show the level of organisation for each example. [4 marks]
+[9|B|#ffffff] Example
+[9|B|#ffffff] Organelle
+[9|B|#ffffff] Organ
+[9|B|#ffffff] System
+[9|-|#2d3748] Nucleus
+[9|-|#2d3748] ()
+[9|-|#2d3748] Circulation
+[9|-|#2d3748] 
+[9|-|#2d3748] Chloroplast
+[9|-|#2d3748] 
+[9|-|#2d3748] Leaf
+[9|-|#2d3748] 
+[9|-|#2d3748] Bulb
+[9|-|#2d3748] 
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] See table above.
+[10|B|#c53030] Mark Allocation: [4 marks: 1 mark for each correct tick]
+[10|B|#2d3748] (b) Place the following human structures in order of size from smallest to largest: liver, red blood cell,
+[10|B|#2d3748] eye, white blood cell, kidney. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Smallest → Largest Order:
+[10|-|#1a365d] 1. Red blood cell (smallest, ~7 µm)
+[10|-|#1a365d] 2. White blood cell (~12–15 µm)
+[10|-|#1a365d] 3. Eye (~2.4 cm)
+[10|-|#1a365d] 4. Kidney (~11 cm)
+[10|-|#1a365d] 5. Liver (largest, ~15–20 cm)
+[10|B|#c53030] Mark Allocation: [2 marks: all 5 correct = 2 marks, 3 correct = 1 mark]
+[8|-|#718096] Page 7
+
+===== PAGE 8 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[14|B|#1a365d] Question 6: Potato Chips Osmosis Investigation [JUNE-2014 PAPER-1BR
+[14|B|#1a365d] Q8]
+[10|-|#2d3748] 90 cm³ of glucose solution of different concentrations (0.0 to 1.0 mol/dm³) was added to six plastic cups. One
+[10|-|#2d3748] potato chip of identical initial mass/dimensions was added to each cup. After 12 hours, the chips were removed
+[10|-|#2d3748] and the remaining solution volume was measured.
+[10|B|#2d3748] (a) What is meant by the term osmosis? [3 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] Net movement of water molecules from a region of higher water concentration (dilute solution) to a lower water
+[10|B|#1a365d] concentration (concentrated solution) across a selectively permeable membrane.
+[10|B|#c53030] Mark Allocation: [3 marks: 1 mark for water, 1 mark for high conc of water to low conc of water, 1 mark for
+[10|B|#c53030] selectively permeable membrane]
+[10|B|#2d3748] (b)(i) Graph showing volume of solution remaining after 12 hours. [5 marks]
+[IMG assets/quiz-img/bio-ch1-p8-i0.png 403x252 @y=290]
+[8|-|#718096] Figure 6.1: Volume of glucose solution remaining in cup after 12 hours.
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Graph Plotting Criteria:
+[10|-|#1a365d] • S (Scale): Linear axes covering >50% of grid.
+[10|-|#1a365d] • L (Line): Straight line segments joining points accurately with a ruler.
+[10|-|#1a365d] • A (Axes): Glucose concentration on X-axis (0.0–1.0 mol/dm³), Volume on Y-axis (80–100 cm³).
+[10|-|#1a365d] • P (Plotting): All points plotted accurately: (0.0, 84), (0.2, 88), (0.4, 93), (0.6, 95), (0.8, 95), (1.0, 95).
+[10|B|#c53030] Mark Allocation: [5 marks: Scale, Line, Axes 1 & 2, Points]
+[10|B|#2d3748] (b)(ii) Use your graph to estimate the concentration of the cytoplasm in the potato cells. [1 mark]
+[8|-|#718096] Page 8
+
+===== PAGE 9 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] ~0.28 mol/dm³ (the concentration where remaining solution volume equals initial 90 cm³, indicating no net osmosis).
+[10|B|#c53030] Mark Allocation: [1 mark: allow 0.26–0.30 mol/dm³ based on graph intersection at 90 cm³]
+[10|B|#2d3748] (b)(iii) Tick the boxes to show the cups in which the potato chips lost water. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Cups 3, 4, 5, and 6 (where final solution volume > 90 cm³, proving water exited the potato cells into the cup).
+[10|B|#c53030] Mark Allocation: [1 mark: all 4 cups correctly identified]
+[10|B|#2d3748] (c)(i) Name the independent variable in this investigation. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Concentration of glucose solution (mol/dm³).
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (c)(ii) Name a controlled variable in this investigation. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] Initial volume of solution (90 cm³) OR mass/shape/surface area of potato chips OR temperature OR time (12 hours).
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (c)(iii) Suggest two reasons why the volume of solution measured by the student may not be accurate.
+[10|B|#2d3748] [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] 1. Water remaining on the surface of the potato chip when removed.
+[10|-|#1a365d] 2. Liquid remaining inside the cup or spilled during measuring.
+[10|-|#1a365d] 3. Evaporation of water from the uncovered plastic cups over 12 hours.
+[10|-|#1a365d] 4. Parallax error / using an imprecise measuring container.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for each valid source of error]
+[10|B|#2d3748] (c)(iv) Suggest a piece of apparatus that could be used to give a precise measurement of the volume
+[10|B|#2d3748] left. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Measuring cylinder (or burette / volumetric pipette / syringe).
+[10|B|#c53030] Mark Allocation: [1 mark]
+[8|-|#718096] Page 9
+
+===== PAGE 10 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[14|B|#1a365d] Question 7: Osmosis in De-shelled Chicken Eggs [JUNE-2014
+[14|B|#1a365d] PAPER-1BR Q9]
+[10|-|#2d3748] Three chicken eggs were placed in dilute acid to dissolve their outer shells, leaving intact single-cell
+[10|-|#2d3748] membranes. The eggs (original mass 60 g each) were weighed, placed in distilled water, 5% salt solution, and
+[10|-|#2d3748] 15% salt solution for 15 minutes, and reweighed.
+[10|B|#2d3748] (a)(i) Name the dependent variable in this experiment. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] Final mass of egg / Change in mass / Percentage change in mass.
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (a)(ii) Explain the result for the egg placed in distilled water. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Explanation: The mass increased (from 60 g to 64 g) because water entered the egg cell by osmosis down a
+[10|-|#1a365d] water potential gradient from the dilute distilled water into the concentrated egg cytoplasm.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for water in, 1 mark for high conc to low conc of water / osmosis]
+[10|B|#2d3748] (b)(i) Calculate the percentage change in mass for the egg placed in 15% salt solution. [2 marks]
+[10|B|#2d3748] Original mass = 60 g, Final mass = 54 g.
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Working: Change in mass = 54 g - 60 g = -6 g.
+[10|-|#1a365d] Percentage Change = (-6 ÷ 60) × 100 = -10%.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for calculating -6 g change, 1 mark for final -10%]
+[10|B|#2d3748] (b)(ii) Complete the bar graph for the egg in 15% salt solution. [1 mark]
+[IMG assets/quiz-img/bio-ch1-p10-i0.png 378x227 @y=468]
+[8|-|#718096] Figure 7.1: Percentage change in egg mass across solutions.
+[8|-|#718096] Page 10
+
+===== PAGE 11 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] Bar drawn downwards to -10% for 15% salt solution.
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (c) Give one way in which osmosis differs from diffusion. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] Osmosis involves the movement of water molecules only AND requires a selectively permeable membrane.
+[10|B|#c53030] Mark Allocation: [1 mark]
+[8|-|#718096] Page 11
+
+===== PAGE 12 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[14|B|#1a365d] Question 8: Plant Cell Identification & Thistle Funnel Osmosis [JUNE-2015
+[14|B|#1a365d] PAPER-2BR Q4]
+[10|B|#2d3748] (a)(i) Which type of cell does the cell diagram show? [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] D: A plant cell (contains cell wall, chloroplasts, and large central vacuole).
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (a)(ii) Which statement is correct for the process of osmosis regarding concentration gradient and ATP
+[10|B|#2d3748] usage? [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] A: 1 only (Osmosis requires a concentration gradient; it is a passive process that does NOT use ATP).
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (b) Draw a labelled diagram showing how to assemble apparatus (thistle funnel, sugar solution, water,
+[10|B|#2d3748] membrane, ruler, stop clock) to investigate rate of osmosis. [4 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Apparatus Setup Points:
+[10|-|#1a365d] 1. Thistle funnel filled with concentrated sugar solution.
+[10|-|#1a365d] 2. Selectively permeable membrane tied securely across the wide base of the thistle funnel.
+[10|-|#1a365d] 3. Funnel inverted and immersed in a beaker containing pure water.
+[10|-|#1a365d] 4. Vertical glass tube clamped alongside a ruler to measure the height of liquid rise over time.
+[10|B|#c53030] Mark Allocation: [4 marks: 1 mark for beaker with water & sugar in funnel, 1 mark for membrane separating
+[10|B|#c53030] solutions, 1 mark for ruler by tube, 1 mark for liquid level shown]
+[10|B|#2d3748] (c) Calculate the rate of osmosis in mm per minute that would occur for a sucrose concentration of
+[10|B|#2d3748] 2.5%. [2 marks]
+[IMG assets/quiz-img/bio-ch1-p12-i0.png 378x227 @y=487]
+[8|-|#718096] Page 12
+
+===== PAGE 13 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[8|-|#718096] Figure 8.1: Rate of osmosis vs sucrose concentration.
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Working: From graph at 2.5% sucrose concentration, rate = 42 mm per hour.
+[10|-|#1a365d] Rate in mm per minute = 42 ÷ 60 = 0.70 mm/min.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for reading 42 from graph, 1 mark for dividing by 60 to get 0.70 mm/min]
+[14|B|#1a365d] Question 9: Cell Organelles, Magnification & Mitochondria Density
+[14|B|#1a365d] [SPECIMEN-2017 PAPER-1B Q4]
+[10|-|#2d3748] A student drew a human cheek cell under a light microscope and a magnified drawing of a mitochondrion.
+[10|B|#2d3748] (a) Name the organelle shown in the cheek cell drawing. [1 mark]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Nucleus.
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (b) The actual length of the mitochondrion is 6 µm (1 µm = 0.001 mm). The drawing measures 60 mm.
+[10|B|#2d3748] Calculate the magnification of the drawing. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Working: Convert image size to µm: 60 mm × 1000 = 60,000 µm.
+[10|-|#1a365d] Magnification = Image Size ÷ Actual Size = 60,000 µm ÷ 6 µm = ×10,000.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for converting 60 mm to 60,000 µm, 1 mark for ×10,000]
+[10|B|#2d3748] (c)(i) Calculate the mean number of mitochondria per µm³ in a heart muscle cell. [1 mark]
+[10|B|#2d3748] Heart muscle: 5,000 mitochondria per cell, mean cell volume = 15,000 µm³.
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Working: Mean density = 5,000 ÷ 15,000 = 0.33 per µm³.
+[10|B|#c53030] Mark Allocation: [1 mark]
+[10|B|#2d3748] (c)(ii) Comment on the differences in the data for the sperm and for the egg cell. [3 marks]
+[10|B|#2d3748] Sperm: Volume = 30 µm³, Total Mitochondria = 75, Density = 2.50/µm³.
+[10|B|#2d3748] Egg: Volume = 4,000,000 µm³, Total Mitochondria = 600,000, Density = 0.15/µm³.
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] 1. Sperm cell is significantly smaller in volume (30 µm³ vs 4,000,000 µm³) and contains fewer total mitochondria (75
+[10|-|#1a365d] vs 600,000).
+[10|-|#1a365d] 2. Sperm cell has a much higher concentration/density of mitochondria per unit volume (2.50 vs 0.15 per µm³).
+[10|-|#1a365d] 3. Sperm requires high rates of aerobic respiration to produce ATP/energy for the tail/flagellum to swim and
+[10|-|#1a365d] reach the egg for fertilisation.
+[10|B|#c53030] Mark Allocation: [3 marks: max 3 for sperm smaller/fewer total, higher density per volume, uses ATP for
+[10|B|#c53030] movement/swimming to egg]
+[8|-|#718096] Page 13
+
+===== PAGE 14 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[14|B|#1a365d] Question 10: Catalase Enzyme Reaction Rate & Potato Discs [JUNE-2020
+[14|B|#1a365d] PAPER-1B Q3]
+[10|-|#2d3748] Catalase enzyme breaks down hydrogen peroxide into water and oxygen (2HIOI → 2HIO + OI). A teacher
+[10|-|#2d3748] investigated the effect of potato disc number (enzyme concentration) on initial oxygen production rate.
+[10|B|#2d3748] (a) Give the expected relationship between the named independent and dependent variables. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] As the enzyme concentration (number of potato discs - independent variable) increases, the volume of oxygen
+[10|B|#1a365d] produced per minute / initial reaction rate (dependent variable) increases.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for naming variables correctly, 1 mark for direct relationship]
+[10|B|#2d3748] (b) Give two variables that the teacher controls in this demonstration. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] 1. Volume and concentration of hydrogen peroxide solution (5 cm³).
+[10|-|#1a365d] 2. pH and volume of buffer solution (5 cm³).
+[10|-|#1a365d] 3. Temperature of the water bath.
+[10|-|#1a365d] 4. Surface area / thickness (0.2 mm) / diameter of the potato discs.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for each valid controlled variable]
+[10|B|#2d3748] (c)(i) Calculate the mean volume of oxygen produced in 1 minute using 5 potato discs. [2 marks]
+[10|B|#2d3748] Readings for 5 discs: 1.2, 1.5, 0.0, 1.5 cm³.
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Working: Discard anomalous reading 0.0 cm³.
+[10|-|#1a365d] Mean = (1.2 + 1.5 + 1.5) ÷ 3 = 4.2 ÷ 3 = 1.4 cm³.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for identifying/discarding anomaly 0.0 and calculating 4.2 ÷ 3, 1 mark for
+[10|B|#c53030] 1.4 cm³]
+[10|B|#2d3748] (c)(ii) Calculate the percentage increase in mean volume of oxygen as enzyme concentration changes
+[10|B|#2d3748] from 15 to 20 discs. [2 marks]
+[10|B|#2d3748] Mean at 15 discs = 7.3 cm³, Mean at 20 discs = 8.3 cm³.
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|B|#1a365d] Working: Increase = 8.3 - 7.3 = 1.0 cm³.
+[10|-|#1a365d] Percentage Increase = (1.0 ÷ 7.3) × 100 = 13.7% (or 13.69%).
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for calculating 1.0 ÷ 7.3, 1 mark for final 13.7%]
+[10|B|#2d3748] (c)(iii) Explain the relationship between enzyme concentration and mean volume of oxygen produced in
+[10|B|#2d3748] one minute. [2 marks]
+[8|-|#718096] Page 14
+
+===== PAGE 15 =====
+[8|B|#718096] CHAPTER 1: CELLS, MOVEMENT & ENZYMES PRACTICE PAPER & ANSWER KEY
+[8|B|#718096] EDEXCEL IGCSE BIOLOGY
+[IMG assets/quiz-img/bio-ch1-p15-i0.png 378x227 @y=70]
+[8|-|#718096] Figure 10.1: Catalase rate of reaction vs potato disc count.
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] Increasing enzyme concentration provides more active sites available for substrate molecules, leading to more
+[10|B|#1a365d] frequent successful collisions between catalase active sites and hydrogen peroxide molecules, forming more
+[10|B|#1a365d] enzyme-substrate complexes per minute.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for more active sites, 1 mark for more collisions/enzyme-substrate
+[10|B|#c53030] complexes per unit time]
+[10|B|#2d3748] (d) Suggest why the teacher measures the volume of oxygen after the first minute of the reaction rather
+[10|B|#2d3748] than after 10 minutes. [2 marks]
+[10|B|#1a365d] SOLVED ANSWER & MARK SCHEME:
+[10|-|#1a365d] 1. To measure the initial / fastest rate of reaction.
+[10|-|#1a365d] 2. As time progresses, hydrogen peroxide substrate concentration drops / gets used up, making substrate
+[10|-|#1a365d] concentration a limiting factor that slows the reaction rate.
+[10|B|#c53030] Mark Allocation: [2 marks: 1 mark for measuring initial/fastest rate, 1 mark for substrate concentration
+[10|B|#c53030] dropping/used up]
+[8|-|#718096] Page 15

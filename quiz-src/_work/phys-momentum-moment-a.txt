@@ -1,0 +1,56 @@
+# PDF Momentum and Moment_completed.pdf  (4 pages)
+
+===== PAGE 1 =====
+[10|B|#ff1418] Moment and Momentum Worksheet
+[IMG assets/quiz-img/None 472x20 @y=47]
+[11|-|#000000] 1.
+[IMG assets/quiz-img/None 263x278 @y=96]
+[IMG assets/quiz-img/None 276x206 @y=166]
+[IMG assets/quiz-img/None 66x13 @y=359]
+[IMG assets/quiz-img/None 520x131 @y=382]
+[10|-|#0d268c] 1(a)(i) W = m g = 0.454 x 9.8 = 4.45 N (about 4.5 N)
+[IMG assets/quiz-img/None 481x45 @y=523]
+[10|-|#0d268c] 1(a)(ii) At its centre of gravity (centre of mass).
+[IMG assets/quiz-img/None 388x23 @y=622]
+[IMG assets/quiz-img/None 483x37 @y=654]
+[10|-|#0d268c] 1(b)(i) Upward force on the nail from the hammer drawn at the claw (Newton's third law).
+
+===== PAGE 2 =====
+[IMG assets/quiz-img/None 532x151 @y=36]
+[10|-|#0d268c] 1(b)(ii) 1 Push harder on the handle (larger force).
+[10|-|#0d268c] 2 Hold/use the handle further from the pivot (larger perpendicular distance).
+[IMG assets/quiz-img/None 463x18 @y=194]
+[11|-|#000000] 2.
+[IMG assets/quiz-img/None 228x142 @y=226]
+[IMG assets/quiz-img/None 518x193 @y=376]
+[10|-|#0d268c] 2. The fish hangs closer to A than to B. Taking moments about B, the weight of
+[10|-|#0d268c] the fish has a larger moment arm, so A must provide a larger upward force to
+[10|-|#0d268c] balance it; B therefore supports less of the weight.
+[IMG assets/quiz-img/None 377x17 @y=576]
+[11|-|#000000] 3.
+[IMG assets/quiz-img/None 146x151 @y=601]
+[10|-|#0d268c] 3(a)(i) momentum = mass x velocity  (p = m v)
+
+===== PAGE 3 =====
+[IMG assets/quiz-img/None 521x164 @y=36]
+[10|-|#0d268c] 3(a)(ii) m v = (m + M) V
+[10|-|#0d268c] V = (43.2 x 4.10) / (43.2 + 2.50) = 177.1 / 45.7 = 3.88 m/s
+[IMG assets/quiz-img/None 497x47 @y=344]
+[IMG assets/quiz-img/None 199x165 @y=423]
+[IMG assets/quiz-img/None 519x145 @y=598]
+[10|-|#0d268c] 3(b) The ball gains forward momentum; by conservation of momentum the boy and
+[10|-|#0d268c] skateboard gain equal backward momentum, so they move backwards.
+
+===== PAGE 4 =====
+[IMG assets/quiz-img/None 506x44 @y=36]
+[11|-|#000000] 4.
+[IMG assets/quiz-img/None 392x162 @y=94]
+[IMG assets/quiz-img/None 482x56 @y=265]
+[IMG assets/quiz-img/None 303x126 @y=316]
+[10|-|#0d268c] 4(a) 200 N = weight of plank
+[IMG assets/quiz-img/None 474x34 @y=454]
+[10|-|#0d268c] 4(b)(i) moment = force x perpendicular distance from pivot
+[IMG assets/quiz-img/None 482x42 @y=518]
+[10|-|#0d268c] 4(b)(ii) clockwise moment = 1200 x 0.75 = 900 N m
+[IMG assets/quiz-img/None 459x32 @y=586]
+[10|-|#0d268c] 4(c) F x 2.25 + 200 x 0.75 = 1200 x 0.75  -> F = 750/2.25 = 333 N (about 330 N)

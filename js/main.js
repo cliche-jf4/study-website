@@ -99,9 +99,12 @@ function markStreak() {
 /* ============================================================
    LIVE LIBRARY AGGREGATES — every number on screen comes from here
    ============================================================ */
+function papersFor(subject, resourceKey) {
+  return (resourceKey === "custom" ? subject.customPapers : subject.yearwisePapers) || [];
+}
 function filesIn(subject, resourceKey) {
-  if (resourceKey === "yearwise") {
-    return (subject.yearwisePapers || []).reduce(
+  if (resourceKey === "yearwise" || resourceKey === "custom") {
+    return papersFor(subject, resourceKey).reduce(
       (n, p) => n + (p.qp ? 1 : 0) + (p.ms ? 1 : 0) + (p.er ? 1 : 0),
       0
     );
@@ -124,7 +127,7 @@ function newestUpload(s) {
   RESOURCES.forEach((r) => (s.fileLinks?.[r.key] || []).flat().forEach((f) => {
     if (f && f.href && META[f.href] > latest) latest = META[f.href];
   }));
-  (s.yearwisePapers || []).forEach((p) => {
+  [...(s.yearwisePapers || []), ...(s.customPapers || [])].forEach((p) => {
     [p.qp, p.ms, p.er].forEach((href) => {
       if (href && META[href] > latest) latest = META[href];
     });
@@ -533,8 +536,10 @@ function renderModal() {
   const r = RESOURCES[currentResource];
   const subjResourceFiles = filesIn(s, r.key);
   const countLead = r.key === "yearwise"
-    ? `${(s.yearwisePapers || []).length} papers`
-    : `${s.chapters.length} chapters`;
+    ? `${papersFor(s, r.key).length} papers`
+    : r.key === "custom"
+      ? `${papersFor(s, r.key).length} compilations`
+      : `${s.chapters.length} chapters`;
   modalMainHead.innerHTML = `
     <span class="mr-icon" aria-hidden="true">${ICONS[r.key]}</span>
     <div>
@@ -557,6 +562,13 @@ function statusSummary(s) {
   return { review, mastered };
 }
 
+function solveButtonHtml(href, title, shortLabel = "Solve & Auto-Mark") {
+  if (!window.StudySolver || !window.StudySolver.getQuiz(href)) return "";
+  const st = window.StudySolver.stats(href);
+  const badge = st ? `<span class="cc-best mono">Best ${Math.round(st.bestPct * 100)}%</span>` : "";
+  return `<button type="button" class="cc-solve" data-href="${escapeHtml(href)}" data-title="${escapeHtml(title)}">${ICONS.blank}<span>${escapeHtml(shortLabel)}</span>${badge}</button>`;
+}
+
 function yearwisePaperOptions(paper) {
   return [
     { label: "Question Paper", href: paper.qp, icon: ICONS.yearwise },
@@ -565,16 +577,25 @@ function yearwisePaperOptions(paper) {
   ];
 }
 
+/* a custom compilation has no examiner report */
+function paperOptions(paper, resourceKey) {
+  const opts = yearwisePaperOptions(paper);
+  return resourceKey === "custom" ? opts.slice(0, 2) : opts;
+}
+
 function renderYearwisePapers(s, r, filter) {
-  const papers = (s.yearwisePapers || []).filter((p) => {
+  const papers = papersFor(s, r.key).filter((p) => {
     if (!filter) return true;
     const hay = `${p.label} ${p.year} ${p.session} ${p.unit}`.toLowerCase();
     return hay.includes(filter);
   });
 
   const cards = papers.map((p) => {
-    const opts = yearwisePaperOptions(p);
+    const opts = paperOptions(p, r.key);
     const avail = opts.filter((o) => o.href).length;
+    const solveBtn = solveButtonHtml(p.qp, `${s.name} · ${p.label}`);
+    const st = window.StudySolver ? window.StudySolver.stats(p.qp) : null;
+    const bestTxt = st ? ` · <span class="ok">Best ${Math.round(st.bestPct * 100)}%</span>` : "";
     const fileBtns = opts.map((opt) => {
       if (!opt.href) {
         return `<button type="button" class="cc-file is-unavailable" disabled title="Not available for this session" data-tip="Not available for this session">${opt.icon}<span>${opt.label}</span></button>`;
@@ -589,28 +610,34 @@ function renderYearwisePapers(s, r, filter) {
         <div class="cc-fab" aria-hidden="true">${ICONS[r.key]}</div>
         <div class="cc-body">
           <div class="cc-name">${escapeHtml(p.label)}</div>
-          <div class="cc-meta"><span class="ok">${avail} ${avail === 1 ? "file" : "files"} ready</span> · ${tags}</div>
+          <div class="cc-meta"><span class="ok">${avail} ${avail === 1 ? "file" : "files"} ready</span> · ${tags}${bestTxt}</div>
         </div>
         <div class="cc-arrow" aria-hidden="true">${opts.length}▾</div>
-        <div class="cc-files">${fileBtns}</div>
+        <div class="cc-files">${solveBtn}${fileBtns}</div>
       </div>`;
   });
 
   chapterList.innerHTML = cards.length
     ? cards.join("")
-    : (s.yearwisePapers || []).length
+    : papersFor(s, r.key).length
       ? `<div class="chapter-list-empty">No papers match “${escapeHtml(filter)}”</div>`
-      : `<div class="chapter-list-empty">No past papers uploaded yet for this subject.</div>`;
+      : `<div class="chapter-list-empty">No ${r.key === "custom" ? "custom papers" : "past papers"} uploaded yet for this subject.</div>`;
 
   chapterList.querySelectorAll(".chapter-card").forEach((card) => {
     const act = (e) => {
+      const solveBtn = e.target.closest(".cc-solve");
+      if (solveBtn) {
+        e.preventDefault();
+        window.StudySolver?.open(solveBtn.dataset.href, solveBtn.dataset.title);
+        return;
+      }
       const fileBtn = e.target.closest(".cc-file");
       if (fileBtn) {
         e.preventDefault();
         if (fileBtn.disabled || !fileBtn.dataset.href) return;
         markStreak();
         openFile(`${s.name} · ${fileBtn.dataset.title}`, fileBtn.dataset.href, {
-          slug: s.slug, resKey: "yearwise", ci: -1, fileTitle: fileBtn.dataset.title,
+          slug: s.slug, resKey: r.key, ci: -1, fileTitle: fileBtn.dataset.title,
         });
         return;
       }
@@ -629,7 +656,7 @@ function renderChapters(resIndex) {
   const r = RESOURCES[resIndex != null ? resIndex : currentResource];
   const filter = modalSearch.value.trim().toLowerCase();
 
-  if (r.key === "yearwise") {
+  if (r.key === "yearwise" || r.key === "custom") {
     renderYearwisePapers(s, r, filter);
     return;
   }
@@ -651,6 +678,9 @@ function renderChapters(resIndex) {
       const fcBtn = fcFiles.length
         ? `<button type="button" class="cc-fc" data-slug="${s.slug}" data-ch="${ci}" aria-label="Study flashcards — Chapter ${ci + 1}">${ICONS.flashcards}<span>Study flashcards</span></button>`
         : "";
+      const solveBtns = (r.key === "blank" || r.key === "solved")
+        ? viewFiles.map((f) => solveButtonHtml(f.href, `${s.name} · ${f.title}`, viewFiles.length > 1 ? `Solve: ${f.title}` : "Solve & Auto-Mark")).filter(Boolean).join("")
+        : "";
       const meta = files.length
         ? `<span class="ok">${files.length} ${files.length === 1 ? "file" : "files"} ready</span>`
         : "no files yet";
@@ -671,6 +701,7 @@ function renderChapters(resIndex) {
                   title="${stTip}" data-tip="${stTip}" aria-label="Progress: ${st}">${stIcon}</button>
           <div class="cc-arrow" aria-hidden="true">${chev}</div>
           ${fileBtns ? `<div class="cc-files">${fileBtns}</div>` : ""}
+          ${solveBtns ? `<div class="cc-solve-row">${solveBtns}</div>` : ""}
            ${fcBtn ? `<div class="cc-flashcards">${fcBtn}</div>` : ""}
         </div>`;
     });
@@ -684,6 +715,13 @@ function renderChapters(resIndex) {
   chapterList.querySelectorAll(".chapter-card").forEach((card) => {
     const act = (e) => {
       if (e.target.closest(".cc-status")) return; /* progress button handles itself */
+      const solveBtn = e.target.closest(".cc-solve");
+      if (solveBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        window.StudySolver?.open(solveBtn.dataset.href, solveBtn.dataset.title);
+        return;
+      }
       const fileBtn = e.target.closest(".cc-file");
       if (fileBtn) {
         e.preventDefault();
@@ -867,10 +905,12 @@ function inferFileContext(href, explicit = null) {
         }
       }
     }
-    for (const p of (s.yearwisePapers || [])) {
-      const opt = yearwisePaperOptions(p).find((o) => o.href && (o.href === href || o.href === decoded));
-      if (opt) {
-        return { slug: s.slug, resKey: "yearwise", ci: -1, fileTitle: `${p.label} · ${opt.label}` };
+    for (const key of ["yearwise", "custom"]) {
+      for (const p of papersFor(s, key)) {
+        const opt = paperOptions(p, key).find((o) => o.href && (o.href === href || o.href === decoded));
+        if (opt) {
+          return { slug: s.slug, resKey: key, ci: -1, fileTitle: `${p.label} · ${opt.label}` };
+        }
       }
     }
   }
@@ -937,13 +977,14 @@ function renderWorkspaceTree() {
   const q = (wsSearchInput?.value || "").trim().toLowerCase();
   const prevScroll = wsChapterTree.scrollTop;
 
-  if (wsContext.resKey === "yearwise") {
-    const papers = (s.yearwisePapers || []).filter((p) =>
+  if (wsContext.resKey === "yearwise" || wsContext.resKey === "custom") {
+    const kind = wsContext.resKey === "custom" ? "Custom Papers" : "Yearwise QPs";
+    const papers = papersFor(s, wsContext.resKey).filter((p) =>
       !q || `${p.label} ${p.year} ${p.session} ${p.unit}`.toLowerCase().includes(q)
     );
     wsChapterTree.innerHTML = papers.length
       ? papers.map((p, idx) => {
-          const opts = yearwisePaperOptions(p).filter((o) => o.href);
+          const opts = paperOptions(p, wsContext.resKey).filter((o) => o.href);
           const hasCur = opts.some((o) => o.href === wsContext.href);
           const key = `yw:${idx}`;
           const expanded = Boolean(q) || hasCur || wsContext.expandedChapters.has(key);
@@ -963,14 +1004,14 @@ function renderWorkspaceTree() {
               <div class="ws-ch-row">
                 <button type="button" class="ws-ch-toggle" data-yw="${key}" aria-expanded="${expanded}">
                   <span class="ws-ch-title">${escapeHtml(p.label)}</span>
-                  <span class="ws-ch-sub mono">${opts.length} files · Yearwise QPs</span>
+                  <span class="ws-ch-sub mono">${opts.length} files · ${kind}</span>
                 </button>
                 <span class="ws-ch-chev" aria-hidden="true">${ICONS.chevron}</span>
               </div>
               ${subItems}
             </div>`;
         }).join("")
-      : `<div class="ws-tree-empty">${(s.yearwisePapers || []).length ? `No papers match “${escapeHtml(q)}”` : "No past papers uploaded yet for this subject."}</div>`;
+      : `<div class="ws-tree-empty">${papersFor(s, wsContext.resKey).length ? `No papers match “${escapeHtml(q)}”` : "No files uploaded yet for this subject."}</div>`;
     wsChapterTree.scrollTop = prevScroll;
     wsChapterTree.querySelectorAll(".ws-ch-toggle[data-yw]").forEach((btn) =>
       btn.addEventListener("click", () => {
@@ -984,7 +1025,7 @@ function renderWorkspaceTree() {
       btn.addEventListener("click", () => {
         markStreak();
         openFile(`${s.name} · ${btn.dataset.title}`, btn.dataset.href, {
-          slug: s.slug, resKey: "yearwise", ci: -1, fileTitle: btn.dataset.title,
+          slug: s.slug, resKey: wsContext.resKey, ci: -1, fileTitle: btn.dataset.title,
         });
         if (window.innerWidth <= 860) pdfWindow.classList.remove("ws-side-open");
       })
@@ -1328,6 +1369,10 @@ function openFile(title, href, explicitCtx = null) {
 
   renderWorkspaceSidebar();
   syncWsHeaderStatus();
+  const pdfSolveBtn = document.getElementById("pdfSolveBtn");
+  if (pdfSolveBtn) {
+    pdfSolveBtn.hidden = !(window.StudySolver && window.StudySolver.getQuiz(href));
+  }
 
   if (kind === "pdf") {
     if (notesData && pdfCardsView) {
@@ -1444,6 +1489,14 @@ function closeFile() {
 pdfClose.addEventListener("click", closeFile);
 pdfFallbackClose.addEventListener("click", closeFile);
 pdfOverlay.addEventListener("click", (e) => { if (e.target === pdfOverlay) closeFile(); });
+document.getElementById("pdfSolveBtn")?.addEventListener("click", () => {
+  const href = wsContext.href, title = wsContext.title;
+  closeFile();
+  window.StudySolver?.open(href, title);
+});
+document.addEventListener("studysolver:submitted", () => {
+  if (overlay.classList.contains("open") && currentSubject) renderChapters(currentResource);
+});
 
 pdfViewToggle?.querySelectorAll(".ws-mode-btn").forEach((btn) =>
   btn.addEventListener("click", () => setWorkspaceMode(btn.dataset.mode))
@@ -2327,11 +2380,20 @@ addEventListener("keydown", (e) => {
    AI STUDY ASSISTANT — Coarena Model API (OpenAI-compatible)
    ============================================================ */
 (function initAI() {
-  const AI_KEY = "coa_dd2047e264976d1e23a7f76dec94426b";
+  const AI_KEY_STORAGE = "studyhub.ai.key";
   const AI_URL = "https://coarena.ai/api/v1/chat/completions";
   const AI_FEEDBACK = "https://coarena.ai/api/v1/feedback";
   const AI_MODEL = "deepseek-v4-1-flash-1017";
   const AI_HISTORY_KEY = "studyhub.ai.v1";
+
+  function getApiKey() {
+    let key = localStorage.getItem(AI_KEY_STORAGE) || "";
+    if (!key) {
+      key = (window.prompt("Enter your Coarena API key:") || "").trim();
+      if (key) localStorage.setItem(AI_KEY_STORAGE, key);
+    }
+    return key;
+  }
   const AI_SYSTEM = "You are StudyHub's study assistant. You help students with Biology, Chemistry, Maths, and Physics. Be concise, accurate, and encouraging. Use markdown-style formatting (bold with **, lists with -, code with backticks). If you don't know something, say so honestly. Never invent facts.";
 
   const w = document.createElement("div");
@@ -2412,10 +2474,10 @@ addEventListener("keydown", (e) => {
         const fb = btn.parentElement;
         fb.querySelectorAll("button").forEach((b) => b.classList.remove("voted"));
         btn.classList.add("voted");
-        // send feedback to Coarena
+        // send feedback
         fetch(AI_FEEDBACK, {
           method: "POST",
-          headers: { "Content-Type": "application/json", "Authorization": "Bearer " + AI_KEY },
+          headers: { "Content-Type": "application/json", "Authorization": "Bearer " + getApiKey() },
           body: JSON.stringify({ request_id: msg.request_id, rating, note: null, tags: [] }),
         }).catch(() => {});
       });
@@ -2451,7 +2513,7 @@ addEventListener("keydown", (e) => {
     try {
       const res = await fetch(AI_URL, {
         method: "POST",
-        headers: { "Content-Type": "application/json", "Authorization": "Bearer " + AI_KEY },
+        headers: { "Content-Type": "application/json", "Authorization": "Bearer " + getApiKey() },
         body: JSON.stringify({
           model: AI_MODEL,
           messages: [{ role: "system", content: AI_SYSTEM }].concat(history.map((m) => ({ role: m.role, content: m.content }))),

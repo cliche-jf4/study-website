@@ -142,6 +142,16 @@ const SUBJECTS = [
       { year: 2022, session: "Jan", unit: "P2", label: "2022 Jan — Paper 2", qp: "subjects/biology/past-papers/2022_Jan_P2_QP.pdf", ms: "subjects/biology/mark-schemes/2022_Jan_P2_MS.pdf", er: null },
       { year: 2022, session: "Jan", unit: "P2R", label: "2022 Jan — Paper 2R", qp: "subjects/biology/past-papers/2022_Jan_P2R_QP.pdf", ms: "subjects/biology/mark-schemes/2022_Jan_P2R_MS.pdf", er: null },
     ],
+    /* One handpicked compilation: the 123 questions requested across 13 sessions, plus their mark scheme rows. */
+    customPapers: [
+      {
+        label: "Selected Questions — 13 sessions",
+        year: 2026, session: "Mixed", unit: "1B · 2B · 1BR · 2BR",
+        qp: "subjects/biology/selected-questions.pdf",
+        ms: "subjects/biology/selected-question-markschemes.pdf",
+        er: null,
+      },
+    ],
   },
   {
     slug: "chemistry",

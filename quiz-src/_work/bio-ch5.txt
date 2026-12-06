@@ -1,0 +1,385 @@
+# chapter-5-blood-and-blood-vessels-answer-key.pdf  (13 pages)
+
+===== PAGE 1 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[20|B|#002b5b] IGCSE Biology — Chapter 5 Merged Practice Paper
+[10|-|#666666] Comprehensive Solved Paper: Blood, Blood Vessels & Heart | Includes Diagrams & Mark Scheme Solutions
+[14|B|#002b5b] SECTION A: CHAPTER 5 — BLOOD
+[11|B|#002b5b] Question 1 (8 marks)
+[10|-|#2b2b2b] Human blood contains red blood cells and white blood cells. Different situations can cause changes in the numbers
+[10|-|#2b2b2b] of these blood cells. The table shows some of these changes:
+[10|-|#2b2b2b] • Having poor diet: Red blood cells decreases | White blood cells stays the same
+[10|-|#2b2b2b] • Living at high altitude: Red blood cells increases | White blood cells stays the same
+[10|-|#2b2b2b] • Receiving therapy for cancer: Red blood cells decreases | White blood cells decreases
+[10|B|#2b2b2b] (a) Explain why poor diet can cause a change in the number of red blood cells. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Lack of iron in the diet;
+[10|B|#005b96] 2. Iron is needed to produce haemoglobin (which is contained in red blood cells); [2 marks]
+[10|B|#2b2b2b] (b) Suggest why athletes often live at high altitude before competing in a long distance race. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Increases red blood cell count / haemoglobin level;
+[10|B|#005b96] 2. Allows more oxygen transport to muscles for aerobic respiration (producing more ATP / less lactic acid); [2
+[10|B|#005b96] marks]
+[10|B|#2b2b2b] (c) Explain how the change in the number of white blood cells during therapy for cancer could be a risk to
+[10|B|#2b2b2b] the patient. [4 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Increased risk of disease / infection;
+[10|B|#005b96] 2. Fewer lymphocytes, resulting in less antibody production;
+[10|B|#005b96] 3. Fewer phagocytes, leading to reduced phagocytosis (engulfing/ingestion of pathogens); [4 marks]
+[11|B|#002b5b] Question 2 (7 marks)
+[10|-|#2b2b2b] Components of blood have different functions.
+[10|B|#2b2b2b] (a) Complete the table by giving the missing information. [4 marks]
+[9|B|#ffffff] Component
+[9|B|#ffffff] Function
+[8|-|#2b2b2b] Red blood cells
+[8|B|#005b96] Transport oxygen / OI (as oxyhaemoglobin)
+[8|B|#005b96] White blood cells / Phagocytes
+[8|-|#2b2b2b] Engulf bacteria / phagocytosis
+[8|-|#666666] Page 1
+
+===== PAGE 2 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[8|-|#2b2b2b] Platelets
+[8|B|#005b96] Blood clotting / sealing wounds
+[8|B|#005b96] Plasma
+[8|-|#2b2b2b] Transport vitamins, minerals, glucose, urea & COI
+[10|B|#2b2b2b] (b) When a person is vaccinated, their immune system produces memory cells. Describe the role of memory
+[10|B|#2b2b2b] cells. [3 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Recognize / remember specific antigens or pathogens;
+[10|B|#005b96] 2. Lead to a faster and greater secondary immune response upon re-infection;
+[10|B|#005b96] 3. Antibodies are produced much quicker and in larger quantities; [3 marks]
+[11|B|#002b5b] Question 3 (17 marks)
+[10|-|#2b2b2b] Chemotherapy kills cancer cells but may affect hemoglobin production. Scientists investigated the effect of a drug
+[10|-|#2b2b2b] called EPO (which increases hemoglobin production) on cancer patients after chemotherapy.
+[10|B|#2b2b2b] Results: Time after EPO injection (months) vs Average Haemoglobin (g/100 cm³):
+[10|-|#2b2b2b] 0 mo: 5.0 | 1 mo: 7.6 | 2 mo: 8.2 | 3 mo: 9.3 | 4 mo: 9.8 | 5 mo: 10.2
+[IMG assets/quiz-img/bio-ch5-p2-i0.png 368x242 @y=320]
+[10|B|#2b2b2b] (a) Plot a line graph to show the relationship between time and average hemoglobin level. [5 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] S - Linear scale taking up over half grid;
+[10|B|#005b96] L - Straight line joining points accurately;
+[10|B|#005b96] A1 - Time on x-axis, Haemoglobin level on y-axis;
+[10|B|#005b96] A2 - Correct units (months, g per 100 cm³);
+[10|B|#005b96] P - All points plotted accurately; [5 marks]
+[10|B|#2b2b2b] (b) (i) Name the dependent variable in this investigation. [1 mark]
+[8|-|#666666] Page 2
+
+===== PAGE 3 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] Average haemoglobin level (in g per 100 cm³); [1 mark]
+[10|B|#2b2b2b] (ii) Explain how the scientists made sure their results were reliable. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Tested multiple patients (sample size > 1);
+[10|B|#005b96] 2. Calculated a mean / average value and checked for anomalies; [2 marks]
+[10|B|#2b2b2b] (iii) Name two biotic (living) factors that the scientists should have controlled. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Age of patients;
+[10|B|#005b96] 2. Gender / sex;
+[10|B|#005b96] 3. Body mass;
+[10|B|#005b96] 4. Stage / severity of cancer; [2 marks]
+[10|B|#2b2b2b] (c) Explain how EPO helps to reduce tiredness in chemotherapy patients. [4 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Increases red blood cell count and haemoglobin concentration;
+[10|B|#005b96] 2. More oxygen is transported to body cells/muscles;
+[10|B|#005b96] 3. Increases the rate of aerobic respiration, yielding more ATP/energy;
+[10|B|#005b96] 4. Reduces anaerobic respiration and lactic acid buildup; [4 marks]
+[10|B|#2b2b2b] (d) Explain which type of blood vessel scientists should use to obtain blood samples using a syringe. [3
+[10|B|#2b2b2b] marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Vein;
+[10|B|#005b96] 2. Lower blood pressure (won't spurt out / safer);
+[10|B|#005b96] 3. Wider lumen and thinner muscular wall (easier to penetrate);
+[10|B|#005b96] 4. Located near skin surface (easy to see and access); [3 marks]
+[11|B|#002b5b] Question 4 (5 marks)
+[10|B|#2b2b2b] (a) Name two structures found in a bacterium that are not found in a virus. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] Any two from: Cell wall, Cell membrane, Cytoplasm, Plasmids, Circular chromosome / Nucleoid, Ribosomes,
+[10|B|#005b96] Flagellum. [2 marks]
+[8|-|#666666] Page 3
+
+===== PAGE 4 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[IMG assets/quiz-img/bio-ch5-p4-i0.png 342x239 @y=61]
+[10|B|#2b2b2b] (b) Explain how this white blood cell helps to prevent bacteria from causing disease. [3 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Phagocyte ingests / engulfs / surrounds the pathogenic bacteria (phagocytosis);
+[10|B|#005b96] 2. Produces digestive enzymes (lysozymes);
+[10|B|#005b96] 3. Digests and breaks down the bacterial cell components; [3 marks]
+[11|B|#002b5b] Question 5 (6 marks)
+[10|-|#2b2b2b] Complete the passage by writing a suitable word in each blank space: [6 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] The body uses white blood cells to combat infection. One type of blood cell ingests invading bacteria and are
+[10|B|#005b96] called phagocytes [1]. After ingesting bacteria they produce enzymes [2] that digest the bacteria breaking them
+[10|B|#005b96] down. Other white blood cells are called lymphocytes [3] and they release specific molecules that bind to
+[10|B|#005b96] antigens on the surface of the pathogen. Other components of the blood are also involved in helping wounds to
+[10|B|#005b96] heal. Small cell fragments called platelets help the blood to clot [4]. This seals the wound to prevent further
+[10|B|#005b96] bleeding / blood loss [5] and prevent entry of bacteria / pathogens [6]. [6 marks]
+[14|B|#002b5b] SECTION B: CHAPTER 5 — BLOOD VESSELS & HEART
+[11|B|#002b5b] Question 1 (9 marks)
+[8|-|#666666] Page 4
+
+===== PAGE 5 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[IMG assets/quiz-img/bio-ch5-p5-i0.png 342x368 @y=61]
+[10|B|#2b2b2b] (a) Complete the table by matching each blood vessel with its correct letter (A to N). [4 marks]
+[9|B|#ffffff] Blood Vessel
+[9|B|#ffffff] Letter
+[8|-|#2b2b2b] aorta
+[8|-|#2b2b2b] C
+[8|-|#2b2b2b] hepatic vein
+[8|B|#005b96] K
+[8|-|#2b2b2b] pulmonary artery
+[8|B|#005b96] M
+[8|-|#2b2b2b] renal artery
+[8|B|#005b96] F
+[8|-|#2b2b2b] vena cava
+[8|B|#005b96] L or N
+[10|B|#2b2b2b] (b) Use letters from the diagram to answer: [3 marks]
+[10|-|#2b2b2b] (i) Which vessel contains blood with highest OI concentration?
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] B (Pulmonary vein leaving lungs); [1 mark]
+[10|-|#2b2b2b] (ii) Which vessel carries blood at highest pressure?
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] C (Aorta from left ventricle); [1 mark]
+[8|-|#666666] Page 5
+
+===== PAGE 6 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[10|-|#2b2b2b] (iii) Which vessel is an artery carrying high COI concentration?
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] M (Pulmonary artery to lungs); [1 mark]
+[10|B|#2b2b2b] (c) State two properties synthetic material should have to replace damaged arteries. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Elastic / expandable to withstand high pressure;
+[10|B|#005b96] 2. Biocompatible / non-immunogenic (does not cause immune rejection or blood clotting); [2 marks]
+[11|B|#002b5b] Question 2 (8 marks)
+[IMG assets/quiz-img/bio-ch5-p6-i0.png 342x307 @y=248]
+[10|B|#2b2b2b] (a) (i) Give letter for vena cava. [1 mark]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] C; [1 mark]
+[10|B|#2b2b2b] (ii) Give letters for chambers with oxygenated blood. [1 mark]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] E and F (Left atrium and left ventricle); [1 mark]
+[10|B|#2b2b2b] (b) Describe how the structure of the aorta is adapted for its role. [2 marks]
+[8|-|#666666] Page 6
+
+===== PAGE 7 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Thick wall containing elastic fibres and smooth muscle tissue;
+[10|B|#005b96] 2. Allows aorta to expand and recoil to withstand high blood pressure pumped from left ventricle; [2 marks]
+[10|B|#2b2b2b] (c) Blood speed table: Aorta (40.00 cm/s), Lung capillary (0.03 cm/s), Vena cava (15.00 cm/s).
+[10|B|#2b2b2b] (i) Distance = 20 cm to renal artery. Calculate time taken. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] Time = Distance / Speed = 20 cm / 40.00 cm/s = 0.5 s; [2 marks]
+[10|B|#2b2b2b] (ii) Explain how slow speed in lung capillary affects gas exchange. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Slow blood flow provides more time for gas exchange / diffusion;
+[10|B|#005b96] 2. Allows maximum oxygen uptake into blood and carbon dioxide release into alveoli; [2 marks]
+[11|B|#002b5b] Question 3 (11 marks)
+[10|B|#2b2b2b] (a) Exercise effect on heart rate in 20 children:
+[10|B|#2b2b2b] (i) Calculate average for data after exercise (total = 2722). [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] Mean = 2722 / 20 = 136.1 beats per minute; [2 marks]
+[10|B|#2b2b2b] (ii) Name child with anomalous result just before exercise. [1 mark]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] Thomas (Heart rate dropped from 98 at rest to 76 just before exercise); [1 mark]
+[10|B|#2b2b2b] (iii) Suggest why mean HR before exercise is higher than at rest. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Anticipation of exercise causes nervousness / excitement;
+[10|B|#005b96] 2. Triggers release of adrenaline hormone, increasing heart rate; [2 marks]
+[10|B|#2b2b2b] (iv) Name two controlled variables. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Intensity / duration of exercise;
+[10|B|#005b96] 2. Fitness level / age / diet of subjects; [2 marks]
+[10|B|#2b2b2b] (b) Suggest why long distance runners develop a lower resting heart rate. [4 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Regular exercise causes heart muscle to grow larger and stronger (hypertrophy);
+[10|B|#005b96] 2. Heart pumps a larger volume of blood per beat (higher stroke volume);
+[10|B|#005b96] 3. Fewer beats per minute needed to deliver required oxygen for resting aerobic respiration; [4 marks]
+[8|-|#666666] Page 7
+
+===== PAGE 8 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[11|B|#002b5b] Question 4 (11 marks)
+[10|-|#2b2b2b] Fish vs Human Circulation:
+[10|B|#2b2b2b] (a) (i) Type of vessel A:
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] Artery / Pulmonary Artery; [1 mark]
+[10|B|#2b2b2b] (ii) Type of chamber Y:
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] Atrium; [1 mark]
+[10|B|#2b2b2b] (iii) Describe how fish heart structure differs from human heart. [3 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Fish heart has only 2 chambers (1 atrium, 1 ventricle) vs 4 in humans;
+[10|B|#005b96] 2. No separation between left and right sides (no septum);
+[10|B|#005b96] 3. Operates a single circulatory system; [3 marks]
+[10|B|#2b2b2b] (b) Explain gas concentration differences leaving fish heart vs human aorta. [4 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Fish heart pumps deoxygenated blood (lower OI, higher COI) returned from body respiration;
+[10|B|#005b96] 2. Human aorta carries oxygenated blood (higher OI, lower COI) received from lungs; [4 marks]
+[10|B|#2b2b2b] (c) Explain why returning blood pressure in fish is lower than human heart. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Single circulation passes through two capillary beds (gills then body), reducing pressure;
+[10|B|#005b96] 2. Fish heart is smaller with thinner muscular walls; [2 marks]
+[11|B|#002b5b] Question 5 (9 marks)
+[10|B|#2b2b2b] (a) Describe two ways artery structure differs from vein structure. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Thicker muscular and elastic wall;
+[10|B|#005b96] 2. Narrower lumen (and no valves along its length); [2 marks]
+[10|B|#2b2b2b] (b) (i) Match blood vessels with letters: [4 marks]
+[9|B|#ffffff] Blood Vessel
+[9|B|#ffffff] Letter
+[8|-|#2b2b2b] aorta
+[8|B|#005b96] C
+[8|-|#2b2b2b] pulmonary vein
+[8|B|#005b96] B
+[8|-|#2b2b2b] hepatic artery
+[8|B|#005b96] D
+[8|-|#666666] Page 8
+
+===== PAGE 9 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[8|-|#2b2b2b] renal vein
+[8|B|#005b96] I
+[10|B|#2b2b2b] (ii) Match contents with blood vessel letter: [3 marks]
+[9|B|#ffffff] Contents of Blood Vessel
+[9|B|#ffffff] Letter
+[8|-|#2b2b2b] contains the most glucose after a meal
+[8|B|#005b96] J (Hepatic portal vein)
+[8|-|#2b2b2b] contains the least urea
+[8|B|#005b96] I (Renal vein)
+[8|-|#2b2b2b] contains the least oxygen
+[8|B|#005b96] M (Pulmonary artery)
+[11|B|#002b5b] Question 6 (15 marks)
+[IMG assets/quiz-img/bio-ch5-p9-i0.png 368x242 @y=223]
+[10|B|#2b2b2b] (a) (i) Plot graph of Altitude vs Haemoglobin mass. [5 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] S - Linear scale taking up over half grid;
+[10|B|#005b96] L - Points connected with straight lines;
+[10|B|#005b96] A1 - Altitude on x-axis, Haemoglobin on y-axis;
+[10|B|#005b96] A2 - Correct units (m, g per litre);
+[10|B|#005b96] P - All 7 points plotted accurately; [5 marks]
+[10|B|#2b2b2b] (ii) Use graph to describe effect of altitude on haemoglobin. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. From 0 to 1000 m, haemoglobin remains constant at 121 g/L;
+[10|B|#005b96] 2. Above 1000 m, haemoglobin mass increases with altitude (reaching 140 g/L at 3000 m); [2 marks]
+[10|B|#2b2b2b] (iii) Why athlete training at high altitude has better performance. [3 marks]
+[8|-|#666666] Page 9
+
+===== PAGE 10 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Higher haemoglobin mass means more oxygen carried in blood;
+[10|B|#005b96] 2. Increased aerobic respiration and ATP production in muscles;
+[10|B|#005b96] 3. Delayed onset of fatigue and less lactic acid production; [3 marks]
+[10|B|#2b2b2b] (b) (i) Two reasons for taking blood from vein rather than artery. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Lower blood pressure (less risk of profuse bleeding);
+[10|B|#005b96] 2. Located closer to skin surface and has a wider lumen; [2 marks]
+[10|B|#2b2b2b] (ii) Why blood sample cannot be taken from capillary. [1 mark]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] Capillaries are too small / narrow for needle insertion; [1 mark]
+[10|B|#2b2b2b] (iii) Why needle must be sterile. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Prevent introducing pathogens / bacteria into bloodstream;
+[10|B|#005b96] 2. Avoid risk of infection or disease; [2 marks]
+[11|B|#002b5b] Question 7 (8 marks)
+[IMG assets/quiz-img/bio-ch5-p10-i0.png 420x126 @y=392]
+[10|B|#2b2b2b] (a) (i) Organ vessel X (pulmonary artery) transports blood to: [1 mark]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] Lungs; [1 mark]
+[10|B|#2b2b2b] (ii) Two changes to blood in lungs: [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Gains oxygen / becomes oxygenated;
+[10|B|#005b96] 2. Loses carbon dioxide; [2 marks]
+[10|B|#2b2b2b] (b) Function of valve Y: [1 mark]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] Prevents backflow of blood from ventricle into atrium; [1 mark]
+[8|-|#666666] Page 10
+
+===== PAGE 11 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[10|B|#2b2b2b] (c) Cardiac cycle grid (0.1 s per square):
+[10|-|#2b2b2b] (i) Ventricle contraction duration per heartbeat:
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 3 squares × 0.1 s = 0.3 seconds; [1 mark]
+[10|-|#2b2b2b] (ii) Number of heartbeats shown:
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 3 heartbeats; [1 mark]
+[10|-|#2b2b2b] (iii) Calculate heart rate in beats per minute:
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1 heartbeat = 8 squares = 0.8 s. Heart rate = 60 / 0.8 = 75 beats per minute; [2 marks]
+[11|B|#002b5b] Question 8 (11 marks)
+[10|-|#2b2b2b] Capillary density study: 437 capillaries/mm² before training, 460 capillaries/mm² after training.
+[10|B|#2b2b2b] (a) (i) Explain how training affects athletic performance using data. [5 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Training increases capillary density (from 437 to 460 per mm²);
+[10|B|#005b96] 2. Improves oxygen and glucose supply to working muscle tissue;
+[10|B|#005b96] 3. Increases rate of aerobic respiration and ATP generation;
+[10|B|#005b96] 4. Enhances muscle contraction endurance;
+[10|B|#005b96] 5. Accelerates lactic acid removal, allowing athlete to train longer; [5 marks]
+[10|B|#2b2b2b] (ii) Two ways study could be improved: [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Test more subjects / repeat with a larger sample size;
+[10|B|#005b96] 2. Extend training duration beyond 6 weeks / test different age groups; [2 marks]
+[10|B|#2b2b2b] (b) (i) Capillary diameter = 8.0 µm, Aorta diameter = 25.0 mm. Calculate ratio. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 8.0 µm = 0.008 mm. Ratio = 25.0 / 0.008 = 3125 : 1 (or 3100 : 1 to 2 s.f.); [2 marks]
+[10|B|#2b2b2b] (ii) Explain why aorta has a thicker wall than capillary. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Aorta wall contains thick muscle and elastic tissue to withstand high pressure directly from heart;
+[10|B|#005b96] 2. Capillary wall is only one cell thick to allow rapid diffusion of substances; [2 marks]
+[11|B|#002b5b] Question 9 (12 marks)
+[10|B|#2b2b2b] (a) (i) Statement matching: [5 marks]
+[8|-|#666666] Page 11
+
+===== PAGE 12 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[9|B|#ffffff] Statement
+[9|B|#ffffff] Letter
+[8|-|#2b2b2b] contains the least carbon dioxide
+[8|B|#005b96] A (Pulmonary vein)
+[8|-|#2b2b2b] contains the most glucose after a meal
+[8|B|#005b96] G (Hepatic portal vein)
+[8|-|#2b2b2b] contains the least oxygen
+[8|B|#005b96] J (Pulmonary artery)
+[8|-|#2b2b2b] contains the least urea
+[8|B|#005b96] F (Renal vein)
+[8|-|#2b2b2b] contains blood at the highest pressure
+[8|B|#005b96] B (Aorta)
+[10|B|#2b2b2b] (ii) State two ways structure of vessel A differs from vessel J. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Vessel A (vein) has thinner wall / less muscle & elastic tissue than vessel J (artery);
+[10|B|#005b96] 2. Vessel A has a wider lumen and contains valves; [2 marks]
+[10|B|#2b2b2b] (b) Discuss conclusion that training improves performance (313 vs 349 capillaries/mm²). [5 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Capillary density increased, improving OI/glucose delivery for aerobic respiration;
+[10|B|#005b96] 2. However, study only sampled leg muscle in one person (small sample size);
+[10|B|#005b96] 3. Type of performance (sprint vs endurance) was not specified;
+[10|B|#005b96] 4. Other factors like lung capacity, stroke volume, and diet also affect performance; [5 marks]
+[11|B|#002b5b] Question 10 (8 marks)
+[IMG assets/quiz-img/bio-ch5-p12-i0.png 394x197 @y=402]
+[10|B|#2b2b2b] (a) Which statement about the ventricles is correct? [1 mark]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] A - The left ventricle wall is thick because it has to pump blood to the whole body; [1 mark]
+[10|B|#2b2b2b] (b) Explain the cause of the change in appearance of muscle tissue in diagram 2. [3 marks]
+[8|-|#666666] Page 12
+
+===== PAGE 13 =====
+[8|-|#666666] CHAPTER 5: BLOOD & CIRCULATION — PRACTICE PAPER & ANSWER KEY
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Blockage in coronary artery reduces blood supply to heart muscle;
+[10|B|#005b96] 2. Less oxygen and glucose delivered to cardiac muscle cells;
+[10|B|#005b96] 3. Reduced rate of aerobic respiration leads to cell death / tissue damage; [3 marks]
+[10|B|#2b2b2b] (c) (i) Explain why stem cells could repair a damaged heart. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Stem cells are unspecialized / undifferentiated cells;
+[10|B|#005b96] 2. Can differentiate into cardiac muscle cells and divide by mitosis to replace dead tissue; [2 marks]
+[10|B|#2b2b2b] (ii) Explain why using stem cells from the same person is better than from another person. [2 marks]
+[10|B|#005b96] ANSWER & MARK SCHEME:
+[10|B|#005b96] 1. Cells have identical DNA / antigens;
+[10|B|#005b96] 2. No risk of immune rejection (no need for immunosuppressant drugs); [2 marks]
+[8|-|#666666] Page 13
