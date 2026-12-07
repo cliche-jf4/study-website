@@ -70,6 +70,28 @@ def ranges(doc):
     return out
 
 
+def apply_hidden_layers(doc, names):
+    """Re-hide optional-content layers that were off in the source.
+
+    insert_pdf drops the source's /OCProperties, so MuPDF draws every layer on —
+    Edexcel papers carry the pre-press OMR answer grid that way (red graph paper
+    covering the page). Names are matched; pages without layers are untouched.
+    """
+    if not names:
+        return
+    ocgs = [x for x in range(1, doc.xref_length())
+            if doc.xref_get_key(x, "Type") == ("name", "/OCG")]
+    off = [x for x in ocgs if doc.xref_get_key(x, "Name")[1] in names]
+    if not off:
+        return
+    refs = lambda xs: "[" + " ".join(f"{x} 0 R" for x in xs) + "]"
+    doc.xref_set_key(
+        doc.pdf_catalog(), "OCProperties",
+        f"<< /OCGs {refs(ocgs)} /D << /OFF {refs(off)} /ON [] /BaseState /ON >> >>",
+    )
+    assert set(doc.get_layer(-1)["off"]) == set(off), "hidden-layer config did not stick"
+
+
 def check_start(page, n):
     """True if the page opens with question number n at the top-left of the body."""
     pat = re.compile(rf"^\s*{n}\s+\S")
@@ -88,11 +110,13 @@ def main():
     listing = "--list" in sys.argv
     writer = pymupdf.open()
     toc, missing, wrong = [], [], []
+    hidden = set()
 
     for session, papers in SELECTED.items():
         for paper, numbers in papers.items():
             src = PAPERS / f"{FILES[session]}_{paper}_QP.pdf"
             doc = pymupdf.open(src)
+            hidden |= {i["name"] for i in doc.get_ocgs().values() if not i["on"]}
             found = ranges(doc)
             for n in numbers:
                 if n not in found:
@@ -117,6 +141,7 @@ def main():
         return 0
 
     writer.set_toc(toc)
+    apply_hidden_layers(writer, hidden)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     writer.save(OUT)
     print(f"{OUT}: {len(writer)} pages, {len(toc)} questions")
