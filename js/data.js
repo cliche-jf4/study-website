@@ -151,6 +151,20 @@ const SUBJECTS = [
         ms: "subjects/biology/selected-question-markschemes.pdf",
         er: null,
       },
+      {
+        label: "5-star & 7-star Sections",
+        year: 2026, session: "Notes", unit: "Ch 1–8",
+        qp: "subjects/biology/5star-7star-sections.pdf",
+        ms: null,
+        er: null,
+      },
+      {
+        label: "All Figures by Chapter",
+        year: 2026, session: "Book + Notes", unit: "Book Ch 1–9 · Notes Ch 1–8",
+        qp: "subjects/biology/figures-by-chapter.pdf",
+        ms: null,
+        er: null,
+      },
     ],
   },
   {
