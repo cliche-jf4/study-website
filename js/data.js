@@ -286,6 +286,16 @@ const SUBJECTS = [
       { year: 2022, session: "Jan", unit: "P2", label: "2022 Jan — Paper 2", qp: "subjects/further-pure-maths/past-papers/2022_Jan_P2_QP.pdf", ms: "subjects/further-pure-maths/mark-schemes/2022_Jan_P2_MS.pdf", er: null },
       { year: 2022, session: "Jan", unit: "P2R", label: "2022 Jan — Paper 2R", qp: "subjects/further-pure-maths/past-papers/2022_Jan_P2R_QP.pdf", ms: "subjects/further-pure-maths/mark-schemes/2022_Jan_P2R_MS.pdf", er: null },
     ],
+    /* Handpicked model mock: 21 questions across Logarithms, AP & GP, Binomial and Quadratic (45 marks each). */
+    customPapers: [
+      {
+        label: "Model Mock — 180 marks",
+        year: 2026, session: "Mixed", unit: "Logarithms · AP & GP · Binomial · Quadratic",
+        qp: "subjects/further-pure-maths/selected-questions.pdf",
+        ms: "subjects/further-pure-maths/selected-question-markschemes.pdf",
+        er: null,
+      },
+    ],
   },
   {
     slug: "physics",

@@ -265,6 +265,8 @@ window.FILE_META = {
   "subjects/further-pure-maths/past-papers/2026_May_P1_QP.pdf": 1795249635229.3557,
   "subjects/further-pure-maths/past-papers/2026_May_P2R_QP.pdf": 1795249635284.369,
   "subjects/further-pure-maths/past-papers/2026_May_P2_QP.pdf": 1795249635211.1382,
+  "subjects/further-pure-maths/selected-question-markschemes.pdf": 1797753288996.3335,
+  "subjects/further-pure-maths/selected-questions.pdf": 1797753288986.4578,
   "subjects/mathematics-b/examiner-reports/2023_May-June_P1R_ER.pdf": 1795249952296.9612,
   "subjects/mathematics-b/examiner-reports/2023_May-June_P1_ER.pdf": 1795249951905.8503,
   "subjects/mathematics-b/examiner-reports/2023_May-June_P2R_ER.pdf": 1795249953966.2952,
@@ -457,4 +459,4 @@ window.FILE_META = {
   "subjects/physics/solved-worksheets/PDF Series and Parallel Calculations_completed.pdf": 1795094303154.967,
   "subjects/physics/solved-worksheets/PDF Static Electricity_completed.pdf": 1795094303180.323
 };
-window.META_BUILT = "2026-12-15T12:29:17.303Z";
+window.META_BUILT = "2026-12-20T07:57:06.091Z";
