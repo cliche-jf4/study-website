@@ -5,6 +5,7 @@
 
 const RESOURCES = [
   { key: "notes",          icon: "📝", name: "Notes",              desc: "Concise, exam-focused chapter notes" },
+  { key: "customNotes",    icon: "🗒️", name: "Custom Notes",       desc: "Exam-focused revision notes with diagrams & highlights" },
   { key: "solved",         icon: "✅", name: "Solved Worksheets",  desc: "Worksheets with full worked solutions" },
   { key: "blank",          icon: "✍️", name: "Blank Worksheets",   desc: "Practice worksheets to test yourself" },
   { key: "yearwise",       icon: "📅", name: "Yearwise QPs",       desc: "Past exam papers sorted by year & session" },
@@ -64,7 +65,14 @@ const SUBJECTS = [
           { title: "Nerves — Practice Paper & MS", href: "subjects/biology/blank-worksheets/chapter-6-nerve-practice-paper-and-ms.pdf" },
         ],
         [{ title: "Practice Paper & MS", href: "subjects/biology/blank-worksheets/chapter-7-chemical-coordination-practice-paper-and-ms.pdf" }],
-        [], [], [], [], [], [], [], [], [], [], [], [], [], [], [],
+        [
+          { title: "Kidney & Excretion — Practice Paper & MS", href: "subjects/biology/blank-worksheets/ch - 8 kidney.pdf" },
+          { title: "Homeostasis & Skin — Practice Paper & MS", href: "subjects/biology/blank-worksheets/Chapter 8 ----- Homeostasis and Skin Practice Paper & MS.pdf" },
+        ],
+        [{ title: "Practice Paper & MS", href: "subjects/biology/blank-worksheets/Chapter-9,Practice Paper & MS.pdf" }],
+        [{ title: "Practice Paper & MS", href: "subjects/biology/blank-worksheets/CHAPTER 10 PRACTICE PAPER & MS.pdf" }],
+        [{ title: "Practice Paper & MS", href: "subjects/biology/blank-worksheets/chapter  11 PRACTICE PAPER.pdf" }],
+        [], [], [], [], [], [], [], [], [], [], [],
       ],
       solved: [
         [{ title: "Answer Key — Cells & Substances", href: "subjects/biology/solved-worksheets/chapter-1-cells-and-substances-answer-key.pdf" }],
@@ -74,7 +82,11 @@ const SUBJECTS = [
         [{ title: "Answer Key — Blood & Blood Vessels", href: "subjects/biology/solved-worksheets/chapter-5-blood-and-blood-vessels-answer-key.pdf" }],
         [{ title: "Answer Key — Eye & Nerves", href: "subjects/biology/solved-worksheets/chapter-6-eye-and-nerve-answer-key.pdf" }],
         [{ title: "Answer Key — Chemical Coordination", href: "subjects/biology/solved-worksheets/chapter-7-chemical-coordination-answer-key.pdf" }],
-        [], [], [], [], [], [], [], [], [], [], [], [], [], [], [],
+        [{ title: "Answer Key — Excretion & Homeostasis", href: "subjects/biology/solved-worksheets/chapter-8-excretion-and-homeostasis-answer-key.pdf" }],
+        [{ title: "Answer Key — Human Reproduction", href: "subjects/biology/solved-worksheets/chapter-9-human-reproduction-answer-key.pdf" }],
+        [{ title: "Answer Key — Plant Nutrition", href: "subjects/biology/solved-worksheets/chapter-10-plant-nutrition-answer-key.pdf" }],
+        [{ title: "Answer Key — Transport in Plants", href: "subjects/biology/solved-worksheets/chapter-11-transport-in-plants-answer-key.pdf" }],
+        [], [], [], [], [], [], [], [], [], [], [],
       ],
       notes: [
         [{ title: "Life Process", href: "subjects/biology/notes/Chapter 01 - Life Process - Extracted Text.pdf" }], /* index 0 Cells & Substances */
@@ -303,8 +315,8 @@ const SUBJECTS = [
     emoji: "⚛️",
     tagline: "From falling apples to black holes.",
     gradient: ["#fb923c", "#f43f5e"],
-    chapters: ["unit 1", "unit 2", "unit 3", "unit 4", "unit 5", "unit 6"],
-    /* Real, verified files copied from D:\Physics\unit 1..6 notes. */
+    chapters: ["unit 1", "unit 2", "unit 3", "unit 4", "unit 5", "unit 6", "unit 7", "unit 8"],
+    /* Real, verified files copied from D:\Physics\unit 1..8 notes. */
     fileLinks: {
       notes: [
         [
@@ -355,6 +367,28 @@ const SUBJECTS = [
           { title: "Magnetism Lecture 4 ElectromagneticInduction", href: "subjects/physics/notes/PDF Magnetism Lecture 4 ElectromagneticInduction.pdf" },
           { title: "Magnetism Lecture 5 Applications OF EMI", href: "subjects/physics/notes/PDF Magnetism Lecture 5 Applications OF EMI.pdf" },
         ],
+        [
+          { title: "Nuclear 1", href: "subjects/physics/notes/Nuclear 1.pdf" },
+          { title: "Nuclear 2", href: "subjects/physics/notes/Nuclear 2.pdf" },
+          { title: "Nuclear 3", href: "subjects/physics/notes/Nuclear 3.pdf" },
+          { title: "Nuclear 4", href: "subjects/physics/notes/Nuclear 4.pdf" },
+        ],
+        [
+          { title: "Motion in the Universe", href: "subjects/physics/notes/Motion in the Universe.pdf" },
+          { title: "Classification of stars", href: "subjects/physics/notes/Classification of stars.pdf" },
+          { title: "Stellar Evolution", href: "subjects/physics/notes/Stellar Evolution.pdf" },
+          { title: "Cosmology IGCSE", href: "subjects/physics/notes/Cosmology IGCSE.pdf" },
+        ],
+      ],
+      customNotes: [
+        [{ title: "Unit 1 — Forces and Motion (Exam Notes)", href: "subjects/physics/custom notes/Unit 1 - Forces and Motion (Exam Notes).pdf" }],
+        [{ title: "Unit 2 — Electricity (Exam Notes)", href: "subjects/physics/custom notes/Unit 2 - Electricity (Exam Notes).pdf" }],
+        [{ title: "Unit 3 — Waves (Exam Notes)", href: "subjects/physics/custom notes/Unit 3 - Waves (Exam Notes).pdf" }],
+        [{ title: "Unit 4 — Energy Resources and Transfers (Exam Notes)", href: "subjects/physics/custom notes/Unit 4 - Energy Resources and Transfers (Exam Notes).pdf" }],
+        [{ title: "Unit 5 — Solids, Liquids and Gases (Exam Notes)", href: "subjects/physics/custom notes/Unit 5 - Solids, Liquids and Gases (Exam Notes).pdf" }],
+        [{ title: "Unit 6 — Magnetism and Electromagnetism (Exam Notes)", href: "subjects/physics/custom notes/Unit 6 - Magnetism and Electromagnetism (Exam Notes).pdf" }],
+        [{ title: "Unit 7 — Radioactivity and Particles (Exam Notes)", href: "subjects/physics/custom notes/Unit 7 - Radioactivity and Particles (Exam Notes).pdf" }],
+        [{ title: "Unit 8 — Astrophysics (Exam Notes)", href: "subjects/physics/custom notes/Unit 8 - Astrophysics (Exam Notes).pdf" }],
       ],
       blank: [
         [
@@ -372,6 +406,14 @@ const SUBJECTS = [
         [
           { title: "Magnetic field 1", href: "subjects/physics/blank-worksheets/PDF Magnetic field 1.pdf" },
           { title: "Magnetism Basic Worksheet", href: "subjects/physics/blank-worksheets/PDF Magnetism Basic Worksheet.pdf" },
+        ],
+        [
+          { title: "Radioactivity", href: "subjects/physics/blank-worksheets/Radioactivity.pdf" },
+          { title: "Radioactivity — Mark Scheme", href: "subjects/physics/mark-schemes/Radioactivity-MS.pdf" },
+        ],
+        [
+          { title: "Astrophysics Worksheet", href: "subjects/physics/blank-worksheets/Astrophysics-Worksheet-QP.pdf" },
+          { title: "Astrophysics Worksheet — Mark Scheme", href: "subjects/physics/mark-schemes/Astrophysics-Worksheet-MS.pdf" },
         ],
       ],
       solved: [
@@ -391,10 +433,12 @@ const SUBJECTS = [
           { title: "Magnetic field 1 — completed", href: "subjects/physics/solved-worksheets/PDF Magnetic field 1_completed.pdf" },
           { title: "Magnetism Basic Worksheet — completed", href: "subjects/physics/solved-worksheets/PDF Magnetism Basic Worksheet_completed.pdf" },
         ],
+        [],
+        [],
       ],
       videos: [
         [{ title: "Forces and Shape — Paper-cut Film", href: "study-lantern/videos/phy-01-forces-and-shape/phy-01-forces-and-shape.mp4", poster: "study-lantern/videos/phy-01-forces-and-shape/poster.jpg" }],
-        [], [], [], [], [],
+        [], [], [], [], [], [], [],
       ],
     },
     yearwisePapers: [
@@ -432,6 +476,16 @@ const SUBJECTS = [
       { year: 2022, session: "Jan", unit: "P1R", label: "2022 Jan — Paper 1R", qp: "subjects/physics/past-papers/2022_Jan_P1R_QP.pdf", ms: "subjects/physics/mark-schemes/2022_Jan_P1R_MS.pdf", er: null },
       { year: 2022, session: "Jan", unit: "P2", label: "2022 Jan — Paper 2", qp: "subjects/physics/past-papers/2022_Jan_P2_QP.pdf", ms: "subjects/physics/mark-schemes/2022_Jan_P2_MS.pdf", er: null },
       { year: 2022, session: "Jan", unit: "P2R", label: "2022 Jan — Paper 2R", qp: "subjects/physics/past-papers/2022_Jan_P2R_QP.pdf", ms: "subjects/physics/mark-schemes/2022_Jan_P2R_MS.pdf", er: null },
+    ],
+    /* Model mock: all 78 Unit 7 (Radioactivity) and Unit 8 (Astrophysics) questions from the past papers. */
+    customPapers: [
+      {
+        label: "Unit 7 & 8 Model Mock — 660 marks",
+        year: 2026, session: "Mixed", unit: "Unit 7 Radioactivity · Unit 8 Astrophysics",
+        qp: "subjects/physics/unit-7-and-8-model-mock.pdf",
+        ms: "subjects/physics/unit-7-and-8-markscheme.pdf",
+        er: null,
+      },
     ],
   },
 ];

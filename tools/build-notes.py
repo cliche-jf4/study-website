@@ -44,7 +44,7 @@ SOLUTION_RE = re.compile(
     re.I,
 )
 FORMULA_RE = re.compile(r"(?:^[A-Za-z0-9\s/()]{1,26}\s*=\s*[A-Za-z0-9\s/*+−\-().]{2,}$)")
-STUDY_SUBDIRS = ("notes", "blank-worksheets", "solved-worksheets")
+STUDY_SUBDIRS = ("notes", "blank-worksheets", "solved-worksheets", "custom notes")
 
 
 def clean_text(s: str) -> str:

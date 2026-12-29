@@ -20,6 +20,7 @@ const ICONS = {
   "further-pure-maths": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 12 5l8 15H4z"/><path d="M9.5 20v-4.5M4.8 14.5 19.2 14.5" stroke-width="1.4"/></svg>',
   physics: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/></svg>',
   notes: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M15 3v4h4M9 12h6M9 16h6"/></svg>',
+  customNotes: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M15 3v4h4"/><path d="M11 11.5l1 2.2 2.2 1-2.2 1-1 2.2-1-2.2-2.2-1 2.2-1 1-2.2z"/></svg>',
   solved: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5 6 6l3.5 5L17 4"/></svg>',
   blank: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4L8.5 19.5 4 20l.5-4.5L17 3z"/><path d="M14 6l4 4"/></svg>',
   yearwise: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></svg>',
@@ -324,7 +325,7 @@ function renderLibrary() {
     const tile = document.createElement("button");
     tile.className = "library-card spot reveal";
     tile.type = "button";
-    tile.style.setProperty("--c", ["#6ee7b7", "#c4b5fd", "#93c5fd", "#fdba74", "#f472b6", "#67e8f9", "#fde047"][i % 7]);
+    tile.style.setProperty("--c", ["#6ee7b7", "#c4b5fd", "#93c5fd", "#fdba74", "#f472b6", "#67e8f9", "#fde047", "#fca5a5"][i % 8]);
     tile.style.transitionDelay = `${i * 55}ms`;
     tile.setAttribute("aria-label", `${r.name}: open chapter-wise view`);
     tile.innerHTML = `

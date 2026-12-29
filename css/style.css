@@ -607,7 +607,8 @@ body.modal-open { overflow: hidden; }
   grid-template-areas:
     "a a b c"
     "a a d c"
-    "e e f f";
+    "e e f f"
+    "g g h h";
 }
 .library-grid > :nth-child(1) { grid-area: a; background: var(--yellow); border-width: 3px; padding: 30px; }
 .library-grid > :nth-child(2) { grid-area: b; }
@@ -615,6 +616,8 @@ body.modal-open { overflow: hidden; }
 .library-grid > :nth-child(4) { grid-area: d; }
 .library-grid > :nth-child(5) { grid-area: e; }
 .library-grid > :nth-child(6) { grid-area: f; }
+.library-grid > :nth-child(7) { grid-area: g; }
+.library-grid > :nth-child(8) { grid-area: h; }
 
 .library-card {
   --c: var(--accent);
